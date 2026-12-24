@@ -1,0 +1,8 @@
+emkay@app:~$ xray "blorp zorp quux"
+💬 “blorp zorp quux”  en-US
+    0.27s  🎯 ovos-skill-fallback-unknown.openvoiceos → ovos.skills.fallback.ovos-skill-fallback-unknown.openvoiceos.request  (ovos-fallback-pipeline-plugin)
+    0.27s  ↪ ovos-skill-fallback-unknown.openvoiceos
+    0.28s  ▶ 
+    0.30s  🗣 “You might have to say that a different way.”
+    1.09s  ✓ done
+   → taken by ovos-skill-fallback-unknown.openvoiceos  · 1.09s

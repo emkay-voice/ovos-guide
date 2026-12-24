@@ -1,0 +1,2 @@
+emkay@app:~$ xray test ovos-skill-knockknock.emkay-voice
+No golden utterances found (test/end2end/golden_utterances_<lang>.jsonl).

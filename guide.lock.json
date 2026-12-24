@@ -1,0 +1,123 @@
+{
+ "00-before-you-start.md": {},
+ "01-the-journey-of-a-sentence.md": {
+  "ovos-audio/ovos_audio/playback.py#PlaybackThread.end_audio": "6dab94c0c019",
+  "ovos-audio/ovos_audio/service.py#PlaybackService.handle_speak": "0f00aae54d85",
+  "ovos-config/ovos_config/mycroft.conf#pipeline": "45a219af1eec",
+  "ovos-core/ovos_core/intent_services/dispatcher.py#IntentDispatcher.dispatch": "1e5ab1b8f46e",
+  "ovos-core/ovos_core/intent_services/service.py#IntentService._dispatch_match": "2edaf62d5b9a",
+  "ovos-core/ovos_core/intent_services/service.py#IntentService._handle_transformers": "f91f1a46a2a2",
+  "ovos-core/ovos_core/intent_services/service.py#IntentService.disambiguate_lang": "8bee6dbcbf17",
+  "ovos-core/ovos_core/intent_services/service.py#IntentService.handle_utterance": "3f3b2e945e90",
+  "ovos-dinkum-listener/ovos_dinkum_listener/service.py#OVOSDinkumVoiceService._stt_text": "fab4c597d04c",
+  "ovos-skill-knockknock/__init__.py#KnockKnockSkill.handle_count": "d84a9201b1fd",
+  "ovos-spec-tools/ovos_spec_tools/messages.py#MIGRATION_MAP": "b94354dc0e16",
+  "ovos-spec-tools/ovos_spec_tools/messages.py#NamespaceTranslator.counterpart_topics": "1fcda2a3143b",
+  "ovos-workshop/ovos_workshop/skills/ovos.py#OVOSSkill.speak": "c4df8698d740"
+ },
+ "02-the-bus.md": {
+  "spec msg-1.md#2.1.1": "8d3de2ffc2b4",
+  "spec msg-1.md#3.3": "be0ea3795912",
+  "spec msg-1.md#5.1": "84ffc2e4bf6c",
+  "spec msg-1.md#5.2": "74c0660c07e8",
+  "spec msg-1.md#5.3": "028d21736327",
+  "spec msg-1.md#5.4": "375cd3658f3f",
+  "spec session-2.md#2.2": "73536676785f",
+  "spec session-2.md#2.3": "abbe04de5f9b"
+ },
+ "03-understanding.md": {
+  "ovos-config/ovos_config/mycroft.conf#pipeline": "45a219af1eec",
+  "ovos-core/ovos_core/intent_services/service.py#IntentService.send_complete_intent_failure": "b1954f5b0add"
+ },
+ "04-from-mycroft.md": {},
+ "05-a-skill-in-twenty-lines.md": {
+  "code/README.md#What it does": "b97b988607e0",
+  "guide:examples/tea/ovos_skill_tea/locale/en-US/no_tea.dialog": "ae317d73d5f6",
+  "guide:examples/tea/ovos_skill_tea/locale/en-US/ready.intent": "1278a23fd00f",
+  "guide:examples/tea/pyproject.toml": "1c29bd350ecd",
+  "ovos-skill-fart-blocks/ovos_skill_fart_blocks/__init__.py#FartMadeOfBlocksSkill.handle_did_you_fart": "86f5a9a144f4",
+  "ovos-skill-fart/__init__.py#FartSkill.handle_accuse": "6e59988093ba"
+ },
+ "06-more-than-one-language.md": {
+  "guide:examples/tea/ovos_skill_tea/locale/da-DK/make.intent": "fd73d7791f63",
+  "guide:examples/tea/ovos_skill_tea/locale/en-US/make.intent": "991a73630129"
+ },
+ "07-remembering-and-waiting.md": {
+  "guide:examples/tea/ovos_skill_tea/__init__.py#TeaSkill.brew": "288567ded121",
+  "guide:examples/tea/ovos_skill_tea/__init__.py#TeaSkill.handle_done": "0bbdde375991",
+  "guide:examples/tea/ovos_skill_tea/__init__.py#TeaSkill.handle_ready": "e9885d337c1b"
+ },
+ "08-conversations.md": {
+  "guide:examples/tea/ovos_skill_tea/__init__.py#TeaSkill.handle_make": "e4b674c4bc90",
+  "ovos-core/ovos_core/intent_services/converse_service.py#ConverseService.match": "d40db00d984a",
+  "ovos-skill-fart/__init__.py#FartSkill.can_converse": "cd183f4a6fea",
+  "ovos-skill-fart/__init__.py#FartSkill.converse": "f477cd484918",
+  "ovos-workshop/ovos_workshop/skills/ovos.py#OVOSSkill.get_response": "8e79bf2f6fe1"
+ },
+ "09-when-nobody-understood.md": {
+  "guide:examples/tea/ovos_skill_tea/__init__.py#TeaSkill.can_answer": "a659d1b169a3",
+  "guide:examples/tea/ovos_skill_tea/__init__.py#TeaSkill.handle_fallback": "680b2ef499ef",
+  "ovos-core/ovos_core/intent_services/fallback_service.py#FallbackService.match_high": "8c6d02742023",
+  "ovos-core/ovos_core/intent_services/fallback_service.py#FallbackService.match_low": "5d803a6c28c0",
+  "ovos-core/ovos_core/intent_services/fallback_service.py#FallbackService.match_medium": "463433800b68",
+  "ovos-workshop/ovos_workshop/skills/ovos.py#OVOSSkill.__handle_question_query": "1f69cf7f8c7d"
+ },
+ "10-does-it-work.md": {
+  "guide:examples/tea/tests/test_tea.py#ovos": "b466c588815e",
+  "guide:examples/tea/tests/test_tea.py#test_asks_which": "50c5bd7575fa",
+  "guide:examples/tea/tests/test_tea.py#test_danish": "f9c76a916cbd",
+  "guide:examples/tea/tests/test_tea.py#test_done_counts_a_cup": "959ece7add2c",
+  "guide:examples/tea/tests/test_tea.py#test_fallback_only_for_tea": "83c733b62c53",
+  "guide:examples/tea/tests/test_tea.py#test_make_green_tea": "42fb49e428b6"
+ },
+ "11-plugins.md": {},
+ "12-ears-and-a-voice.md": {
+  "spec audio-out.md#5.4": "fa937c914dbf"
+ },
+ "13-on-the-way-through.md": {
+  "guide:examples/pirate/ovos_dialog_transformer_pirate/__init__.py#PirateTransformer": "f87aa80595c1",
+  "spec transformer.md#2": "b424f9ed5090"
+ },
+ "14-lamps-and-houses.md": {
+  "guide:examples/lamp/ovos_phal_plugin_lamp/__init__.py#LampPlugin": "568bcbbc1ba8",
+  "ovos-PHAL-plugin-home/SPEC.md#2. The bus contract": "1ffaf176f6ad",
+  "spec home-1.md#1.1": "04a184a38c55",
+  "spec home-1.md#2.1": "e40482b20667",
+  "spec home-1.md#4.3": "35c9274809db",
+  "spec home-1.md#5.1": "38a1c5c40ba4",
+  "spec iot-1.md#1.1": "c7ff5173118b",
+  "spec iot-1.md#2.1": "e9ed9aed66af",
+  "spec iot-1.md#4.2": "18480c75e0dc",
+  "spec iot-1.md#6": "89c611646168"
+ },
+ "15-faces-and-screens.md": {
+  "ovos-skill-fart/__init__.py#FartSkill._face": "aa8772cef156",
+  "spec face-1.md#4.1": "b4b35ae398aa",
+  "spec face-1.md#5.1": "80960446faa0",
+  "spec face-1.md#5.2": "1cd6ff5a7269",
+  "spec gui-1.md#2.1": "0814adcbc381"
+ },
+ "16-play-something.md": {
+  "ovos-plugin-manager/ovos_plugin_manager/templates/media_provider.py#MediaProvider": "7168825fabc3",
+  "spec ocp-1.md#2": "39d49e3d32eb"
+ },
+ "17-language-models.md": {
+  "spec persona.md#2": "78ec4cd26044"
+ },
+ "18-your-own-machine.md": {
+  "emkay-bootable/README.md#Where Emkay thinks": "f32e444b0b2f"
+ },
+ "19-more-than-one.md": {
+  "emkay-home/README.md#Get it": "ee91ab826f06",
+  "emkay-home/README.md#What it is": "7014d9f91380",
+  "spec bridge-1.md#3.3": "5e1d61ad3084",
+  "spec session-2.md#2.2": "73536676785f"
+ },
+ "20-ovos-in-a-browser.md": {},
+ "21-the-written-promises.md": {
+  "spec pipeline-1.md#9.5": "b90d3f3bb9bd"
+ },
+ "22-finding-your-way.md": {},
+ "23-give-it-away.md": {},
+ "99-the-back-of-the-book.md": {}
+}

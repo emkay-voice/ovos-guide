@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-PHAL-plugin-lamp"
+version = "0.1.0"
+license = "Apache-2.0"
+dependencies = ["ovos-plugin-manager", "ovos-spec-tools"]
+
+[project.entry-points."opm.phal"]
+ovos-PHAL-plugin-lamp = "ovos_phal_plugin_lamp:LampPlugin"
+
+[tool.setuptools]
+packages = ["ovos_phal_plugin_lamp"]

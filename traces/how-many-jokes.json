@@ -1,0 +1,157 @@
+{
+ "utterance": "how many jokes do you know",
+ "skill": "ovos-skill-knockknock.emkay-voice",
+ "finished": true,
+ "versions": {
+  "ovos-core": "3.8.1a1",
+  "ovos-workshop": "9.10.23a1",
+  "ovos-spec-tools": "1.20.1a1",
+  "ovos-bus-client": "2.12.7a3",
+  "ovos-skill-knockknock": "0.1.1a1"
+ },
+ "steps": [
+  {
+   "type": "ovos.utterance.handle",
+   "source": "listener",
+   "destination": [
+    "skills"
+   ],
+   "skill_id": null,
+   "data": {
+    "utterances": [
+     "how many jokes do you know"
+    ],
+    "lang": "en-US"
+   }
+  },
+  {
+   "type": "ovos-skill-knockknock.emkay-voice.activate",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {}
+  },
+  {
+   "type": "ovos.intent.matched",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "skill_id": "ovos-skill-knockknock.emkay-voice",
+    "intent_name": "count",
+    "lang": "en-US",
+    "utterance": "how many jokes do you know",
+    "slots": {},
+    "pipeline_id": "ovos-padatious-pipeline-plugin"
+   }
+  },
+  {
+   "type": "ovos.intent.handler.start",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "skill_id": "ovos-skill-knockknock.emkay-voice",
+    "intent_name": "count"
+   }
+  },
+  {
+   "type": "ovos-skill-knockknock.emkay-voice:count",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "utterances": [
+     "how many jokes do you know"
+    ],
+    "lang": "en-US",
+    "typed_slots": {},
+    "utterance": "how many jokes do you know"
+   }
+  },
+  {
+   "type": "mycroft.skill.handler.start",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "name": "KnockKnockSkill.handle_count"
+   }
+  },
+  {
+   "type": "ovos.utterance.speak",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "utterance": "I know 229 jokes. Teach me one, and it'll be 230!",
+    "expect_response": false,
+    "meta": {
+     "skill": "ovos-skill-knockknock.emkay-voice"
+    },
+    "lang": "en-US"
+   }
+  },
+  {
+   "type": "recognizer_loop:audio_output_start",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {}
+  },
+  {
+   "type": "mycroft.skill.handler.complete",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "name": "KnockKnockSkill.handle_count"
+   }
+  },
+  {
+   "type": "ovos.intent.handler.complete",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "skill_id": "ovos-skill-knockknock.emkay-voice",
+    "intent_name": "count"
+   }
+  },
+  {
+   "type": "ovos.utterance.handled",
+   "source": "skills",
+   "destination": "listener",
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {}
+  },
+  {
+   "type": "gui.clear.namespace",
+   "source": null,
+   "destination": null,
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "__from": "ovos-skill-knockknock.emkay-voice"
+   }
+  },
+  {
+   "type": "mycroft.gui.screen.close",
+   "source": null,
+   "destination": null,
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "skill_id": "ovos-skill-knockknock.emkay-voice",
+    "__from": "ovos-skill-knockknock.emkay-voice"
+   }
+  },
+  {
+   "type": "detach_skill",
+   "source": null,
+   "destination": null,
+   "skill_id": "ovos-skill-knockknock.emkay-voice",
+   "data": {
+    "skill_id": "ovos-skill-knockknock.emkay-voice"
+   }
+  }
+ ]
+}

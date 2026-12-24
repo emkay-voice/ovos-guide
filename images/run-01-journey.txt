@@ -1,0 +1,21 @@
+emkay@app:~$ sh ~/scripts/01-journey.sh
+
+━━ 1 · The journey of a sentence ━━
+
+▶ Be the listener: put the sentence on the bus yourself
+sent ovos.utterance.handle
+
+▶ Skip everything: just say something
+sent ovos.utterance.speak
+
+▶ And properly, with the x-ray on
+  you:   how many jokes do you know
+  Emkay: I know 229 jokes. Teach me one, and it'll be 230!
+         (ovos-skill-knockknock.emkay-voice)
+
+▶ Nobody understands this one
+  you:   blorp zorp quux
+  Emkay: I'm not sure I understood you.
+         (ovos-skill-fallback-unknown.openvoiceos)
+
+✓ all as the book says (2)

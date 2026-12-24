@@ -1,0 +1,2 @@
+emkay@app:~$ bus emit ovos.utterance.handle '{"utterances": ["how many jokes do you know"], "lang": "en-US"}'
+sent ovos.utterance.handle

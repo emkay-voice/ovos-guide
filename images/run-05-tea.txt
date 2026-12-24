@@ -1,0 +1,33 @@
+emkay@app:~$ sh ~/scripts/05-tea.sh
+
+━━ 5 · A skill of your own ━━
+
+▶ Start it
+ovos-skill-tea.guide loaded in 16.39 s – 3 intents
+
+▶ Chapter 5: one sentence in, one sentence out
+  you:   is the tea ready
+  Emkay: There is no tea on the way. Shall we do something about that?
+         (ovos-skill-tea.guide)
+
+▶ Chapter 6: a word from the sentence
+  you:   make some green tea
+  Emkay: green tea in 4 minutes.
+         (ovos-skill-tea.guide)
+
+▶ Chapter 7: it remembers
+  you:   is the tea ready
+  Emkay: 4 more minutes.
+         (ovos-skill-tea.guide)
+  you:   how many cups of tea have i had
+  Emkay: 0 cups so far.
+         (ovos-skill-tea.guide)
+
+▶ Chapter 9: when nobody understood
+  you:   the teapot is purple and sings
+  Emkay: That was something about tea, but I didn't catch what.
+         (ovos-skill-tea.guide)
+
+✓ all as the book says (5)
+
+Chapter 8 you do yourself: say  make some tea  and answer the question.

@@ -1,0 +1,10 @@
+emkay@app:~$ xray why "how many jokes do you know" ovos-skill-date-time.openvoiceos
+💬 “how many jokes do you know”  en-US
+    0.03s  🎯 ovos-skill-knockknock.emkay-voice → count  (ovos-padatious-pipeline-plugin)
+    0.03s  🎯 ovos-skill-knockknock.emkay-voice → count
+    0.03s  ▶ KnockKnockSkill.handle_count
+    0.04s  🗣 “I know 229 jokes. Teach me one, and it'll be 230!”
+    1.09s  ✓ done
+   → taken by ovos-skill-knockknock.emkay-voice  · 1.09s
+
+✗ ovos-skill-knockknock.emkay-voice took it, not ovos-skill-date-time.openvoiceos.

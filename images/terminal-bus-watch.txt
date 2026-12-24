@@ -1,0 +1,6 @@
+emkay@app:~$ bus watch
+Watching the bus – Ctrl+C stops.
+16:55:38 heard how many jokes do you know
+16:55:38 intent ovos-skill-knockknock.emkay-voice:count
+16:55:38 intent KnockKnockSkill.handle_count
+16:55:38 said I know 229 jokes. Teach me one, and it'll be 230!

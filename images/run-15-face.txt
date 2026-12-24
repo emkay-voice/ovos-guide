@@ -1,0 +1,12 @@
+emkay@app:~$ sh ~/scripts/15-face.sh
+
+━━ 15 · The face ━━
+
+▶ happy
+sent ovos.face.expression
+
+▶ skeptical
+sent ovos.face.expression
+
+▶ laughing
+sent ovos.face.expression

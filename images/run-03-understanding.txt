@@ -1,0 +1,24 @@
+emkay@app:~$ sh ~/scripts/03-understanding.sh
+
+━━ 3 · Who wants this one? ━━
+
+▶ One of the skill's own examples, and one it has never seen
+  you:   what time is it
+  Emkay: Currently four minutes past ten at night
+         (ovos-skill-date-time.openvoiceos)
+  you:   could you tell me what time it is please
+  Emkay: It is four minutes past ten at night
+         (ovos-skill-date-time.openvoiceos)
+
+▶ Why didn't the clock take this one?
+💬 “how many jokes do you know”  en-US
+    0.04s  🎯 ovos-skill-knockknock.emkay-voice → count  (ovos-padatious-pipeline-plugin)
+    0.04s  🎯 ovos-skill-knockknock.emkay-voice → count
+    0.04s  ▶ KnockKnockSkill.handle_count
+    0.04s  🗣 “I know 229 jokes. Teach me one, and it'll be 230!”
+    1.05s  ✓ done
+   → taken by ovos-skill-knockknock.emkay-voice  · 1.05s
+
+✗ ovos-skill-knockknock.emkay-voice took it, not ovos-skill-date-time.openvoiceos.
+
+✓ all as the book says (2)

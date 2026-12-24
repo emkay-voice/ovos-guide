@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-dialog-transformer-pirate"
+version = "0.1.0"
+license = "Apache-2.0"
+dependencies = ["ovos-plugin-manager"]
+
+[project.entry-points."opm.transformer.dialog"]
+ovos-dialog-transformer-pirate = "ovos_dialog_transformer_pirate:PirateTransformer"
+
+[tool.setuptools]
+packages = ["ovos_dialog_transformer_pirate"]

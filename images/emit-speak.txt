@@ -1,0 +1,2 @@
+emkay@app:~$ bus emit ovos.utterance.speak '{"utterance": "I am not a skill", "lang": "en-US"}'
+sent ovos.utterance.speak

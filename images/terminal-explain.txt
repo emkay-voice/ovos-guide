@@ -1,0 +1,6 @@
+emkay@app:~$ explain ovos.utterance.handle
+ovos.utterance.handled          message  the sentence was handled by Home Assistant
+mycroft.skill.handler.complete  message  the handler's done-signal, so OVOS ends the utterance (ovo
+s.utterance.handled)
+explain ovos.utterance.handled – for one of them
+emkay@app:~$

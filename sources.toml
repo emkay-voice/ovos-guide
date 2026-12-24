@@ -1,0 +1,49 @@
+# Where the book's facts come from. `python tools/guide.py fetch` gets them all.
+# A new repo or spec the text leans on goes here first.
+
+# The red stamp. Take it off with `draft = false`.
+[book]
+draft = true
+
+[repos]
+ovos-core = "OpenVoiceOS/ovos-core"
+ovos-workshop = "OpenVoiceOS/ovos-workshop"
+ovos-audio = "OpenVoiceOS/ovos-audio"
+ovos-dinkum-listener = "OpenVoiceOS/ovos-dinkum-listener"
+ovos-bus-client = "OpenVoiceOS/ovos-bus-client"
+ovos-spec-tools = "OpenVoiceOS/ovos-spec-tools"
+ovos-config = "OpenVoiceOS/ovos-config"
+ovos-plugin-manager = "OpenVoiceOS/ovos-plugin-manager"
+architecture = "OpenVoiceOS/architecture"
+beta-technical-manual = "OpenVoiceOS/beta-technical-manual"
+ovos-skill-knockknock = "emkay-voice/ovos-skill-knockknock"
+ovos-skill-fart = "andlo/ovos-skill-fart"
+ovos-skill-fart-blocks = "andlo/ovos-skill-fart-blocks"
+code = "emkay-voice/code"
+dev = "emkay-voice/dev"
+ovos-PHAL-plugin-home = "emkay-voice/ovos-PHAL-plugin-home"
+emkay = "emkay-voice/emkay"
+emkay-home = "emkay-voice/emkay-home"
+emkay-bootable = "emkay-voice/emkay-bootable"
+emkay-home-bootable = "emkay-voice/emkay-home-bootable"
+atlas = "emkay-voice/atlas"
+ovos-prospector = "emkay-voice/ovos-prospector"
+
+# Specifications that aren't on the architecture repo's main branch yet: the
+# pull request they are proposed in. When one is merged, `check` says LANDED -
+# read the chapter again, and take the line out here.
+[drafts]
+"face-1.md" = "OpenVoiceOS/architecture#303"
+"home-1.md" = "OpenVoiceOS/architecture#312"
+# a counter-proposal to HOME-1: only one of the two will be left
+"iot-1.md" = "andlo/architecture#1"
+
+# Where OVOS' technical manual lives. The beta is the one kept in step with the
+# code; change these two when it moves.
+[manual]
+repo = "beta-technical-manual"
+url = "https://openvoiceos.github.io/beta-technical-manual/"
+
+# The versions told at the back of the book
+[versions]
+packages = ["ovos-core", "ovos-workshop", "ovos-audio", "ovos-dinkum-listener", "ovos-bus-client", "ovos-spec-tools", "ovos-config", "ovos-plugin-manager"]
