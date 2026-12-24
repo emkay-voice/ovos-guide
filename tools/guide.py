@@ -245,6 +245,15 @@ def sync(src, ch):
         print("updated", ch.name)
 
 
+def note(changed):
+    """A line in CHANGES.md about what the night fetched."""
+    import datetime
+    day = datetime.date.today()
+    names = ", ".join("the back page" if c.startswith("99") else f"chapter {int(c[:2])}" for c in sorted(changed))
+    log = ROOT / "CHANGES.md"
+    log.write_text(log.read_text().replace("<!-- refreshed -->\n", f"<!-- refreshed -->\n- {day.day} {day:%B %Y}: {names}\n", 1))
+
+
 def check(src, chapters, lock):
     found = []       # (chapter, kind, what)
     pages = {p.stem for p in (src / CONF["manual"]["repo"] / "docs").glob("*.md")}
@@ -297,6 +306,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("cmd", choices=["fetch", "sync", "check", "report", "accept"])
     p.add_argument("chapters", nargs="*")
+    p.add_argument("--note", action="store_true", help="with sync: write in CHANGES.md what was refreshed")
     p.add_argument("--src", default=str(ROOT.parent / "src"))
     a = p.parse_args()
     src = pathlib.Path(a.src).resolve()
@@ -305,7 +315,11 @@ def main():
     if a.cmd == "fetch":
         return fetch(src)
     if a.cmd == "sync":
-        return [sync(src, ch) for ch in chapters] and None
+        before = {ch: ch.read_text() for ch in chapters}
+        for ch in chapters:
+            sync(src, ch)
+        changed = [ch.name for ch in chapters if ch.read_text() != before[ch]]
+        return note(changed) if a.note and changed else None
     if a.cmd == "accept":
         return accept(src, chapters, lock)
     found = check(src, chapters, lock)

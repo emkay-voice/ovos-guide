@@ -1,0 +1,22 @@
+# What is new
+
+The first two numbers of an edition are raised by a person, when there is something new to read. The last one
+goes up by itself every time the book changes, also when it only fetches newer code at night.
+
+## 0.2 · 24 December 2026
+
+- A long section about [Emkay Code](05-a-skill-in-twenty-lines.md): the first evening, skipped, with new pictures.
+- A small [introduction to the terminal](00-before-you-start.md), for those who haven't used one.
+- Every page says which edition it is, and tells you if there is a newer one. The PDF can ask too.
+- *Look it up* has become a shelf, where you can see what is the manual, a specification or code.
+- The book publishes itself when the code it shows has changed.
+
+## 0.1 · 24 December 2026
+
+- The first draft: 23 chapters, a cover and a PDF.
+
+## Refreshed by itself
+
+The nightly run writes here which chapters got newer code, tables or versions.
+
+<!-- refreshed -->

@@ -1,0 +1,5 @@
+{"utterance": "is the tea ready", "lang": "en-US", "skill_id": "ovos-skill-tea.guide", "intent_label": "ready.intent"}
+{"utterance": "how long until my tea is ready", "lang": "en-US", "skill_id": "ovos-skill-tea.guide", "intent_label": "ready.intent"}
+{"utterance": "make some green tea", "lang": "en-US", "skill_id": "ovos-skill-tea.guide", "intent_label": "make.intent"}
+{"utterance": "put the kettle on", "lang": "en-US", "skill_id": "ovos-skill-tea.guide", "intent_label": "make.intent"}
+{"utterance": "how many cups of tea have i had", "lang": "en-US", "skill_id": "ovos-skill-tea.guide", "intent_label": "cups.intent"}

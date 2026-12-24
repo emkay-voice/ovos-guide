@@ -91,14 +91,11 @@ installed together. That can't be seen from inside your own repo.
 
 The answer is to write down a handful of sentences that *must* reach your skill, and try them in
 an assistant that has everything installed. In the emkay-voice skills we call them **golden
-utterances**, and every skill has a file of them. Nobody can keep a hundred skills apart in their
+utterances**, and every skill has a file of them. The tea skill has one, and [Emkay Code](05-a-skill-in-twenty-lines.md) tries it for you. Nobody can keep a hundred skills apart in their
 head. A list can.
 
 [OVOS Atlas](22-finding-your-way.md) does it for everybody's skills, every night. It has a list of the
 sentences that two skills both think are theirs.
-
-And if you would rather see it than read about it, [Emkay Code](https://dev.emkay.ai/code/) can stop the skill at a breakpoint while it is
-answering you.
 
 And when it goes wrong anyway, you have `xray why` from [chapter 3](03-understanding.md).
 

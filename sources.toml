@@ -3,6 +3,7 @@
 
 # The red stamp. Take it off with `draft = false`.
 [book]
+edition = "0.2"      # a person raises this; the last number counts by itself
 draft = true
 
 [repos]

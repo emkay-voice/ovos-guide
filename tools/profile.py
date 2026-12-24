@@ -21,7 +21,7 @@ def files(folder):
     out, made = [], set()
     for f in sorted(base.rglob("*")):
         rel = f.relative_to(base.parent)
-        if not f.is_file() or "tests" in rel.parts or "__pycache__" in rel.parts or ".egg-info" in str(rel) or any(p.startswith(".") for p in rel.parts):
+        if not f.is_file() or "tests" in rel.parts or "test" in rel.parts or "__pycache__" in rel.parts or ".egg-info" in str(rel) or any(p.startswith(".") for p in rel.parts):
             continue
         if str(rel.parent) not in made:
             made.add(str(rel.parent))

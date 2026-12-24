@@ -16,7 +16,7 @@ For nerds and half-nerds. To be read from one end to the other; for looking thin
 
 | When this changes | What happens |
 |---|---|
-| code shown in the book, the default pipeline, the old and new names, versions | `sync` fetches it again; at night it is put on the branch `refresh` |
+| code shown in the book, the default pipeline, the old and new names, versions | `sync` fetches it again; every night it is published by itself, and noted in `CHANGES.md` |
 | code or a specification the text *rests on* | the passage is put on the list "Passages to read again" |
 | a proposed specification, in OVOS' repo or somebody's fork (now OVOS-FACE-1, OVOS-HOME-1 and OVOS-IOT-1) | the same, section by section; and it says so when it is merged |
 | a page in the technical manual disappears | dead link on the list |

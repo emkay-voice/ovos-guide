@@ -31,6 +31,7 @@
  },
  "04-from-mycroft.md": {},
  "05-a-skill-in-twenty-lines.md": {
+  "code/README.md#Good to know": "c197a539cabb",
   "code/README.md#What it does": "b97b988607e0",
   "guide:examples/tea/ovos_skill_tea/locale/en-US/no_tea.dialog": "ae317d73d5f6",
   "guide:examples/tea/ovos_skill_tea/locale/en-US/ready.intent": "1278a23fd00f",

@@ -1,0 +1,4 @@
+{"utterance": "er min te klar", "lang": "da-DK", "skill_id": "ovos-skill-tea.guide", "intent_label": "ready.intent"}
+{"utterance": "lav noget grøn te", "lang": "da-DK", "skill_id": "ovos-skill-tea.guide", "intent_label": "make.intent"}
+{"utterance": "sæt kedlen over", "lang": "da-DK", "skill_id": "ovos-skill-tea.guide", "intent_label": "make.intent"}
+{"utterance": "hvor mange kopper te har jeg fået", "lang": "da-DK", "skill_id": "ovos-skill-tea.guide", "intent_label": "cups.intent"}

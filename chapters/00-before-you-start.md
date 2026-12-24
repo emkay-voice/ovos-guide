@@ -53,6 +53,18 @@ cat ~/scripts/01-journey.sh
 sh ~/scripts/01-journey.sh
 ```
 
+If you have never used a terminal: you type a line, press Enter, and it answers. That is all. These will get you through the book:
+
+| Type | And you get |
+|---|---|
+| `ls ~/scripts` | the list of experiments |
+| `cat` and a file's name | what is in the file |
+| `sh` and a file's name | the experiment, running |
+| `xray "what time is it"` | the way a sentence went |
+| `man xray` | an explanation, in plain words |
+
+The arrow up brings back what you typed last, and Tab finishes a long name for you. You can't break anything. It is all inside the web page.
+
 Each one ends by saying whether everything went as the book says. If it didn't, one of us is
 wrong, and the script tells you how to send me what happened.
 

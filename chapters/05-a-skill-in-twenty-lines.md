@@ -125,13 +125,60 @@ are making, so you hear it a moment later:
 with the same files as the tea skill, and there is a tab that shows you the code. It is a good way to
 learn what the code does, even if you mean to write it by hand.
 
-**Emkay Code** is an extension for VS Code. It can start a skill from a template, and Emkay picks it up again every time you save. Ctrl+click on
-`"ready.intent"` opens that file. If a language is missing a sentence, the editor tells you. And you can put a breakpoint in a handler, say the sentence out
-loud, and watch the skill stop in the middle.
-<!-- about: code/README.md#What it does -->
-
 You can move from blocks to code when you outgrow them, and back again if you like. If you'd rather be taught, there is a set of small
 lessons, *Learn to code*, in both. Emkay gives you a problem, and then tries your solution by talking to it.
+
+## The first evening, skipped
+
+If you have programmed before, you know how a new thing begins. You find an editor, and then the plugins for it. You look for a debugger,
+and for how it is connected to a program that is really four programs, on another machine, with a microphone. Around midnight
+you have a breakpoint that is never hit, and you still haven't made a skill.
+
+Go to **[code.emkay.ai](https://code.emkay.ai)** instead. The first time, it shows you the few clicks that add Emkay Code to VS Code in your browser. After
+that it is all connected, and there is nothing to set up. No Python on your computer, no account and no OVOS. The one in the panel on the right *is* the
+OVOS, and it is running your skill.
+
+Here is the tea skill, in the middle of a sentence:
+
+![VS Code in the browser. The tea skill has stopped at a breakpoint, and Emkay waits beside it](../images/code-debug.png)
+
+I put a red dot beside `self.brew(kind)`, pressed F5, and typed *make some green tea* to Emkay. Now everything stands still. On the left you can
+see what the skill knows at this very moment: `kind` is `'green'`. So the slot worked, and you didn't have to
+print anything to find out. Press *step into*, and you walk on into `brew` line by line. Press *continue*, and Emkay gets to finish its sentence.
+
+Think about what you are looking at. It isn't a test with a pretend assistant. It is a sentence on its way
+through a real ovos-core, stopped by you, in a web page.
+
+### It tells you what happened
+
+Under Emkay is a list of what you have said. Unfold one of them, and there is the journey from chapter 1:
+
+![Under Emkay: what was said, which skill took it, and what it answered](../images/code-happened.png)
+
+*Your skill answered* is what you want to see. When it says *not your skill*, somebody else took your sentence, and it says who. It is
+the most common mistake of all, and here you see it at once.
+
+### It tries your sentences
+
+A skill has a list of sentences that must reach it. *Emkay: Test the skill* says every one of them to Emkay and
+puts a green tick or a red cross beside it:
+
+![The Testing view: all of the tea skill's sentences reached it](../images/code-tests.png)
+
+### And the small things
+
+- **Save, and it runs.** Emkay loads the skill again by itself.
+- **Ctrl+click** on `"ready.intent"` opens that file. If one of your languages is missing a sentence, there is a squiggle under it,
+  and a click makes the file.
+- **New skill…** gives you a working one to start from, of the kind you want.
+- **[The terminal](03-understanding.md)** is there too, in its usual place under the code, with `xray` and `bus` and the rest. The first time,
+  it asks if you want it switched on.
+- **When it is good**, it can go to GitHub from here, or straight to an Emkay in your house.
+
+It also runs in VS Code on your own computer, if you'd rather. Stopping at a breakpoint needs Chrome or Edge, or VS Code itself. In the panel you type to Emkay, because a
+web page inside VS Code may not use the microphone. It talks back out loud all the same.
+<!-- about: code/README.md#What it does -->
+<!-- about: code/README.md#Good to know -->
 
 ## A real one: the fart skill
 
