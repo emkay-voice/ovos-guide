@@ -1,12 +1,12 @@
 # Every night: does the book still tell the truth?
-#   - what refreshes itself (code, tables, versions) comes as a pull request
+#   - what refreshes itself (code, tables, versions) is put on the branch `refresh`
 #   - what a person must read again is kept in one issue, closed when it is empty
 #   - the examples are tested against the newest OVOS
 name: nightly
 on:
   schedule: [{cron: "23 4 * * *"}]
   workflow_dispatch:
-permissions: {contents: write, issues: write, pull-requests: write}
+permissions: {contents: write, issues: write}
 jobs:
   truth:
     runs-on: ubuntu-latest
@@ -22,26 +22,26 @@ jobs:
           python tools/guide.py fetch
           python tools/guide.py sync
           python tools/profile.py
-      - name: What must be read again
+      - name: Put the changes on the branch `refresh`
         working-directory: ovos-guide
         run: |
           python tools/guide.py report > /tmp/report.md
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -qB refresh
+          git commit -qam "Refresh code, tables and versions"
+          git push -qf origin refresh
+          { echo; echo "Code, tables or versions have been refreshed: [look at the changes](https://github.com/$GITHUB_REPOSITORY/compare/main...refresh?expand=1), and read the text around each one before merging."; } >> /tmp/report.md
+      - name: What must be read again
+        working-directory: ovos-guide
+        run: |
           gh label create read-again --color 1da1f2 2>/dev/null || true
           n=$(gh issue list --label read-again --json number --jq '.[0].number // empty')
           if [ -s /tmp/report.md ]; then
             if [ -n "$n" ]; then gh issue edit "$n" --body-file /tmp/report.md
             else gh issue create --title "Passages to read again" --label read-again --body-file /tmp/report.md; fi
           elif [ -n "$n" ]; then gh issue close "$n" --comment "All in step."; fi
-      - name: A pull request with the changes
-        working-directory: ovos-guide
-        run: |
-          git diff --quiet && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B refresh
-          git commit -qam "Refresh code, tables and versions"
-          git push -qf origin refresh
-          gh pr view refresh --json state --jq .state 2>/dev/null | grep -q OPEN || gh pr create --head refresh --title "Refresh code, tables and versions" --body "Made by the nightly run. Read the text around each change before merging."
   examples:
     runs-on: ubuntu-latest
     steps:
