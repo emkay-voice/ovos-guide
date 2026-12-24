@@ -1,0 +1,2 @@
+emkay@app:~/house$ cat garden/shed/spider.txt
+A spider lives here. She says: it is in the attic, in one of the boxes.

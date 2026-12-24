@@ -1,0 +1,7 @@
+title = "My First Guide to the OVOS Universe"
+subtitle = "For the mini-nerds ;-)"
+lead = "Teach a talking robot to check for monsters, blame the dog and keep a secret. From about 12 years. You need a browser, and nothing else."
+promise = "No account. No password. No data centre.<br>Just you, a browser and Emkay."
+edition = "0.1"        # a person raises this; the last number counts by itself
+draft = true
+grown = ["14-for-teachers-and-parents"]     # the pages for grown-ups

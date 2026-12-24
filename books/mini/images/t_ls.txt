@@ -1,0 +1,2 @@
+emkay@app:~$ cd ~/house && ls
+attic      garden     kitchen    start.txt

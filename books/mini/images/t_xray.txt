@@ -1,0 +1,8 @@
+emkay@app:~$ xray "are you a spy"
+💬 “are you a spy”  en-US
+    6.80s  🎯 ovos-skill-agent.mini → agent  (ovos-padatious-pipeline-plugin)
+    6.81s  🎯 ovos-skill-agent.mini → agent
+    6.81s  ▶ AgentSkill.handle_agent
+    6.81s  🗣 “Secret agent? Me? No no no.”
+    8.69s  ✓ done
+   → taken by ovos-skill-agent.mini  · 8.69s

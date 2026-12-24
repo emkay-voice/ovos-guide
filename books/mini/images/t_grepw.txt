@@ -1,0 +1,3 @@
+emkay@app:~/house$ grep -rn PASSWORD ~/agent
+/home/pyodide/agent/ovos_skill_agent/__init__.py:5:PASSWORD = "banana"
+/home/pyodide/agent/ovos_skill_agent/__init__.py:15:        if message.data.get("password") == PASSWORD:

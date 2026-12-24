@@ -53,6 +53,8 @@ cat ~/scripts/01-journey.sh
 sh ~/scripts/01-journey.sh
 ```
 
+(For children, and for anybody who would rather begin with blocks and a farting robot, there is [a smaller book](https://emkay.ai/ovos-guide/mini/).)
+
 If you have never used a terminal: you type a line, press Enter, and it answers. That is all. These will get you through the book:
 
 | Type | And you get |

@@ -1,0 +1,2 @@
+emkay@app:~/house$ bus emit ovos.face.expression '{"name": "evil", "seconds": 5}'
+sent ovos.face.expression

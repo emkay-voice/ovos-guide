@@ -1,0 +1,2 @@
+emkay@app:~$ sh ~/scripts/treasure.sh
+The house is ready. Type:  cd ~/house

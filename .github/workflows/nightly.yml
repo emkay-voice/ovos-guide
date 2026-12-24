@@ -62,6 +62,9 @@ jobs:
       - run: pip install playwright
       - name: Run every script in a real Emkay
         run: CHROME=$(which google-chrome) python tools/shots.py
+      - name: And the mini-nerds' terminal, agent and biscuit
+        if: always()
+        run: CHROME=$(which google-chrome) python books/mini/shots.py
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: images, path: images}

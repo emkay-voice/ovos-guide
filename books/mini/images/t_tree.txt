@@ -1,0 +1,24 @@
+emkay@app:~$ tree ~/house
+/home/pyodide/house
+├── attic
+│   ├── box1.txt
+│   ├── box10.txt
+│   ├── box11.txt
+│   ├── box12.txt
+│   ├── box2.txt
+│   ├── box3.txt
+│   ├── box4.txt
+│   ├── box5.txt
+│   ├── box6.txt
+│   ├── box7.txt
+│   ├── box8.txt
+│   └── box9.txt
+├── garden
+│   ├── dog.txt
+│   └── shed
+│       └── spider.txt
+├── kitchen
+│   └── note.txt
+└── start.txt
+
+4 folders, 16 files

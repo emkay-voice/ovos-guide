@@ -1,0 +1,8 @@
+emkay@app:~/house$ xray "tell me a joke"
+💬 “tell me a joke”  en-US
+    0.07s  🎯 ovos-skill-knockknock.emkay-voice → tell  (ovos-padatious-pipeline-plugin)
+    0.07s  🎯 ovos-skill-knockknock.emkay-voice → tell
+    0.07s  ▶ KnockKnockSkill.handle_tell
+    0.09s  🗣 “A snail is hit by a tortoise. At the hospital they ask what happened. The snail says: I don't know, it all happened so fast!”
+    2.30s  ✓ done
+   → taken by ovos-skill-knockknock.emkay-voice  · 2.30s

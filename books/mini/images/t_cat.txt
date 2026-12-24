@@ -1,0 +1,2 @@
+emkay@app:~/house$ cat start.txt
+Somebody has hidden the last biscuit. Start in the kitchen.

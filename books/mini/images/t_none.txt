@@ -1,0 +1,8 @@
+emkay@app:~/house$ xray "blorp the zonk"
+💬 “blorp the zonk”  en-US
+    0.12s  🎯 ovos-skill-fallback-unknown.openvoiceos → ovos.skills.fallback.ovos-skill-fallback-unknown.openvoiceos.request  (ovos-fallback-pipeline-plugin)
+    0.12s  ↪ ovos-skill-fallback-unknown.openvoiceos
+    0.13s  ▶ 
+    0.13s  🗣 “I don't know what that means.”
+    0.69s  ✓ done
+   → taken by ovos-skill-fallback-unknown.openvoiceos  · 0.69s

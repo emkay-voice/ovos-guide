@@ -1,0 +1,8 @@
+emkay@app:~/house$ xray "is there a monster in the fridge"
+💬 “is there a monster in the fridge”  en-US
+    0.30s  🎯 ovos-skill-fallback-unknown.openvoiceos → ovos.skills.fallback.ovos-skill-fallback-unknown.openvoiceos.request  (ovos-fallback-pipeline-plugin)
+    0.31s  ↪ ovos-skill-fallback-unknown.openvoiceos
+    0.31s  ▶ 
+    0.33s  🗣 “I'm not sure I understood you.”
+    0.76s  ✓ done
+   → taken by ovos-skill-fallback-unknown.openvoiceos  · 0.76s

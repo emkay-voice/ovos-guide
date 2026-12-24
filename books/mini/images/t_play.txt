@@ -1,0 +1,3 @@
+emkay@app:~/house$ printf '%s\n' 'bus emit ovos.face.expression' 'sleep 1' 'echo the end' > play.sh; sh play.sh
+sent ovos.face.expression
+the end

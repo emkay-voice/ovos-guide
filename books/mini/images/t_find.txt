@@ -1,0 +1,13 @@
+emkay@app:~/house$ cat attic/*
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks.
+Old socks. And one biscuit. You found it!

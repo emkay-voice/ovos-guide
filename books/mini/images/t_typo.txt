@@ -1,0 +1,3 @@
+emkay@app:~/house$ cowsya hello
+cowsya: command not found
+Did you mean: ovos-say-to "cowsya hello"

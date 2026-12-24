@@ -1,0 +1,9 @@
+emkay@app:~$ ologs -l error | tail -n 8
+SyntaxError: unterminated string literal (detected at line 5)
+2026-12-25 00:51:55,568 - OVOS - ovos_workshop.skill_launcher:_create_skill_instance:349 - log:exception:208 - ERROR - Skill loading failed with 'NoneType' object is not callable
+Traceback (most recent call last):
+  File "/lib/emkay/ovos_workshop/skill_launcher.py", line 347, in _create_skill_instance
+    self.instance = skill_class(bus=self.bus, skill_id=self.skill_id)
+                    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not callable
+2026-12-25 00:51:55,574 - OVOS - ovos_workshop.skill_launcher:_communicate_load_status:380 - log:error:202 - ERROR - Skill ovos-skill-agent.mini failed to load

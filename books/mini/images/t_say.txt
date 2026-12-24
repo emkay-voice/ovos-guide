@@ -1,0 +1,1 @@
+emkay@app:~/house$ bus emit ovos.utterance.speak '{"utterance": "There is a spider on your head"}'sent ovos.utterance.speak

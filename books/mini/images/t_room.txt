@@ -1,0 +1,2 @@
+emkay@app:~/house$ cd ~/house && mkdir bathroom && echo "It is wet in here" > bathroom/note.txt && cat bathroom/note.txt
+It is wet in here

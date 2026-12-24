@@ -1,0 +1,3 @@
+emkay@app:~$ sh ~/scripts/agent.sh
+ovos-skill-agent.mini loaded in 9.13 s – 1 intents
+The agent is awake. Knock with:  bus emit agent.knock

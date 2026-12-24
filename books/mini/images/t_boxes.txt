@@ -1,0 +1,3 @@
+emkay@app:~/house$ ls attic
+box1.txt   box11.txt  box2.txt   box4.txt   box6.txt   box8.txt
+box10.txt  box12.txt  box3.txt   box5.txt   box7.txt   box9.txt

@@ -101,6 +101,7 @@ def front(first, toc):
 <div><h1>{TITLE}</h1><p class="lead">{lead}</p>
 <div class="go"><a class="first" href="{first}.html">Read it online</a><a href="ovos-guide.pdf">Download the PDF</a></div>
 <p class="small"><b>Edition {EDITION}</b>, {DATE} · <a href="whats-new.html">What is new</a></p>
+<p class="small">Twelve years old, or teaching somebody who is? There is <a href="mini/index.html">a book for the mini-nerds</a>.</p>
 <p class="small">Free, and open source. The book on the picture isn't printed. Yet.</p>{NOTE}</div></div>
 <div class="toc-all">{toc}</div>
 <nav class="foot"><a href="{REPO}">The book on GitHub</a><a href="https://openvoiceos.org/">OpenVoiceOS</a><a href="https://emkay.ai/">Emkay</a></nav>"""

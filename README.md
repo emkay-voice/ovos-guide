@@ -12,6 +12,15 @@ For nerds and half-nerds. To be read from one end to the other; for looking thin
 **Read it at [emkay.ai/ovos-guide](https://emkay.ai/ovos-guide/)**, as a [PDF](https://emkay.ai/ovos-guide/ovos-guide.pdf), or here on GitHub from
 [chapters/00-before-you-start.md](chapters/00-before-you-start.md).
 
+## The other books
+
+| | |
+|---|---|
+| **[My First Guide to the OVOS Universe](https://emkay.ai/ovos-guide/mini/)** | For the mini-nerds, from about 12 years. Blocks, a face, detective work, a terminal and a little Python, and pages for teachers and parents. Also a draft. It lives in [books/mini](books/mini). |
+
+Every folder in `books/` with a `book.toml` becomes a book of its own at `emkay.ai/ovos-guide/<folder>/`, with a front page, a PDF and an
+edition. `python tools/books.py` makes them all, and `tools/books.py` says how the boxes are written.
+
 ## How it stays true
 
 | When this changes | What happens |
@@ -43,6 +52,7 @@ function or a section, point to it (`<!-- about: … -->`, `<!-- spec: … -->`)
 - `chapters/` the text, `images/` pictures and terminal answers from a real run
 - `examples/` the tea skill, the pirate and the lamp, with their tests
 - `scripts/` the experiments; `profile/` the Emkay that has them
+- `books/` the other books, with their own chapters, pictures, examples and Emkay profile
 - `sources.toml` where the facts come from; `guide.lock.json` what each passage was last read against
 
 ## License

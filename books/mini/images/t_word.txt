@@ -1,0 +1,3 @@
+emkay@app:~/house$ sed -i s/banana/pickle/ ~/agent/ovos_skill_agent/__init__.py; grep -rn pickle ~/agent; emkay skills load ~/agent
+/home/pyodide/agent/ovos_skill_agent/__init__.py:5:PASSWORD = "pickle"
+ovos-skill-agent.mini loaded in 8.11 s – 1 intents

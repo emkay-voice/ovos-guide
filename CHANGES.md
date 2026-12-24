@@ -3,6 +3,10 @@
 The first two numbers of an edition are raised by a person, when there is something new to read. The last one
 goes up by itself every time the book changes, also when it only fetches newer code at night.
 
+## 0.3 · 25 December 2026
+
+- A smaller book beside this one: [My First Guide to the OVOS Universe](https://emkay.ai/ovos-guide/mini/), for mini-nerds from about 12.
+
 ## 0.2 · 24 December 2026
 
 - A long section about [Emkay Code](05-a-skill-in-twenty-lines.md): the first evening, skipped, with new pictures.

@@ -1,0 +1,2 @@
+emkay@app:~/house$ cat fridge.txt
+cat: fridge.txt: no such file or folder

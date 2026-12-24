@@ -1,0 +1,2 @@
+emkay@app:~$ sed -i 's/PASSWORD = "/PASSWORD = /' ~/agent/ovos_skill_agent/__init__.py; emkay skills load ~/agent
+  ✗ the skill did not load - see the Emkay log for the traceback
