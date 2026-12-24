@@ -89,5 +89,5 @@ computer, and never a replacement for you.
 | more problems to solve | *Learn to code* in [Blocks](https://blocks.emkay.ai) |
 | real code | [Emkay Code](https://dev.emkay.ai/code/) |
 | how it works inside | [A Guide to the OVOS Universe](https://emkay.ai/ovos-guide/), which is for you too |
-| absolutely everything | [OpenVoiceOS' technical manual](https://openvoiceos.github.io/beta-technical-manual/index/) |
+| absolutely everything | [OpenVoiceOS' technical manual](https://openvoiceos.github.io/beta-technical-manual/) |
 | what is sent where | [Privacy you can check](https://emkay.ai/manual/11-privacy.html) |
