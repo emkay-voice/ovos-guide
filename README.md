@@ -16,7 +16,7 @@ something is hard to understand, please [tell me](https://github.com/emkay-voice
 
 ## How they are made
 
-The books are written by [Andreas Lorensen](https://github.com/andlo) together with Claude, an AI. A few rules hold for all of them:
+The books are written by [Andreas Lorensen](https://github.com/andlo). A few rules hold for all of them:
 
 - **What it says has been tried.** The examples are real skills, the pictures are from a real Emkay, and the answers are what it answered.
 - **One book, one folder.** A book is Markdown and pictures. Everything else is made from that: the web pages, the PDF, the edition number.
