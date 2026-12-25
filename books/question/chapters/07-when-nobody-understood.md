@@ -2,7 +2,7 @@
 
 > where did i put my keys
 
-Sixteen questions have been asked now. Nobody was sure, nobody had the words, nobody guessed, and nobody knew anything about it.
+Seventeen questions have been asked now. Nobody was sure, nobody had the words, nobody guessed, and nobody knew anything about it.
 
 There's a last chance. It's called **fallback**, and what it says is: *would anybody like to have a go anyway?*
 
@@ -38,8 +38,8 @@ It says `priority=50`. If there are several volunteers, then the one with the **
 | Number | Your place in Emkay's queue |
 |---|---|
 | up to 5 | number **9**: before keywords, before common query, before nearly everybody |
-| 6 to 90 | number **17** |
-| 91 and up | number **18**, right at the back |
+| 6 to 90 | number **18** |
+| 91 and up | number **19**, right at the back |
 
 *Fallback* sounds like something that comes last. But there's a door right up at the front, and all it takes to get in is a small number.
 
@@ -81,7 +81,7 @@ Why does the clock still work, but not Ada Lovelace?
 And what's the smallest thing you can do so that everybody can live together again? The know-all's allowed to stay.
 :::
 
-The clock's at number **7**. The know-all's at number **9**. Ada Lovelace doesn't come until number **16**, and the keys at **17**. So the know-all has cut the queue in two, and everybody who's behind it has disappeared. They're still there. They still work. **They just aren't asked any more.**
+The clock's at number **7**. The know-all's at number **9**. Ada Lovelace doesn't come until number **16**, and the keys at **18**. So the know-all has cut the queue in two, and everybody who's behind it has disappeared. They're still there. They still work. **They just aren't asked any more.**
 
 You'd see it like this at home: you install something new and funny, and three days later somebody says that *the encyclopedia's stopped working*. Nobody thinks of the new one. It doesn't show up as a fault anywhere.
 

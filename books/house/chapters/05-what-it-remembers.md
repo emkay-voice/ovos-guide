@@ -26,7 +26,7 @@ I found nothing. Not one of them. *Fantastic!* I thought. *It doesn't write anyt
 
 And then I noticed something. I hadn't found the **bicycle key** either.
 
-But it had just told me that it would remember it. So it *had* to be there. My search was wrong. There were some hidden folders that it had never looked into, and it hadn't said a word about it.
+But it had just told me that it would remember it. So it *had* to be there. My search was wrong. There were some hidden folders that it had never looked into, and it hadn't said a word about it. (It looks in them now. I complained.)
 
 :::warn
 **An empty hand only tells you something if you know that the hand can catch.** Always look for one thing that you *know* is there. If you don't find that one, then you haven't found out that there's nothing. You've found out that you can't search.

@@ -29,10 +29,11 @@ This is a real one, from the [Emkay](https://app.emkay.ai) I have running beside
 | 9 | fallback, high | does one of the early guessers want it? |
 | 10 | adapt, high | are the right **keywords** in it? |
 | 11–15 | stop, teachers, adapt, reading | the same again, if you aren't so strict |
-| 16 | common query | **everybody:** does anyone know anything about this? |
-| 17–18 | fallback, medium and low | would *anybody* like to have a go? |
+| 16 | the encyclopedia | is it something I have an article about, **right here**? |
+| 17 | common query | **everybody:** does anyone know anything about this? |
+| 18–19 | fallback, medium and low | would *anybody* like to have a go? |
 
-Eighteen stages. For *what time is it*, it was over in less than a tenth of a second, at number seven.
+Nineteen stages. For *what time is it*, it was over in less than a tenth of a second, at number seven.
 
 :::word pipeline
 The order in which OVOS asks who can answer. Each stage is a plugin, so it can be taken out, moved, or swapped for another one. The words *high*, *medium* and *low* say how sure it must be before it says yes.
@@ -85,7 +86,7 @@ Start [the book's Emkay, with a terminal](https://app.emkay.ai/?setup=https://ra
 ovos-config get intents.pipeline
 ```
 
-Then find one sentence for each of these: one that's taken by **padatious**, one by **m2v**, one by **common query**, and one that nobody wants. *Who was Ada Lovelace* is a good place to begin.
+Then find one sentence for each of these: one that's taken by **padatious**, one by **m2v**, one by **the encyclopedia**, and one that nobody wants. *Who was Ada Lovelace* is a good place to begin.
 
 The cases are in there too. Type `ls scripts`, and you'll see one for each chapter that has a skill in it. They write the skill in your home folder and start it, so you can take it apart.
 :::

@@ -56,7 +56,9 @@ The answer came from my own shelf. The *question* had been out of the house.
 
 I've left the story in, because it's the best one in the book. I know this gadget well. I'd read how it works. I was quite sure. **And I was wrong, and it took one look to find out.**
 
-(If you say *go offline* first, only the small one gets to answer. And the answer's just as good.)
+And then we mended it. Now the small one's asked **first**, all by itself. If it has an article with just that name, it answers, and nobody goes over to the neighbour. That's the good thing about looking: once you've seen it, you can do something about it.
+
+(It only works for what it has at home. Ask about somebody who isn't in there, and it still has to go out. If you say *go offline*, it won't.)
 
 > The most private question is the one that nobody had to be asked.
 

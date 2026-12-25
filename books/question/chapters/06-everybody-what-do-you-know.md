@@ -6,7 +6,7 @@ This is a different kind of question. It isn't asking anybody to *do* something.
 
 So far, the rule has been that the first one who says yes gets it. Here, that's a bad rule. If I ask a classroom how tall the Eiffel Tower is, I don't want an answer from the one who's quickest with his hand up. I want it from the one who **knows**.
 
-So at number sixteen, the game changes. Now it isn't *who's first?* It's *who's best?*
+So at number seventeen, the game changes. Now it isn't *who's first?* It's *who's best?*
 
 ## Everybody at once
 
@@ -82,9 +82,11 @@ What was it waiting for? For somebody who'd said *hang on, I'm looking* and hadn
 
 That's how it has to be, if you want the best and not the first. But six seconds is a long time in a kitchen. So there's something to think about, if you make a skill like that yourself: *do I know at once whether I've got something?* Then say so at once. And if you've got to go out and look, then think about whether it's worth keeping everybody waiting.
 
-And there's one more thing they can't get back. **All of them have heard the question.** Also the one who goes out and asks others. If you ask Emkay who Ada Lovelace was, it has the answer lying at home, but the question's been past Wikipedia as well. [The house book](https://emkay.ai/ovos-guide/house/04-asking-the-neighbours.html) is about that.
+And there's one more thing they can't get back. **All of them have heard the question.** Also the one who goes out and asks others. For a long time, if you asked Emkay who Ada Lovelace was, it had the answer lying at home, but the question went past Wikipedia as well. I found that out while I was writing [the house book](https://emkay.ai/ovos-guide/house/04-asking-the-neighbours.html).
 
-You can do something about both at once, with what you know by now. Give the one who's got it at home a place of its own, **just in front** of common query. If it has exactly the thing you ask about, it answers, and then nobody else is asked, nobody has to wait, and nothing leaves the house. Emkay's getting one like that right now.
+You can do something about both at once, with what you know by now. Give the one who's got it at home a place of its own, **just in front** of common query. If it has exactly the thing you ask about, it answers, and then nobody else is asked, nobody has to wait, and nothing leaves the house.
+
+That's what we did. It's number sixteen in the queue in chapter 1. It wasn't there when I began on this book.
 
 :::try
 Ask about something that nobody knows, and look at the time: *who is the strongest man in my street*. Then ask about something that's in the small encyclopedia: *tell me about dogs*.

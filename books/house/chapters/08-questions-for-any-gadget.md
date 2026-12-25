@@ -57,7 +57,7 @@ It'd be cheating not to do it to my own. So here's Emkay, as it is at the end of
 | **1, 2, 3** Sound, meaning, voice | On the device, unless you choose something else. The first time, while it's fetching its models, servers may help out |
 | **4, 5** Seeing it, stopping it | The face, and the small icon at the top right. If you want to be quite sure, take the microphone away from the page in your browser |
 | **6, 7** What it writes down | Timers, settings, and what you ask it to remember. The list of who it contacted is kept for seven days. Its log is gone when you close it |
-| **8** Who it asks | It'll tell you. It also asks a bit more than it has to: the lists of fairy tales *(2)*, and Wikipedia, when it could have managed by itself *(4)* |
+| **8** Who it asks | It'll tell you. It also asks a bit more than it has to: the lists of fairy tales *(2)*. It used to ask Wikipedia too, when it could have managed by itself *(4)* |
 | **9** An account | No |
 | **10** If we get tired of it | What's on your device goes on working. It'll be harder to get a new one |
 | **11** Looking inside | Yes, all of it |
