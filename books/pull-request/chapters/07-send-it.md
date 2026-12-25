@@ -64,17 +64,25 @@ It asks you for the rest. (`gh` is GitHub's own tool. Emkay Terminal can fetch a
 
 ## What you write underneath
 
-You have the text already! It's the issue from chapter 3, only shorter.
+You have most of the text already. It's the letter from chapter 3, only shorter. This is what I wrote, more or less:
 
-> *I tre dage* means "for three days" in Danish. "In three days" is *om tre dage*. This changes it in the five dialogs that say how long there is left. `nb-NO` has *om* already.
+> In Danish, "i tre dage" means "for three days". "In three days" is "om tre dage". So when I set an alarm, the skill told me that it would ring for three days.
 >
-> I've read all five lines aloud with a time in them.
+> This changes "i" to "om" in the five da-DK dialogs that say how long there is left. The Norwegian ones already say "om".
 >
-> Fixes #000
+> I'm a native Danish speaker. The new test fails on all five without the change.
 
 Three things: **what**, **why**, and **how you know it's right**. The last one is the one that makes somebody trust you.
 
-And then `Fixes`, with the number of your issue. When the PR is taken in, the issue closes all by itself. It's a small thing, but it feels like magic the first time.
+And if there's an issue about it, there's one more line to write. For the other mistake, the one with *minutter*, mine begins like this:
+
+> Fixes #749
+
+When it's taken in, number 749 closes all by itself. It's a small thing, but it feels like magic the first time.
+
+:::hood
+There's a button for the shy. Press the little arrow beside **Create pull request**, and choose **Create draft pull request**. Then it's there, and the robots look at it, but everybody can see that you aren't ready yet. When you are, press **Ready for review**. In the terminal it's `gh pr create --draft`. I do it nearly every time.
+:::
 
 :::warn
 **If a machine has helped you, make sure you understand what it did.** If you send in something you don't understand yourself, then the first person to really read it is the one at the other end, and they haven't asked for that job. A good rule is: *can I answer, if somebody asks me why?* Some projects want to be told when an AI has helped, and say so in their rules. Look for them, and follow them.
@@ -105,6 +113,8 @@ Then press *Merge*. Look in the diary. There you are.
 
 ## Look it up
 
+[The real one, with *om*](https://github.com/OpenVoiceOS/ovos-skill-alerts/pull/547) ·
+[And the one with *minutter*](https://github.com/OpenVoiceOS/ovos-date-parser/pull/838) ·
 [How a change reaches a release, in OVOS' manual](https://openvoiceos.github.io/beta-technical-manual/contributing/) ·
 [Conventional commits](https://www.conventionalcommits.org/) ·
 [Emkay Code](https://dev.emkay.ai/code/) ·

@@ -55,6 +55,8 @@ Look at what it does.
 
 And in the last line there's a small present: *I'd be happy to send a correction.* Now nobody has to wonder who's going to do it. They only have to say yes.
 
+(In the end I never sent this one. It was only five words, and when I had it written down, I'd nearly made the correction as well. Then you can go straight to the gate with it, and say the same there. **If you've got the correction in your hand, one of the two is enough.** If you haven't, or if you aren't sure that they'd want it, then ask first.)
+
 :::break
 Write it the *wrong* way, and see how bad you can make it. *"Your Danish is terrible."* That's true! And useless. It has no place, no example, and somebody will be sorry who once sat up half the night doing their best.
 
@@ -100,7 +102,7 @@ It's still there. I've decided that it's nothing to be ashamed of. It's what the
 :::try
 Find a repo you like, and read five of its issues. Which one would you like to answer? Which one makes you sigh?
 
-Then write down something that has annoyed *you*, with the three questions. You don't have to send it. But leave it until tomorrow, and read it again.
+Then write down the mistake you looked for in chapter 2, with the three questions. You don't have to send it. But leave it until tomorrow, and read it again.
 :::
 
 ## Look it up
