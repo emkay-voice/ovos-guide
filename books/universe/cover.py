@@ -1,13 +1,13 @@
 """Draw the cover: tonight's map from OVOS Atlas, with the OVOS egg in the middle and Emkay in orbit.
 
-  python tools/cover.py      -> images/cover.jpg     (needs Chrome and `pip install playwright`)
+  python books/universe/cover.py      -> images/cover.jpg     (needs Chrome and `pip install playwright`)
 
 Every dot is a real repo and every line two that talk to each other, so a new cover is a new sky.
 """
 import base64, json, math, os, pathlib, random, urllib.request
 from playwright.sync_api import sync_playwright
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parent
 MAP = "https://emkay.ai/atlas/universe.json"
 W, H, CX, CY, R = 1000, 1400, 500, 800, 520
 

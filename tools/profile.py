@@ -1,23 +1,22 @@
-"""Make the book's profile: one link starts an Emkay with the terminal open and
-every chapter's experiments in ~/scripts.
+"""Make the Emkay that comes with a book: one link starts it with the terminal open and the book's scripts in ~/scripts.
 
-  python tools/profile.py          writes profile/ovos-guide.json
-  python tools/profile.py --link   and prints a link with the whole profile in it
+  python tools/profile.py [book …]         writes books/<book>/profile/<name>.json   (every book, if you name none)
+  python tools/profile.py <book> --link    and prints a link with the whole profile in it
 
-A script from scripts/*.sh goes in as it is. `#files <folder>` in one becomes the
-lines that write that folder's files, so the reader's skill is the tested one.
+The name and what it says are under [profile] in book.toml. A script from the book's scripts/*.sh goes in as it is.
+`#files <folder>` in one becomes the lines that write that folder's files, so the reader's skill is the tested one.
 """
-import base64, json, pathlib, sys
+import base64, json, pathlib, sys, tomllib
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+BOOKS = pathlib.Path(__file__).resolve().parent.parent / "books"
 
 
 def quoted(line):
     return '"' + line.replace("\\", "\\\\").replace('"', '\\"').replace("$", "\\$").replace("`", "\\`") + '"'
 
 
-def files(folder):
-    base = ROOT / folder
+def files(book, folder):
+    base = book / folder
     out, made = [], set()
     for f in sorted(base.rglob("*")):
         rel = f.relative_to(base.parent)
@@ -31,22 +30,27 @@ def files(folder):
     return out
 
 
-def build():
-    scripts = {}
-    for f in sorted((ROOT / "scripts").glob("*.sh")):
+def build(book):
+    conf = tomllib.loads((book / "book.toml").read_text())
+    name, scripts = conf["profile"]["file"], {}
+    for f in sorted((book / "scripts").glob("*.sh")):
         lines = []
         for line in f.read_text().split("\n"):
-            lines += files(line.split()[1]) if line.startswith("#files ") else [line]
+            lines += files(book, line.split()[1]) if line.startswith("#files ") else [line]
         scripts[f.name] = "\n".join(lines)
         assert len(scripts[f.name]) <= 20000, f"{f.name} is too long for a profile"
     assert len(scripts) <= 20, "a profile holds 20 scripts"
-    return {"id": "ovos-guide", "name": "A Guide to the OVOS Universe",
-            "description": "Read along and try it: the terminal is open beside Emkay, and the book's experiments are in ~/scripts.",
-            "lang": "en-US", "base": "full", "persist": "once", "terminal": True, "scripts": scripts}
+    profile = {"id": name, "name": conf["title"], "description": conf["profile"]["description"],
+               "lang": "en-US", "base": "full", "persist": "once", "terminal": True, "scripts": scripts}
+    (book / "profile").mkdir(exist_ok=True)
+    (book / f"profile/{name}.json").write_text(json.dumps(profile, indent=1, ensure_ascii=False) + "\n")
+    return "https://app.emkay.ai/#setup=" + base64.urlsafe_b64encode(json.dumps(profile).encode()).decode().rstrip("=")
 
 
-profile = build()
-(ROOT / "profile").mkdir(exist_ok=True)
-(ROOT / "profile/ovos-guide.json").write_text(json.dumps(profile, indent=1, ensure_ascii=False) + "\n")
-if "--link" in sys.argv:
-    print("https://app.emkay.ai/#setup=" + base64.urlsafe_b64encode(json.dumps(profile).encode()).decode().rstrip("="))
+if __name__ == "__main__":
+    names = [a for a in sys.argv[1:] if not a.startswith("-")]
+    for toml in sorted(BOOKS.glob("*/book.toml")):
+        if (not names or toml.parent.name in names) and "[profile]" in toml.read_text():
+            link = build(toml.parent)
+            if "--link" in sys.argv:
+                print(link)

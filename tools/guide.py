@@ -1,10 +1,12 @@
-"""Keep the book in step with the code and the specifications.
+"""Keep a book in step with the code and the specifications.
 
   guide.py fetch      get every repo and draft in sources.toml (into ../src)
   guide.py sync       refresh what refreshes itself: code, tables, versions, answers
   guide.py check      what a person must read again, and links that are dead
   guide.py report     the same, as the text of an issue
-  guide.py accept [chapters/…]    "I have read it again, and it is still true"
+  guide.py accept [books/…/chapters/…]    "I have read it again, and it is still true"
+
+A book takes part when it has a sources.toml, which says where its facts come from. --book chooses another one than universe.
 
 Marks in a chapter (HTML comments, so readers never see them):
 
@@ -25,7 +27,9 @@ Marks in a chapter (HTML comments, so readers never see them):
 """
 import argparse, ast, hashlib, json, pathlib, re, subprocess, sys, textwrap, tomllib
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+BOOK = sys.argv[sys.argv.index("--book") + 1] if "--book" in sys.argv else "universe"
+ROOT = REPO / "books" / BOOK
 LOCK = ROOT / "guide.lock.json"
 CONF = tomllib.loads((ROOT / "sources.toml").read_text())
 MARK = re.compile(r"<!-- (code|about|spec): (.+?) -->")
@@ -278,7 +282,7 @@ def check(src, chapters, lock):
         for page in re.findall(re.escape(CONF["manual"]["url"]) + r"([\w-]+)/", text):
             if page not in pages:
                 found.append((ch.name, "dead link", f"the manual has no page {page}"))
-        for img in re.findall(r"\]\(\.\./(images/[^)]+)\)", text):
+        for img in re.findall(r"\]\(\.\./(images/[^) ]+)", text):
             if not (ROOT / img).exists():
                 found.append((ch.name, "dead link", img))
         for other in re.findall(r"\]\((\d\d-[\w-]+\.md)\)", text):
@@ -307,7 +311,8 @@ def main():
     p.add_argument("cmd", choices=["fetch", "sync", "check", "report", "accept"])
     p.add_argument("chapters", nargs="*")
     p.add_argument("--note", action="store_true", help="with sync: write in CHANGES.md what was refreshed")
-    p.add_argument("--src", default=str(ROOT.parent / "src"))
+    p.add_argument("--src", default=str(REPO.parent / "src"))
+    p.add_argument("--book", default="universe")
     a = p.parse_args()
     src = pathlib.Path(a.src).resolve()
     chapters = [pathlib.Path(c).resolve() for c in a.chapters] or sorted((ROOT / "chapters").glob("*.md"))
@@ -326,7 +331,7 @@ def main():
     if a.cmd == "report":
         if found:
             print("The code or a specification has changed under these passages. Read them again, correct them, "
-                  "and say `python tools/guide.py accept chapters/<name>` for each.\n")
+                  f"and say `python tools/guide.py accept books/{BOOK}/chapters/<name>` for each.\n")
         for name in sorted({f[0] for f in found}):
             print(f"### {name}\n" + "\n".join(f"- [ ] **{k}** – `{w}`" for n, k, w in found if n == name) + "\n")
         return None

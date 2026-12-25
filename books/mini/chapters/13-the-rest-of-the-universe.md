@@ -7,7 +7,7 @@ But perhaps you keep thinking *yes, but how does it REALLY...*
 
 Then this chapter is for you. It is a map of planets you haven't been to yet. You get one page about each, just enough to see
 if you'd like to land. Each one has a door 🚪 to the same place in the big book,
-**[A Guide to the OVOS Universe](https://emkay.ai/ovos-guide/)**. That one is for nerds and half-nerds, and it has more code and longer words. You don't have to read
+**[A Guide to the OVOS Universe](https://emkay.ai/ovos-guide/universe/)**. That one is for nerds and half-nerds, and it has more code and longer words. You don't have to read
 it from the beginning. Open one door, look around, and come back.
 
 First of all: Emkay is not alone. Inside it is **OpenVoiceOS**, or **OVOS**, which people all over the world build together. Your skills are OVOS skills. They
@@ -24,7 +24,7 @@ That line of questions is called the **pipeline**. The first good answer wins, a
 
 You have seen it already, in the X-ray, under *Understood*. Look there again. Now you know what you are looking at.
 
-[🚪 The big book, chapter 3: Understanding](https://emkay.ai/ovos-guide/03-understanding.html)
+[🚪 The big book, chapter 3: Understanding](https://emkay.ai/ovos-guide/universe/03-understanding.html)
 
 ## 🪐 Plugins: parts you can swap
 
@@ -35,7 +35,7 @@ somebody who lives a thousand kilometres from you can make a better voice, and i
 
 A skill is a plugin too, by the way. You have made plugins all along.
 
-[🚪 Chapter 11: Everything is a plugin](https://emkay.ai/ovos-guide/11-plugins.html)
+[🚪 Chapter 11: Everything is a plugin](https://emkay.ai/ovos-guide/universe/11-plugins.html)
 
 ## 🪐 Hardware: something you can drop on your foot
 
@@ -48,7 +48,7 @@ Give it a microphone, a speaker and a small screen, and you have an Emkay to put
 This one costs money, and it takes patience. Find a grown-up who likes screwdrivers. And make your skills in the browser *first*. Then you know what you
 want it for.
 
-[🚪 Chapter 14: Lamps and houses](https://emkay.ai/ovos-guide/14-lamps-and-houses.html) · [Chapter 18: On a machine of your own](https://emkay.ai/ovos-guide/18-your-own-machine.html)
+[🚪 Chapter 14: Lamps and houses](https://emkay.ai/ovos-guide/universe/14-lamps-and-houses.html) · [Chapter 18: On a machine of your own](https://emkay.ai/ovos-guide/universe/18-your-own-machine.html)
 
 ## 🪐 Specs: the rules of the game
 
@@ -60,7 +60,7 @@ The people who make OVOS don't sit in the same room. Most of them have never met
 It sounds boring. But it is the reason why your skill, a voice made by somebody in another country, and a face made by a third person can work together the
 first time they meet.
 
-[🚪 Chapter 21: The written promises](https://emkay.ai/ovos-guide/21-the-written-promises.html)
+[🚪 Chapter 21: The written promises](https://emkay.ai/ovos-guide/universe/21-the-written-promises.html)
 
 ## 🪐 Licences: may I use that?
 
@@ -77,7 +77,7 @@ And with no note at all, the answer is *no*. If you want others to play with you
 
 It goes for pictures, music and sounds too. You can't just take one from the internet because it was easy to find.
 
-[🚪 Chapter 23: Give it away](https://emkay.ai/ovos-guide/23-give-it-away.html)
+[🚪 Chapter 23: Give it away](https://emkay.ai/ovos-guide/universe/23-give-it-away.html)
 
 ## 🪐 GitHub: where the code lives
 

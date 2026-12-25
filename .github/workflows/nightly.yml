@@ -1,4 +1,4 @@
-# Every night: does the book still tell the truth?
+# Every night: do the books still tell the truth?
 #   - what refreshes itself (code, tables, versions) is published, when the examples still work
 #   - what a person must read again is kept in one issue, closed when it is empty
 #   - the examples are tested against the newest OVOS
@@ -51,8 +51,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install --pre ovos-core ovoscope ovos-padatious pytest
-      - run: pip install --no-deps -e examples/tea -e examples/pirate -e examples/lamp
-      - run: python -m pytest -q examples
+      - run: pip install --no-deps -e books/universe/examples/tea -e books/universe/examples/pirate -e books/universe/examples/lamp
+      - run: python -m pytest -q books/universe/examples
   emkay:
     runs-on: ubuntu-latest
     steps:
@@ -60,11 +60,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: pip install playwright
-      - name: Run every script in a real Emkay
-        run: CHROME=$(which google-chrome) python tools/shots.py
+      - name: The universe's scripts in a real Emkay
+        run: CHROME=$(which google-chrome) python books/universe/shots.py
       - name: And the mini-nerds' terminal, agent and biscuit
         if: always()
         run: CHROME=$(which google-chrome) python books/mini/shots.py
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: images, path: images}
+        with: {name: images, path: "books/*/images"}

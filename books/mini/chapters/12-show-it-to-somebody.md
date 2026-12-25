@@ -70,7 +70,7 @@ Do you want *everybody* to be able to use it? Then you put it on **GitHub**. Tha
 
 For that you need an account, and you have to be **13** to have one. If you aren't, then ask a grown-up to do it with you, from their account. A lot of good things have started like that. In Blocks, choose **Skill ▾ → ⬇ Download the skill**. It's the whole skill, ready to put there.
 
-There's a chapter about it in [the big book](https://emkay.ai/ovos-guide/23-give-it-away.html).
+There's a chapter about it in [the big book](https://emkay.ai/ovos-guide/universe/23-give-it-away.html).
 
 And if you *don't* want to share it? That's fine! Some of the best things people make are only for themselves, or for one other person.
 

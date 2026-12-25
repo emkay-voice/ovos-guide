@@ -39,7 +39,7 @@ it, so I am not neutral, but it has one property no other OVOS has: **you can tr
 within a few minutes, without installing anything and without buying a microphone.** What you learn is OVOS. Where Emkay does
 something its own way, a box says so.
 
-Open the book's own Emkay with [this link](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/profile/ovos-guide.json),
+Open the book's own Emkay with [this link](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/books/universe/profile/ovos-guide.json),
 on a computer. It tells you what it will do and asks first. Then it starts with a terminal
 beside the face, and the experiments of every chapter waiting in `~/scripts`:
 

@@ -140,7 +140,7 @@ OVOS, and it is running your skill.
 
 Here is the tea skill, in the middle of a sentence:
 
-![VS Code in the browser. The tea skill has stopped at a breakpoint, and Emkay waits beside it](../images/code-debug.png)
+![VS Code in the browser. The tea skill has stopped at a breakpoint, and Emkay waits beside it](../images/code-debug.png "wide")
 
 I put a red dot beside `self.brew(kind)`, pressed F5, and typed *make some green tea* to Emkay. Now everything stands still. On the left you can
 see what the skill knows at this very moment: `kind` is `'green'`. So the slot worked, and you didn't have to
@@ -163,7 +163,7 @@ the most common mistake of all, and here you see it at once.
 A skill has a list of sentences that must reach it. *Emkay: Test the skill* says every one of them to Emkay and
 puts a green tick or a red cross beside it:
 
-![The Testing view: all of the tea skill's sentences reached it](../images/code-tests.png)
+![The Testing view: all of the tea skill's sentences reached it](../images/code-tests.png "wide")
 
 ### And the small things
 

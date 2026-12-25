@@ -1,0 +1,10 @@
+/* … and its PDF */
+@page{size:176mm 250mm;margin:17mm 16mm 19mm}@page cover{margin:0}
+body{background:#fff;font-size:11.5pt;line-height:1.5}main{max-width:none;padding:0}section{break-before:page}section+section header{margin-top:0}
+header{margin:0 0 7mm;padding:8mm 7mm;border-radius:6mm}header b{font-size:20pt;width:17mm;height:17mm;border-radius:4mm}h1{font-size:25pt}h2{font-size:16pt;margin:8mm 0 2mm}h1,h2,h3{break-after:avoid}
+section>ul:has(+p:last-child),section>p:last-child{break-before:avoid}
+img{max-height:95mm;max-width:min(100%,105mm);margin:4mm auto;break-inside:avoid;border-width:.5mm}img.full{max-width:100%}pre,tr,blockquote{break-inside:avoid}pre code{font-size:8.8pt}p{orphans:2;widows:2}
+.box{margin:6mm 0;padding:1mm 5mm 2mm;border-width:.6mm;border-radius:4mm;break-inside:avoid}.box.long{break-inside:auto}.box h3{font-size:12.5pt}table{font-size:9.8pt;width:100%}.scroll{overflow:visible}
+.cover{page:cover;position:relative;width:176mm;height:249.5mm;overflow:hidden}.cover img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border:0;border-radius:0;margin:0}.stamp{font-size:34mm}
+.contents ol{list-style:none;padding:0}.contents a{display:flex;gap:4mm;text-decoration:none;color:#221d3a;font-weight:700}.contents b{min-width:9mm;color:#6d4bd0}
+.stamp{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-24deg);border:.06em solid;border-radius:.1em;color:#e3202c;font:900 34mm/1 "Arial Black",Impact,Inter,sans-serif;letter-spacing:.06em;padding:.08em .05em .08em .12em;opacity:.9}

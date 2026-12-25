@@ -1,0 +1,29 @@
+/* the shelf, and every book's own front page. A book brings two colours: --a and --b */
+html{background:#050914}:root{--a:#0d7fc0;--b:#22a7f0;--on:#fff}
+body{margin:0;background:radial-gradient(120% 90% at 28% 30%,var(--sky,#22406b),#0c1629 55%,#050914) fixed;color:#e8eef6;min-height:100vh;font:18px/1.62 Georgia,'Times New Roman',serif}
+main{max-width:68rem;margin:0 auto;padding:2.2rem 1.4rem 3rem}a{color:#7cc8ff}
+h1,h2,.part,nav,.go a,ol.toc,.promise,.who{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.92rem}nav.top a{color:#b9c9dc;text-decoration:none}nav.top a:hover{color:#fff}nav.foot{border-top:1px solid #2b3d58;margin-top:3rem;padding-top:1rem}
+.hero{display:grid;grid-template-columns:minmax(0,25rem) minmax(0,1fr);gap:3.5rem;align-items:center}
+.stage{perspective:1700px;padding:1.5rem 1rem 3.2rem 1.6rem;display:block}
+.book{position:relative;aspect-ratio:5/7;transform-style:preserve-3d;transform:rotateX(5deg) rotateY(-27deg) rotateZ(1deg);--t:var(--thick,3.1rem);transition:transform .7s}
+.stage:hover .book{transform:rotateX(3deg) rotateY(-12deg)}
+.face{position:absolute;inset:0;border-radius:3px 7px 7px 3px;overflow:hidden;transform:translateZ(calc(var(--t)/2));background:#0c1629}
+.face img{width:100%;height:100%;display:block;object-fit:cover}
+.face:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.2) 2.2%,rgba(0,0,0,.32) 4.2%,transparent 8%,transparent 62%,rgba(255,255,255,.12) 82%,transparent)}
+.pages{position:absolute;top:.6%;bottom:.6%;right:0;width:var(--t);transform:translateX(50%) rotateY(90deg) translateZ(-.35rem);background:repeating-linear-gradient(90deg,#f6f1e4 0 1px,#d5cdb9 1px 3px)}
+.back{position:absolute;inset:0;border-radius:3px 7px 7px 3px;background:#070d1a;transform:translateZ(calc(var(--t)/-2));box-shadow:3.2rem 3.4rem 4rem rgba(0,0,0,.62)}
+.stamp{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%) rotate(-24deg);border:.045em solid;outline:.018em solid;outline-offset:.035em;border-radius:.09em;color:#e3202c;font:900 clamp(3.6rem,15vw,4.9rem)/1 'Arial Black',Impact,system-ui,sans-serif;letter-spacing:.07em;padding:.1em .08em .1em .15em;opacity:.9;z-index:1}
+h1{font-size:clamp(2.3rem,5vw,3.4rem);line-height:1.05;margin:0 0 1rem}.who{color:var(--b);font-weight:700;margin:0 0 .5rem}
+.lead{color:#b9c9dc;font-size:1.22rem}.promise{font-weight:700;font-size:1.15rem;line-height:1.45;border-left:4px solid var(--b);padding-left:1rem;margin:1.4rem 0}
+.go{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 1rem}.go a{font-weight:600;font-size:1.05rem;padding:.8rem 1.35rem;border-radius:999px;text-decoration:none;border:2px solid var(--b);color:#fff}.go a.first{background:var(--a);border-color:var(--a);color:var(--on)}
+.small{font-size:.92rem;color:#9fb1c6}.note{border-left:4px solid #d3202a;background:rgba(211,32,42,.13);padding:.1rem 1.1rem;margin:1.6rem 0}
+.newer{background:#0d7fc0;color:#fff;padding:.6rem 1rem;border-radius:10px;font:500 .95rem system-ui,sans-serif;margin:0 0 1rem}.newer a{color:#fff}
+.toc-all{columns:2;column-gap:3.5rem;margin-top:3rem;border-top:1px solid #2b3d58;padding-top:1.2rem}.toc-all .part{font-weight:600;font-size:1.05rem;margin:1.4rem 0 .3rem;break-after:avoid}.toc-all .part:first-child{margin-top:0}
+ol.toc{list-style:none;padding:0;margin:0}ol.toc li{padding:.28rem 0;break-inside:avoid}ol.toc a{text-decoration:none;color:#dfe8f3;display:flex;gap:.8rem}ol.toc a:hover{text-decoration:underline}ol.toc b{flex:none;min-width:1.5rem;color:var(--b);text-align:right}
+/* the shelf */
+.hello{max-width:44rem;margin:1.4rem 0 1rem}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem 4.5rem;align-items:start}
+.shelf article{max-width:27rem}.shelf .stage{padding:1.5rem 2.6rem 3.6rem 1.6rem}.shelf h2{font-size:1.65rem;min-height:2.3em;line-height:1.15;margin:0 0 .7rem}.shelf h2 a{color:#fff;text-decoration:none}.shelf .lead{font-size:1.05rem;margin:.6rem 0}.shelf .stamp{font-size:clamp(3.2rem,11vw,4.6rem)}.shelf .go{margin:1.2rem 0 .6rem}.shelf .go a{font-size:.98rem;padding:.65rem 1.15rem}
+.how{border-top:1px solid #2b3d58;margin-top:2.5rem;padding-top:1.2rem;max-width:44rem}.how h2{font-size:1.3rem;margin:0 0 .4rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:1rem}.stage,.shelf .stage{width:min(100%,19rem);box-sizing:border-box;margin:0 auto;padding-right:2.6rem}.toc-all{columns:1}main{padding-top:1rem}.stamp,.shelf .stamp{font-size:4.1rem}.shelf article{max-width:none}}

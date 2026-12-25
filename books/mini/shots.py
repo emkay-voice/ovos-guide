@@ -1,11 +1,10 @@
-"""Run the mini book's terminal chapters in a real Emkay, started from its own profile:  python books/mini/shots.py
+"""Run the terminal chapters in a real Emkay, started from the book's own profile:  python books/mini/shots.py
 Writes images/t_*.txt and .png, and ends with an error when something isn't as the book says."""
-import json, os, pathlib, subprocess, sys, time
-HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent.parent / "tools"))
-import shots                                # tools/shots.py: a real Emkay with a terminal
-from playwright.sync_api import sync_playwright
-shots.OUT = HERE / "images"
+import pathlib, sys, time
+
+BOOK = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(BOOK.parent.parent / "tools"))
+from emkay import emkay
 RUN = [  # name, line, seconds, what the book says it shows, picture
     ("t_date", "date", 5, "20", False), ("t_whoami", "whoami", 5, "emkay", False),
     ("t_cowsay", 'cowsay "I am in a terminal"', 6, "I am in a terminal", True),
@@ -40,24 +39,16 @@ RUN = [  # name, line, seconds, what the book says it shows, picture
 
 
 def main():
-    link = subprocess.run([sys.executable, str(HERE / "profile.py"), "--link"], capture_output=True, text=True, check=True).stdout.strip()
-    proxy, wrong = os.environ.get("HTTPS_PROXY"), []
-    with sync_playwright() as p:
-        b = p.chromium.launch(executable_path=os.environ.get("CHROME", "/usr/bin/google-chrome"), proxy={"server": proxy} if proxy else None,
-                              args=["--autoplay-policy=no-user-gesture-required", "--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream", "--enable-unsafe-swiftshader"])
-        e = shots.Emkay(b.new_context(viewport={"width": 1280, "height": 800}, locale="en-US").new_page())
-        try:
-            e.start(link)
-            # what Emkay says out loud, kept for the check: the last words on the bus
-            for name, line, secs, want, picture in RUN:
-                got = e.run(line, secs, name, picture)
-                time.sleep(1.2)
-                if name in ("t_wink", "t_speak", "t_knock0", "t_knock2", "t_evil"):
-                    e.page.screenshot(path=str(shots.OUT / f"{name}_all.png"))
-                if want not in got or ("command not found" in got and name != "t_typo"):
-                    wrong.append(name)
-        finally:
-            b.close()
+    wrong = []
+    with emkay(BOOK) as (e, link):
+        e.start(link)
+        for name, line, secs, want, picture in RUN:
+            got = e.run(line, secs, name, picture)
+            time.sleep(1.2)
+            if name == "t_wink":
+                e.page.screenshot(path=str(BOOK / "images/t_wink_all.png"))
+            if want not in got or ("command not found" in got and name != "t_typo"):
+                wrong.append(name)
     print("not as the book says: " + ", ".join(wrong) if wrong else "all as the book says")
     return 1 if wrong else 0
 

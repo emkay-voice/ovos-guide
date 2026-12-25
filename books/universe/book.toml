@@ -1,0 +1,23 @@
+title = "A Guide to the OVOS Universe"
+who = "For nerds and half-nerds"
+lead = "How an open voice assistant works, why it is built that way, and how to make something with it."
+short = "The whole story, from the moment you say something until you get an answer: skills, plugins, faces, houses, specifications and a machine of your own. To be read from one end to the other."
+order = 1                    # its place on the shelf
+
+edition = "0.4"              # a person raises this; the last number counts by itself
+draft = true                 # the red stamp; `false` takes it off
+
+look = "paper"               # look/paper.css
+sky = "#22406b"              # the front page: the light behind the book, a button, and the rest
+colours = ["#0d7fc0", "#22a7f0", "#ffffff"]
+pdf = "ovos-guide.pdf"
+
+parts = {00 = "Before the beginning", 01 = "How it works", 05 = "Your first skills", 11 = "Beyond skills", 18 = "The whole thing", 99 = "At the back"}
+
+[profile]                    # the Emkay that comes with the book: python tools/profile.py
+file = "ovos-guide"
+description = "Read along and try it: the terminal is open beside Emkay, and the book's experiments are in ~/scripts."
+
+[moved]                      # it lived at the root until 25 December 2026: the old addresses lead here
+from = ""
+also_count = ["chapters", "examples", "scripts", "images", "CHANGES.md"]

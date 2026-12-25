@@ -2,4 +2,4 @@ site/
 __pycache__/
 *.egg-info/
 .pytest_cache/
-images/_*
+books/*/images/_*

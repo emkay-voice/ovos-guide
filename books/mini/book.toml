@@ -1,7 +1,20 @@
 title = "My First Guide to the OVOS Universe"
-subtitle = "For the mini-nerds ;-)"
+who = "For the mini-nerds ;-)"
 lead = "Teach a talking robot to check for monsters, blame the dog and keep a secret. From about 12 years. You need a browser, and nothing else."
 promise = "No account. No password. No data centre.<br>Just you, a browser and Emkay."
-edition = "0.1"        # a person raises this; the last number counts by itself
+short = "Teach a talking robot to check for monsters, blame the dog and keep a secret. From about 12 years, with pages at the end for teachers and parents."
+order = 2
+
+edition = "0.2"
 draft = true
+note = "Somebody your age has to try it first! If something is wrong, or too hard, or boring, please"
+
+look = "play"
+sky = "#5a3fb8"
+colours = ["#ffd23f", "#ffd23f", "#2a1f6b"]
+pdf = "mini-guide.pdf"
 grown = ["14-for-teachers-and-parents"]     # the pages for grown-ups
+
+[profile]
+file = "mini-nerds"
+description = "For the mini-nerds: the terminal is open beside Emkay, and there is a biscuit to find."

@@ -12,7 +12,7 @@ jobs:
         with: {fetch-depth: 0}      # the edition number counts the changes
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
-      - run: sudo apt-get install -y -qq fonts-inter fonts-nunito fonts-noto-color-emoji && pip install markdown playwright && python tools/pages.py && CHROME=$(which google-chrome) python tools/pdf.py && CHROME=$(which google-chrome) python tools/books.py
+      - run: sudo apt-get install -y -qq fonts-inter fonts-nunito fonts-noto-color-emoji && pip install markdown playwright && CHROME=$(which google-chrome) python tools/build.py
       - uses: actions/upload-pages-artifact@v3
         with: {path: site}
       - {id: d, uses: actions/deploy-pages@v4}
