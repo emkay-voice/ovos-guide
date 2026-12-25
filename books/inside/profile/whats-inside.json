@@ -1,0 +1,17 @@
+{
+ "id": "whats-inside",
+ "name": "What's Inside Emkay?",
+ "description": "Read along and try it: the terminal is open beside Emkay, and the book's small scripts are in ~/scripts.",
+ "lang": "en-US",
+ "base": "full",
+ "persist": "once",
+ "terminal": true,
+ "scripts": {
+  "01-start.sh": "# 01-start.sh – 1 · Press Start: how this start went, line by line\ndmesg\n",
+  "04-stand-ins.sh": "# 04-stand-ins.sh – 4 · The small stand-ins: ask them who they are\necho \"How many processors, and how much memory?\"\npython -c \"import psutil; print(psutil.cpu_count(), psutil.virtual_memory())\"\necho\necho \"Who tells how much two words are alike?\"\npython -c \"import rapidfuzz; print(rapidfuzz.__version__)\"\necho\necho \"Whose threads are they?\"\npython -c \"import threading; print(threading.Thread.start.__module__)\"\n",
+  "06-three-notes.sh": "# 06-three-notes.sh – 6 · Where does it keep things? Run it, start Emkay again, and run it once more.\nfor place in ~ ~/.config /tmp; do\n  if [ -f $place/note.txt ]; then echo \"$place: still here\"; else echo \"$place: no note. Now there is one.\"; echo hello > $place/note.txt; fi\ndone\n",
+  "08-who-took-it.sh": "# 08-who-took-it.sh – 8 · Eyes that see through walls: three questions, and who took each of them\n. ~/scripts/lib.sh\ntitle \"8 · Eyes that see through walls\"\nask \"what is seven times eight\"\nask \"what is the capital of Peru\"\nask \"tell me something nice\"\n",
+  "hello.sh": "# hello.sh – chapter 9: the first script. Change it with  nano ~/scripts/hello.sh\novos-speak \"Good morning\"\nsleep 2\novos-say-to \"what time is it\"\n",
+  "lib.sh": "# lib.sh – the helpers every script uses. Loaded with:  . ~/scripts/lib.sh\nok=0\nbad=0\ntitle() { echo; echo \"━━ $1 ━━\"; }\nstep() { echo; echo \"▶ $1\"; }\npause() { sleep $1; }\n# ask \"sentence\" skill – says it, shows who took it and what was answered\nask() {\n  echo \"  you:   $1\"\n  xray \"$1\" > ~/scripts/.last\n  who=\"$(xray --json | jq -r .taker)\"\n  said=\"$(xray --json | jq -r '.steps[] | select(.kind == \"speak\") | .line')\"\n  echo \"  Emkay: $said\"\n  echo \"         ($who)\"\n  if [ -z \"$2\" ]; then return 0; fi\n  case \"$who\" in\n    *$2*) ok=$((ok + 1)) ;;\n    *) echo \"  ✗ expected $2\"; bad=$((bad + 1)) ;;\n  esac\n}\nresult() { echo; if [ $bad -eq 0 ]; then echo \"✓ all as the book says ($ok)\"; else echo \"✗ $bad not as the book says – send it with:  emkay debug --xray | issue \\\"Who Gets the Question\\\"\"; fi; }\n"
+ }
+}

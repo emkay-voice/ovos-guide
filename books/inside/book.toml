@@ -4,7 +4,7 @@ lead = "A whole voice assistant in a browser tab, taken apart one layer at a tim
 short = "A whole voice assistant in a browser tab, taken apart one layer at a time. What is ordinary OpenVoiceOS, what is only Emkay, and what can you take home with you?"
 order = 8
 hidden = true                # not on the shelf yet; take this line out when it is ready
-edition = "0.1"
+edition = "0.2"
 draft = true
 look = "paper"
 sky = "#8f2a22"
@@ -19,16 +19,6 @@ sky = "#8f2a22"
 deep = "#2f1014"
 light = "#ffb3a6"
 
-[planned]                    # chapters that aren't written yet
-01 = "Press Start"
-02 = "A whole computer in a tab"
-04 = "The small stand-ins"
-05 = "The face, the ears and the voice"
-06 = "Where does it keep things?"
-07 = "The control panel isn't ours"
-08 = "Eyes that see through walls"
-09 = "White text on black"
-10 = "A link that builds an Emkay"
-11 = "Yesterday's, today's and tomorrow's"
-12 = "Out of the browser"
-13 = "What can you take home?"
+[profile]                    # the Emkay that comes with the book: python tools/profile.py
+file = "whats-inside"
+description = "Read along and try it: the terminal is open beside Emkay, and the book's small scripts are in ~/scripts."

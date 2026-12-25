@@ -40,7 +40,7 @@ Then I looked at the one in the middle. Sixty-six packages, made by us. *There* 
 
 It wasn't.
 
-Take the one that plays Ludo. We made it. But there isn't a word in it about browsers. You can put it on a Raspberry Pi with an ordinary OpenVoiceOS, and it'll roll the dice there. It's the same with the fairy tales, the calculator, the lists and the teachers. **They're OVOS skills.** They only happen to have been made by somebody who also makes Emkay.
+Take the one that plays Ludo. We made it. But there isn't a word in it about browsers. You can put it on a Raspberry Pi with an ordinary OpenVoiceOS, and it'll roll the dice there. It's the same with the fairy tales, the calculator, the lists and the teachers. Even the terminal, which I'd have sworn belonged to Emkay, runs on a real machine as well. **They're made for OVOS.** They only happen to have been made by somebody who also makes Emkay.
 
 So that pile had to be split in two. On one side, everything that can run on any OVOS. On the other side, only what would make no sense outside a browser.
 
@@ -50,12 +50,11 @@ What was left?
 |---|---|
 | the Python that gets it all going, `emkay_mobile` | 12,500 |
 | the page itself: buttons, microphone, menus (JavaScript) | 13,900 |
-| the terminal | 10,500 |
 | six small plugins that let OVOS use the browser's sound, sensors and voices | 2,000 |
 
-**About 39,000 lines.** That's *Emkay*. Everything else, you could have somewhere else.
+**About 28,000 lines.** That's *Emkay*. Everything else, you could have somewhere else.
 
-It's around three in every hundred lines. I sat there for a moment and felt rather small. And then I thought that it was the best thing I'd found out in a long time.
+It's around two in every hundred lines. I sat there for a moment and felt rather small. And then I thought that it was the best thing I'd found out in a long time.
 
 ## Why it's good news
 
@@ -69,9 +68,9 @@ As it is:
 
 There's a catch, and you should have that as well. When somebody in Portugal *breaks* something, Emkay breaks while I'm asleep.
 
-## So why isn't it three in a hundred difficult?
+## So why isn't it two in a hundred difficult?
 
-Because they're the lines in between. Thirty-nine thousand lines, and nearly every one of them is about the same thing: **getting something that was made for a computer to believe that it's on one.**
+Because they're the lines in between. Twenty-eight thousand lines, and nearly every one of them is about the same thing: **getting something that was made for a computer to believe that it's on one.**
 
 OVOS says: *start a program for me.* In a browser, nobody can start a program. OVOS says: *put this file on the disk.* There's no disk. OVOS says: *play this through the speaker.* Which speaker?
 
