@@ -3,7 +3,6 @@ who = "For those who opened the lid"
 lead = "A whole voice assistant in a browser tab, taken apart one layer at a time. What is ordinary OpenVoiceOS, what is only Emkay, and what you can take home with you."
 short = "A whole voice assistant in a browser tab, taken apart one layer at a time. What is ordinary OpenVoiceOS, what is only Emkay, and what can you take home with you?"
 order = 8
-hidden = true                # not on the shelf yet; take this line out when it is ready
 edition = "0.2"
 draft = true
 look = "paper"

@@ -2,9 +2,10 @@
 
 ## 0.3 · 25 December 2026
 
+- The book is on the shelf, as a draft.
 - A new first chapter: *Where are we?* What a skill is, where it lives, what runs it, and what a script is.
 - A mark above every piece of code says where it belongs: in the skill, in the terminal, or at Python's prompt.
-- Every chapter has a *Try it*, with a script that puts the chapter's skill in place.
+- Nearly every chapter has a *Try it*, with a script that puts the chapter's skill in place.
 - For those who come from Emkay Blocks: a new chapter 11, *A block of your own*, and small boxes along the way. The later chapters have new numbers.
 
 ## 0.2 · 25 December 2026

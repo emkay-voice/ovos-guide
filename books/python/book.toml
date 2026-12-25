@@ -3,7 +3,6 @@ who = "For those who can say it in blocks"
 lead = "Enough to read a skill, dare to change it, and mend it when it breaks. Not a course. A bridge."
 short = "Enough Python to read a skill, dare to change it, and mend it when it breaks. Every line can be heard. Not a course, but a bridge."
 order = 9
-hidden = true                # not on the shelf yet; take this line out when it is ready
 edition = "0.3"
 draft = true
 look = "paper"
