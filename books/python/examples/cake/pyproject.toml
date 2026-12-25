@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-cake"
+version = "0.1.0"
+description = "Knows about cake - the skill of Just Enough Python"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["ovos-workshop>=0.0.15,<10.0.0"]
+
+[project.entry-points."opm.skill"]
+"ovos-skill-cake.guide" = "ovos_skill_cake:CakeSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_cake"]
+
+[tool.setuptools.package-data]
+ovos_skill_cake = ["locale/**/*"]

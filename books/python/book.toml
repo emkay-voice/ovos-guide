@@ -1,0 +1,37 @@
+title = "Just Enough Python"
+who = "For those who can say it in blocks"
+lead = "Enough to read a skill, dare to change it, and mend it when it breaks. Not a course. A bridge."
+short = "Enough Python to read a skill, dare to change it, and mend it when it breaks. Every line can be heard. Not a course, but a bridge."
+order = 9
+hidden = true                # not on the shelf yet; take this line out when it is ready
+edition = "0.1"
+draft = true
+look = "paper"
+sky = "#7a5a00"
+colours = ["#a87b00", "#ffd23f", "#1b1500"]
+pdf = "python-guide.pdf"
+
+[cover]
+title = [["Just Enough", 142], ["Python", 160]]
+says = ["Enough to read a skill, dare to", "change it, and mend it when it breaks"]
+who = "for those who can say it in blocks"
+sky = "#7a5a00"
+deep = "#2a1f05"
+light = "#ffe08a"
+
+[planned]                    # chapters that aren't written yet
+02 = "The empty space at the front"
+03 = "What the @ is for"
+04 = "Somebody else's work"
+05 = "Boxes with names on"
+07 = "If there is cake"
+08 = "Round and round"
+09 = "Who is self?"
+10 = "The red text is trying to help"
+11 = "Let the editor whisper"
+12 = "Somebody else's skill"
+13 = "Over the bridge"
+
+[profile]                    # the Emkay that comes with the book: python tools/profile.py
+file = "just-enough-python"
+description = "Read along and try it: the terminal is open beside Emkay, and the book's cake skill is in ~/scripts."
