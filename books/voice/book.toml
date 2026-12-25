@@ -3,7 +3,6 @@ who = "For half-nerds with ears"
 lead = "How a computer hears its name, writes down what you say and talks back. A book you can listen to."
 short = "How a computer hears its name, writes down what you say, and talks back. A book you can listen to."
 order = 6
-hidden = true                # not on the shelf yet; take this line out when it is ready
 edition = "0.2"
 draft = true
 look = "paper"

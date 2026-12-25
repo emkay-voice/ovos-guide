@@ -218,7 +218,7 @@ def shelf(books):
     ask = "".join(f'<script>if(new URLSearchParams(location.search).has("have"))location.replace("{b.slug}/"+location.search)</script>' for b in old)
     (OUT / "index.html").write_text(document(SHELF, look("front"), f"""<main><div class="hello"><h1>{SHELF}</h1><p class="lead">{text}</p></div>
 <div class="shelf">{cards}</div>
-<div class="how"><h2>Books that keep up</h2><p>The code in them is fetched from the real thing, and every night their examples are run again in a real assistant. When something changes, so does the book.
+<div class="how"><h2>Books that keep up</h2><p>Everything in them has been tried in a real assistant. The two big guides are even tried again every night, and when something changes, so does the book.
 <a href="{REPO}">See how it's done</a>, or <a href="{REPO}/issues">tell me</a> what is missing.</p></div>
 <nav class="foot"><a href="{REPO}">The guides on GitHub</a><a href="https://openvoiceos.org/">OpenVoiceOS</a><a href="https://emkay.ai/">Emkay</a></nav></main>""",
         '<link rel="icon" href="icon.svg">' + ask + social(SHELF, text, URL, f"{URL}{books[0].slug}/images/cover.jpg")))

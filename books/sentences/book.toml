@@ -3,7 +3,6 @@ who = "For the curious"
 lead = "How a computer takes a sentence apart, and builds a new one. One small sentence, followed all the way in and all the way out again."
 short = "What happens to a sentence when a computer has to understand it, and how does it build one to answer with? One small sentence, followed all the way in and out again. Hardly any code."
 order = 3
-hidden = true                # not on the shelf yet; take this line out when it is ready
 edition = "0.1"
 draft = true
 look = "paper"

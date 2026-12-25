@@ -3,7 +3,6 @@ who = "For those who make skills"
 lead = "There are fifty skills in the room and one question. How OVOS decides who answers, and what to do when it chooses the wrong one."
 short = "Fifty skills in the room, and one question. How OVOS decides who answers, and what to do when it chooses wrong. Detective work, with a little Python."
 order = 7
-hidden = true                # not on the shelf yet; take this line out when it is ready
 edition = "0.2"
 draft = true
 look = "paper"

@@ -3,7 +3,6 @@ who = "For those who have made something"
 lead = "How to ask, fix and share in the OVOS universe. One small mistake, from the moment you find it until your correction is part of the real thing."
 short = "One small mistake, from the moment you find it until your correction is part of the real thing. In the browser, in Code or in the terminal, whichever you like."
 order = 4
-hidden = true                # not on the shelf yet; take this line out when it is ready
 edition = "0.2"
 draft = true
 look = "paper"

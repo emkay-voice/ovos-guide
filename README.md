@@ -1,7 +1,7 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/icon.svg' width='50' height='50' style='vertical-align:bottom'/> Guides to the OVOS Universe
 
 Free books about [OpenVoiceOS](https://openvoiceos.org/), the open voice assistant. The examples run in your browser, in
-[Emkay](https://emkay.ai), so you can try everything while you read. The books keep themselves up to date.
+[Emkay](https://emkay.ai), so you can try everything while you read. The two guides keep themselves up to date.
 
 **[See them all on the shelf: emkay.ai/ovos-guide](https://emkay.ai/ovos-guide/)**
 
@@ -9,8 +9,13 @@ Free books about [OpenVoiceOS](https://openvoiceos.org/), the open voice assista
 |---|---|
 | <a href="https://emkay.ai/ovos-guide/universe/"><img src="books/universe/images/cover.jpg" alt="The cover of A Guide to the OVOS Universe" width="230"></a> | **[A Guide to the OVOS Universe](https://emkay.ai/ovos-guide/universe/)**<br>*For nerds and half-nerds*<br><br>The whole story, from the moment you say something until you get an answer: skills, plugins, faces, houses, specifications and a machine of your own. 23 chapters, to be read from one end to the other.<br><br>[Read it online](https://emkay.ai/ovos-guide/universe/) · [PDF](https://emkay.ai/ovos-guide/universe/ovos-guide.pdf) · [What is new](books/universe/CHANGES.md) · [in this repo](books/universe) |
 | <a href="https://emkay.ai/ovos-guide/mini/"><img src="books/mini/images/cover.jpg" alt="The cover of My First Guide to the OVOS Universe" width="230"></a> | **[My First Guide to the OVOS Universe](https://emkay.ai/ovos-guide/mini/)**<br>*For the mini-nerds ;-)*<br><br>Teach a talking robot to check for monsters, blame the dog and keep a secret. From about 12 years, with no account, no password and no data centre. 13 chapters, and pages for teachers and parents.<br><br>[Read it online](https://emkay.ai/ovos-guide/mini/) · [PDF](https://emkay.ai/ovos-guide/mini/mini-guide.pdf) · [What is new](books/mini/CHANGES.md) · [in this repo](books/mini) |
+| <a href="https://emkay.ai/ovos-guide/sentences/"><img src="books/sentences/images/cover.jpg" alt="The cover of Set a Timer for Tuesday at Two" width="230"></a> | **[Set a Timer for Tuesday at Two](https://emkay.ai/ovos-guide/sentences/)**<br>*For the curious*<br><br>What happens to a sentence when a computer has to understand it, and how does it build one to answer with? One small sentence, followed all the way in and out again. Hardly any code. 14 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/sentences/) · [PDF](https://emkay.ai/ovos-guide/sentences/sentences-guide.pdf) · [What is new](books/sentences/CHANGES.md) · [in this repo](books/sentences) |
+| <a href="https://emkay.ai/ovos-guide/pull-request/"><img src="books/pull-request/images/cover.jpg" alt="The cover of Your First Pull Request" width="230"></a> | **[Your First Pull Request](https://emkay.ai/ovos-guide/pull-request/)**<br>*For those who have made something*<br><br>One small mistake, from the moment you find it until your correction is part of the real thing. In the browser, in Code or in the terminal, whichever you like. 13 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/pull-request/) · [PDF](https://emkay.ai/ovos-guide/pull-request/pull-request-guide.pdf) · [What is new](books/pull-request/CHANGES.md) · [in this repo](books/pull-request) |
+| <a href="https://emkay.ai/ovos-guide/house/"><img src="books/house/images/cover.jpg" alt="The cover of What Leaves the House?" width="230"></a> | **[What Leaves the House?](https://emkay.ai/ovos-guide/house/)**<br>*For everybody with something that listens*<br><br>What does a talking gadget hear, what does it keep, and what does it send away? Privacy you can check for yourself. No code, and no need to believe anybody. 9 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/house/) · [PDF](https://emkay.ai/ovos-guide/house/house-guide.pdf) · [What is new](books/house/CHANGES.md) · [in this repo](books/house) |
+| <a href="https://emkay.ai/ovos-guide/voice/"><img src="books/voice/images/cover.jpg" alt="The cover of A Voice of Its Own" width="230"></a> | **[A Voice of Its Own](https://emkay.ai/ovos-guide/voice/)**<br>*For half-nerds with ears*<br><br>How a computer hears its name, writes down what you say, and talks back. A book you can listen to. 9 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/voice/) · [PDF](https://emkay.ai/ovos-guide/voice/voice-guide.pdf) · [What is new](books/voice/CHANGES.md) · [in this repo](books/voice) |
+| <a href="https://emkay.ai/ovos-guide/question/"><img src="books/question/images/cover.jpg" alt="The cover of Who Gets the Question?" width="230"></a> | **[Who Gets the Question?](https://emkay.ai/ovos-guide/question/)**<br>*For those who make skills*<br><br>Fifty skills in the room, and one question. How OVOS decides who answers, and what to do when it chooses wrong. Detective work, with a little Python. 9 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/question/) · [PDF](https://emkay.ai/ovos-guide/question/question-guide.pdf) · [What is new](books/question/CHANGES.md) · [in this repo](books/question) |
 
-**They are both drafts.** You can read them from end to end, but they have mistakes in them that nobody has found yet. If you find one, or
+**They are all drafts.** You can read them from end to end, but they have mistakes in them that nobody has found yet. If you find one, or
 something is hard to understand, please [tell me](https://github.com/emkay-voice/ovos-guide/issues). For looking things up there is
 [OVOS' technical manual](https://openvoiceos.github.io/beta-technical-manual/).
 
@@ -20,13 +25,18 @@ The books are written by [Andreas Lorensen](https://github.com/andlo). A few rul
 
 - **What it says has been tried.** The examples are real skills, the pictures are from a real Emkay, and the answers are what it answered.
 - **One book, one folder.** A book is Markdown and pictures. Everything else is made from that: the web pages, the PDF, the edition number.
-- **Your own Emkay.** Each book comes with a profile: one link starts an Emkay with the terminal open and the book's experiments in it.
+- **Your own Emkay.** Three of the books come with a profile: one link starts an Emkay with the terminal open and the book's experiments in it.
 - **The code isn't copied.** Where a book shows OVOS' own code, it is fetched from the repo it lives in.
 
 ```
 books/
   universe/          A Guide to the OVOS Universe
   mini/              My First Guide to the OVOS Universe
+  sentences/         Set a Timer for Tuesday at Two
+  pull-request/      Your First Pull Request
+  house/             What Leaves the House?
+  voice/             A Voice of Its Own
+  question/          Who Gets the Question?
     book.toml          title, who it is for, colours, edition, draft or not
     chapters/          the text
     images/            the cover, the pictures, and what the terminal answered
@@ -43,7 +53,7 @@ each passage was last read against.
 
 ## How they stay true
 
-Every night a [workflow](.github/workflows/nightly.yml) asks if the books still tell the truth:
+Every night a [workflow](.github/workflows/nightly.yml) asks if `universe` and `mini` still tell the truth (the five others aren't in it yet):
 
 | When this changes | What happens |
 |---|---|

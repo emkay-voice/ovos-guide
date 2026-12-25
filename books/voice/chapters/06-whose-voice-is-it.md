@@ -39,6 +39,8 @@ So **who** has reserved all those rights? It isn't Alan, as far as I can see. It
 
 Does it matter? If you've got him in your kitchen, I can't imagine that anybody minds. But if you build something with him in it and **sell** it, you've got a label in the neck that says no. And the person you'd have to ask has moved out.
 
+In Emkay, we've kept him. Nobody's selling it, and he's been part of this from the beginning. But now it [says so on the label](https://github.com/emkay-voice/ovos-tts-plugin-piper-browser#the-voices), where you can see it.
+
 That's what labels are for. They're not there for the day when everybody's friends.
 
 :::warn I'm not a lawyer
