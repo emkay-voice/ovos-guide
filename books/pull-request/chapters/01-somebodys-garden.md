@@ -80,6 +80,22 @@ There's more than one way to do each of these things, and none of them is the *r
 
 Choose one, and skip the others. You can change your mind in the next chapter.
 
+:::warn Which terminal?
+When it says ⬛ in this book, it means a terminal **on a real computer**, with `git` and [`gh`](https://cli.github.com/) installed. The one in [Emkay](https://app.emkay.ai) looks the same, but it lives in a browser, and GitHub won't speak git with a browser. It hasn't got `gh`, and its `git` can only fetch and look: `clone`, `status`, `diff`, `pull` and `log`.
+
+It's good at something else. There you can fetch a skill, change it, and **hear** whether it's right, with nothing to install:
+
+```
+git clone github.com/OpenVoiceOS/ovos-skill-count
+cd ovos-skill-count
+nano ovos_skill_count/__init__.py
+emkay skills load .
+git diff
+```
+
+(It fetches one file at a time, so choose a small skill. The one with the timers has nearly five thousand of them, and takes for ever.) Then you do the sending in the browser. (🌐)
+:::
+
 :::warn
 You can **look** at everything without an account. To *say* or *send* something you need one. It's free. (GitHub has one rule about age: you must be 13.) What you write there can be read by everybody, also in ten years, so choose a name you can live with, and don't put your address in it.
 :::
