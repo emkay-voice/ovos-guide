@@ -1,15 +1,15 @@
-# 2. The empty space at the front
+# 3. The empty space at the front
 
 Here are two programs. Have a good look at them.
 
-```python
+```python skill
 cakes = 3
 if cakes == 0:
     self.speak("There is no cake.")
     self.speak("I am sorry.")
 ```
 
-```python
+```python skill
 cakes = 3
 if cakes == 0:
     self.speak("There is no cake.")
@@ -44,7 +44,7 @@ The empty space at the start of a line. In most other languages it's only there 
 
 There were two boxes in the cake skill already:
 
-```python
+```python read
 class CakeSkill(OVOSSkill):
 
     @intent_handler("cake.intent")
@@ -56,21 +56,21 @@ Four spaces in: *this belongs to the skill*. Eight in: *this belongs to handle_c
 
 So what if you want it to do two things? You write a line more, right under the last one and just as far in:
 
-```python
+```python skill
         self.speak("There is cake.")
         self.speak("And tea.")
 ```
 
 And if it's only gone in *half* way?
 
-```python
+```python skill
         self.speak("There is cake.")
     self.speak("And tea.")
 ```
 
 Then it isn't in `handle_cake` any longer. It belongs to the skill itself, and is done at once, when the skill's being put together. There's nobody there yet who can speak:
 
-```
+```text says
 Failed to load skill: ovos-skill-cake.guide (name 'self' is not defined)
 ```
 
@@ -80,7 +80,7 @@ An odd answer to a missing tab, isn't it? *self isn't defined.* But it's right. 
 
 This is the worst one. I wanted to give the skill one more thing it could do. I put it at the bottom:
 
-```python
+```python skill
     @intent_handler("cake.intent")
     def handle_cake(self, message):
         self.speak("There is cake.")
@@ -102,7 +102,7 @@ I tried pushing it *all* the way out, too. The same thing: `1 intents`. Then it 
 
 There's a key on the keyboard that makes a big space in one go. It looks just like four spaces. It isn't.
 
-```
+```text says
 __init__.py, line 10: inconsistent use of tabs and spaces in indentation
 ```
 
@@ -111,15 +111,21 @@ __init__.py, line 10: inconsistent use of tabs and spaces in indentation
 A proper code editor fixes it by itself: when you press the tab key, it puts in four spaces. In `nano`, just use the space bar.
 
 :::try
-Get a fresh cake, `bash ~/scripts/01-cake.sh`, and open it:
+This puts the first of the two programs in the cake skill:
 
+```text terminal
+bash ~/scripts/03-space.sh
 ```
+
+It says nothing, just as it should. Now open it:
+
+```text terminal
 nano ~/cake/ovos_skill_cake/__init__.py
 ```
 
-Put the first program at the top of this chapter into `handle_cake`. Remember that it has to be pushed in, all of it. Then load it, and ask. Then take away four spaces from one line, and ask again.
+Take away four spaces in front of the last line. Save, load, and ask again.
 
-```
+```text terminal
 emkay skills load ~/cake
 xray "is there any cake left"
 ```

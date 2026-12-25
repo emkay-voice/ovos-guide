@@ -1,4 +1,4 @@
-# 11. Let the editor whisper
+# 13. Let the editor whisper
 
 We've been using `nano` up to now, and that's been on purpose. It doesn't help you with anything. It was only you and the letters, and that way you got to see what's really there.
 
@@ -6,7 +6,11 @@ But nobody works like that. When you're going to write something that's longer t
 
 [**Emkay Code**](https://code.emkay.ai) is a code editor in the browser. There's nothing to install on your computer. The skill's on the left, and on the right is an Emkay that's got the skill in it. Every time you save, it's loaded again.
 
-The first time, it takes [three clicks to get it going](https://dev.emkay.ai/code/start/). Then choose **New skill…** → *A plain skill*, and call it *cake*.
+:::try
+This is the only chapter that isn't in the book's Emkay. Everything here is done in Emkay Code.
+:::
+
+The first time, it takes [three clicks to get it going](https://dev.emkay.ai/code/start/). Then choose **New skill…** → *A plain skill*, and call it *cake*. There's something in it already. Take that out, and put the nine lines from chapter 2 there instead.
 
 ## Hold the mouse over it
 
@@ -14,7 +18,7 @@ This is the best one. Hold the mouse over a word, and **wait a moment**:
 
 ![The mouse is over speak in the cake skill, and a box says: speak(utterance: str, expect_response: bool = False, …). Speak a sentence.](../images/hover.png)
 
-It tells you what it is and what it can do. You can do that with everything: `intent_handler`, `OVOSSkill`, `random.choice`. It's the same thing you got from `help( )` in chapter 4, only without having to leave what you're doing.
+It tells you what it is and what it can do. You can do that with everything: `intent_handler`, `OVOSSkill`, `random.choice`. It's the same thing you got from `help( )` in chapter 5, only without having to leave what you're doing.
 
 There's a lot of text in it. You only need to read the top line:
 
@@ -26,7 +30,7 @@ There's a lot of text in it. You only need to read the top line:
 
 *Expect response*? You read on: it's for making Emkay listen straight away when it's finished speaking. So now you know how to ask somebody a question. You didn't look it up. It was there, under the mouse.
 
-```python
+```python skill
         self.speak("Would you like some cake?", expect_response=True)
 ```
 
@@ -52,7 +56,7 @@ And when you write the first bracket, `self.speak(`, then the top line from befo
 
 A wavy line under something means: *are you sure?*
 
-This one's caught the mistake from chapter 3, the one that doesn't say anything. `cake.intent` isn't there. In the terminal you got `0 intents` and had to go looking in the log. Here it's told you **before you've even saved**. And if you press *Quick Fix*, it makes the file for you.
+This one's caught the mistake from chapter 4, the one that doesn't say anything. `cake.intent` isn't there. In the terminal you got `0 intents` and had to go looking in the log. Here it's told you **before you've even saved**. And if you press *Quick Fix*, it makes the file for you.
 
 Hold the mouse over `"cake.intent"` when it *is* there, and it shows you the sentences that are in it. Hold down Ctrl and click, and you're there.
 
@@ -74,7 +78,7 @@ That's also why it doesn't say anything until Emkay's started. And the first tim
 
 ## It's allowed to be wrong
 
-It helps with *how a thing's spelt*. It doesn't help with *whether it was a good idea*. The skill from chapter 7 that says *My favourite* to everything? Not a single wavy line.
+It helps with *how a thing's spelt*. It doesn't help with *whether it was a good idea*. The skill from chapter 8 that says *My favourite* to everything? Not a single wavy line.
 
 It's the one sitting next to you with the dictionary. You're the one who's writing.
 

@@ -1,8 +1,8 @@
-# 3. What the @ is for
+# 4. What the @ is for
 
 This one:
 
-```python
+```python read
     @intent_handler("cake.intent")
     def handle_cake(self, message):
 ```
@@ -25,7 +25,7 @@ A line with an `@` in front that's put right on top of a `def`, and does somethi
 
 ## Two rooms
 
-```python
+```python skill
     @intent_handler("cake.intent")
     def handle_cake(self, message):
         self.speak("There is cake.")
@@ -39,7 +39,7 @@ A line with an `@` in front that's put right on top of a `def`, and does somethi
 
 You could also put **two notes on the same door**:
 
-```python
+```python skill
     @intent_handler("cake.intent")
     @intent_handler("eat.intent")
     def handle_cake(self, message):
@@ -48,11 +48,21 @@ You could also put **two notes on the same door**:
 
 It works! Both sentences lead into the same room.
 
+:::try
+Here's the skill with two rooms:
+
+```text terminal
+bash ~/scripts/04-notes.sh
+```
+
+It asks both questions. Then open it, and take away one of the notes. How many intents does it say when you load it?
+:::
+
 ## Two rooms with the same name
 
 But look out for this one. It happens when you've copied something and only changed half of it:
 
-```python
+```python skill
     @intent_handler("cake.intent")
     def handle_cake(self, message):
         self.speak("There is cake.")
@@ -76,11 +86,11 @@ It starts. It says that all's well. It says `0 intents`.
 
 You have to look in the log to find it:
 
-```
+```text terminal
 ologs | grep "Unable"
 ```
 
-```
+```text says
 ERROR - Unable to find "cakes.intent"
 ```
 
@@ -104,7 +114,7 @@ You don't have to learn them. It's only so that you'll recognise them when you o
 :::break Notes and rooms
 There are three notes and two rooms here. What's going to happen? What will the number be? Guess, and then try it.
 
-```python
+```python skill
     @intent_handler("cake.intent")
     def handle_a(self, message):
         self.speak("A")
@@ -115,7 +125,7 @@ There are three notes and two rooms here. What's going to happen? What will the 
         self.speak("B")
 ```
 
-(You'll have to make the file `eat.intent` yourself. It goes next to the other one, in `~/cake/ovos_skill_cake/locale/en-US/`.)
+(`eat.intent` is there already, if you use `04-notes.sh`. It's next to the other one, in `~/cake/ovos_skill_cake/locale/en-US/`.)
 :::
 
 ## Look it up

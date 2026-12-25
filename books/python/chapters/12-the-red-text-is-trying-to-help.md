@@ -1,8 +1,18 @@
-# 10. The red text is trying to help
+# 12. The red text is trying to help
 
-Then one day, this comes:
+:::try
+This skill falls over when you ask it:
 
+```text terminal
+bash ~/scripts/12-red.sh
 ```
+
+*An error occurred while processing a request in Cake Skill*, says Emkay. Then write `ologs -l error`, and go down to the bottom.
+:::
+
+There it is:
+
+```text says
 Traceback (most recent call last):
   File "/lib/emkay/ovos_utils/events.py", line 74, in wrapper
     handler(message)
@@ -50,7 +60,7 @@ The way back. Who called whom, right up to the one where it broke. The latest is
 
 In Emkay it's in the log. When it says *An error occurred while processing a request in Cake Skill*, go to the terminal:
 
-```
+```text terminal
 ologs -l error
 ```
 
@@ -58,7 +68,7 @@ ologs -l error
 
 And there's a shortcut. `xray` shows the last line of it, right where you're standing:
 
-```
+```text terminal
 $ xray "is there any cake left"
     …
     0.91s  ✗ CakeSkill.handle_cake: "unsupported operand type(s) for /: 'str' and 'int'"
@@ -70,10 +80,10 @@ There are a good sixty kinds of errors in Python. You'll meet these ones:
 
 | It says | It means | Look for |
 |---|---|---|
-| `SyntaxError` | *I can't read this* | a mark that's missing (chapter 6) |
+| `SyntaxError` | *I can't read this* | a mark that's missing (chapter 7) |
 | `NameError` | *I don't know that word* | spelling, `self.`, or an `import` you forgot |
 | `AttributeError` | *it hasn't got one of those* | spelling, after a dot |
-| `TypeError` | *wrong kind of thing* | text and numbers (chapter 5) |
+| `TypeError` | *wrong kind of thing* | text and numbers (chapter 6) |
 | `KeyError`, `IndexError` | *there isn't one of those in here* | what's in the box? |
 | `ModuleNotFoundError` | *there's no shop called that* | spelling, or `pyproject.toml` |
 
@@ -81,7 +91,7 @@ There are a good sixty kinds of errors in Python. You'll meet these ones:
 
 When the letter isn't enough, then you have to ask for yourself. The best tool for that is one line long:
 
-```python
+```python skill
         self.log.info(f"cakes is {cakes!r}")
 ```
 
@@ -93,7 +103,7 @@ You might think that's only for beginners. It isn't. It's what they do after thi
 
 There's a way of making all errors go away. You'll see it here and there, and it looks clever:
 
-```python
+```python skill
         try:
             self.speek("There is cake.")
         except Exception:
@@ -106,7 +116,7 @@ I put it in. No error! It started, it heard the question, and it said nothing. T
 
 **Never throw the letter away unread.** If you want to catch an error, then do it because you know *which* one's coming, and have something better to say:
 
-```python
+```python skill
         try:
             number = int(message.data["number"])
         except ValueError:

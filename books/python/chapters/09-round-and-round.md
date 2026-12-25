@@ -1,6 +1,6 @@
-# 8. Round and round
+# 9. Round and round
 
-```python
+```python skill
         for kind in ["carrot", "chocolate", "apple"]:
             self.speak(f"There is {kind} cake.")
 ```
@@ -9,13 +9,25 @@
 
 *For each one in the list: take it, call it* kind*, and do this.* When there aren't any more, it's finished.
 
-`kind` is a box, just like in chapter 5. You think up the name yourself. It gets something new in it for every round.
+`kind` is a box, just like in chapter 6. You think up the name yourself. It gets something new in it for every round.
+
+:::try
+```text terminal
+bash ~/scripts/09-loops.sh
+```
+
+Then open it, and put your own cakes in the list. How many can it say before you can't bear it any more?
+:::
+
+:::blocks
+It's under **Repeat**: *for each item in list*. *Repeat 10 times* is there too, and that one's called `range` in Python.
+:::
 
 ## Three times
 
 If you just want something done three times, there's `range`:
 
-```python
+```python skill
         for n in range(3):
             self.speak(f"Cake number {n}.")
 ```
@@ -36,7 +48,7 @@ Try it out loud. *There is carrot cake. There is chocolate cake. There is apple 
 
 So for a voice, you nearly always want to **gather it up first**, and then say it once:
 
-```python
+```python skill
         kinds = ["carrot", "chocolate", "apple"]
         self.speak("There is " + " and ".join(kinds) + ".")
 ```
@@ -51,7 +63,7 @@ It's one of the differences between making something that *writes* and something
 
 A loop with an `if` in it. You can do an awful lot with just those two:
 
-```python
+```python skill
         good = []
         for kind in kinds:
             if kind != "carrot":
@@ -62,7 +74,7 @@ A loop with an `if` in it. You can do an awful lot with just those two:
 
 You'll see the same thing written on one line. It's called a *list comprehension*, and it's only shorthand:
 
-```python
+```python skill
         good = [kind for kind in kinds if kind != "carrot"]
 ```
 
@@ -70,7 +82,7 @@ Read it from the middle: *for each kind in kinds, if it isn't carrot: kind.* You
 
 ## The one that never stops
 
-```python
+```python read
         while cakes > 0:
             self.speak("Yum.")
 ```
@@ -79,7 +91,7 @@ Read it from the middle: *for each kind in kinds, if it isn't carrot: kind.* You
 
 How long is that? There's nobody eating any! Inside the loop, there isn't anything that makes `cakes` smaller. So it's going to say *yum* until the end of the world, or until you pull out the plug.
 
-```python
+```python skill
         while cakes > 0:
             self.speak("Yum.")
             cakes = cakes - 1

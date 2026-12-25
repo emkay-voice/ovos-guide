@@ -12,3 +12,4 @@ a.wide{width:auto!important;margin:0!important}.lookup{break-inside:avoid;paddin
 .part{font-size:12.5pt;margin:5mm 0 1mm}ol.toc li{padding:.6mm 0}ol.toc a{text-decoration:none}
 ol.toc{list-style:none;padding:0;margin:0}ol.toc a{display:flex;gap:2.5mm}ol.toc b{min-width:6mm;text-align:right;color:#0b67a8}
 ol.toc .soon{display:flex;gap:2.5mm;color:#7b8694}ol.toc .soon b{color:inherit}ol.toc i{font-size:.85em}.box{break-inside:avoid;margin:6mm 0;padding:1mm 5mm 2mm}.box.long{break-inside:auto}.machine{display:none}
+.where{font-size:7.6pt;margin:3mm 0 -1.6mm;break-after:avoid}

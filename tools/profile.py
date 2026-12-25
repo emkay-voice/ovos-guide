@@ -5,6 +5,7 @@
 
 The name and what it says are under [profile] in book.toml. A script from the book's scripts/*.sh goes in as it is.
 `#files <folder>` in one becomes the lines that write that folder's files, so the reader's skill is the tested one.
+`#files <folder> as <name>` writes them in ~/<name>.
 """
 import base64, json, pathlib, sys, tomllib
 
@@ -15,11 +16,12 @@ def quoted(line):
     return '"' + line.replace("\\", "\\\\").replace('"', '\\"').replace("$", "\\$").replace("`", "\\`") + '"'
 
 
-def files(book, folder):
+def files(book, folder, _as=None, name=None):
     base = book / folder
     out, made = [], set()
     for f in sorted(base.rglob("*")):
         rel = f.relative_to(base.parent)
+        rel = pathlib.Path(name, *rel.parts[1:]) if name else rel
         if not f.is_file() or "tests" in rel.parts or "test" in rel.parts or "__pycache__" in rel.parts or ".egg-info" in str(rel) or any(p.startswith(".") for p in rel.parts):
             continue
         if str(rel.parent) not in made:
@@ -36,7 +38,7 @@ def build(book):
     for f in sorted((book / "scripts").glob("*.sh")):
         lines = []
         for line in f.read_text().split("\n"):
-            lines += files(book, line.split()[1]) if line.startswith("#files ") else [line]
+            lines += files(book, *line.split()[1:]) if line.startswith("#files ") else [line]
         scripts[f.name] = "\n".join(lines)
         assert len(scripts[f.name]) <= 20000, f"{f.name} is too long for a profile"
     assert len(scripts) <= 20, "a profile holds 20 scripts"

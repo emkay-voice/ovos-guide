@@ -26,3 +26,4 @@ a.pic,a.wide{display:block}@media(min-width:1100px){a.wide{width:66rem;margin-le
 .note{border-left:4px solid #d3202a;padding:.1rem 1.1rem;margin:1.6rem 0}
 .box{margin:1.9rem 0;padding:.2rem 1.2rem .6rem;border-radius:12px;border:1px solid var(--line);border-left:5px solid var(--c,#0d7fc0);background:color-mix(in srgb,var(--c,#0d7fc0) 7%,var(--bg))}.box h3{margin:.8rem 0 .2rem;font-size:1.05rem;display:flex;gap:.55rem;align-items:center}.box h3 em{font-style:normal}
 .try{--c:#1fa35c}.word{--c:#d39e00}.break{--c:#e0523f}.hood{--c:#6b7688}.mission{--c:#6d4bd0}.warn{--c:#e07b1f}.teacher{--c:#1d7fc4}
+.where{font:600 .78rem Inter,system-ui,sans-serif;color:#5b6b7f;margin:1.1rem 0 -.75rem}.where+pre{border-left:4px solid #8a97a8}.where.skill+pre,.where.file+pre{border-color:#22a7f0}.where.terminal+pre{border-color:#3fb950}.where.prompt+pre{border-color:#e3b341}

@@ -1,8 +1,8 @@
-# 13. Over the bridge
+# 15. Over the bridge
 
-Here's the cake skill again. It's grown a bit.
+Here's the cake skill again. It's grown a bit. You can get it with `bash ~/scripts/15-tin.sh`.
 
-```python
+```python read
 import random
 
 from ovos_workshop.decorators import intent_handler
@@ -44,8 +44,8 @@ class CakeSkill(OVOSSkill):
 If you can do that, then you've got over the bridge. It was that that was the other side.
 
 :::try
-```
-bash ~/scripts/13-tin.sh
+```text terminal
+bash ~/scripts/15-tin.sh
 ```
 
 It says: *Is there any cake left? Give me some cake. I have baked a lemon cake. What is in the cake tin?*
@@ -57,13 +57,13 @@ Go on by yourself, until the tin's empty.
 
 I promised that something would come back and bite me. It's this line:
 
-```python
+```python read
         self.settings["tin"] = list(self.tin)
 ```
 
 At first, I'd written:
 
-```python
+```python read
         self.settings["tin"] = self.tin
 ```
 
@@ -71,7 +71,7 @@ It's shorter, and it looks right. It *worked*, as well. I ate all the cakes, one
 
 They'd come back!
 
-It took me a while. `self.settings["tin"] = self.tin` doesn't make a new list. It puts **one more name on the same one**. (Did you try that thing with *mine* and *yours* in chapter 5?) So when I took a cake out of the tin, it disappeared from the settings too, *at the same moment*. When I then said *save this!*, the settings compared the old with the new and saw that they were the same. *Nothing's changed,* they thought. *There's nothing to save.*
+It took me a while. `self.settings["tin"] = self.tin` doesn't make a new list. It puts **one more name on the same one**. (Did you try that thing with *mine* and *yours* in chapter 6?) So when I took a cake out of the tin, it disappeared from the settings too, *at the same moment*. When I then said *save this!*, the settings compared the old with the new and saw that they were the same. *Nothing's changed,* they thought. *There's nothing to save.*
 
 `list(self.tin)` makes a **copy**. Then there are two, and one can see that they're different.
 

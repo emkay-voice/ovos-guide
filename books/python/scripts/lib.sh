@@ -4,6 +4,11 @@ bad=0
 title() { echo; echo "━━ $1 ━━"; }
 step() { echo; echo "▶ $1"; }
 pause() { sleep $1; }
+# fresh – makes room for a new ~/cake. The one that was there is kept in ~/cake-before
+fresh() {
+  cd ~
+  if [ -d cake ]; then rm -rf cake-before; mv cake cake-before; echo "(Your last cake is in ~/cake-before.)"; fi
+}
 # ask "sentence" skill – says it, shows who took it and what was answered
 ask() {
   echo "  you:   $1"

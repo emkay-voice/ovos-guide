@@ -1,8 +1,8 @@
-# 7. If there is cake
+# 8. If there is cake
 
 Up to now, the skill's said that there's cake whatever happens. That's a lie, and everybody knows it.
 
-```python
+```python skill
         cakes = 3
         if cakes > 0:
             self.speak("There is cake.")
@@ -14,7 +14,7 @@ You know this one already. It's the *if* block. Colon at the end, and what belon
 
 If there are more than two ways it can go, there's a word that's been squashed: `elif`. *Else, if.*
 
-```python
+```python skill
         hour = datetime.now().hour
         if hour < 10:
             self.speak("Cake for breakfast?")
@@ -29,6 +29,10 @@ If there are more than two ways it can go, there's a word that's been squashed: 
 It goes **from the top**, and takes the first one that's true. The rest are skipped. At nine o'clock, `hour < 17` is true too, but it never gets that far.
 
 So the order matters. What would happen if you swapped the first two round?
+
+:::blocks
+It's the one called *if … do*, under **If**. If you'd like *else* or *else if*, then press the small cogwheel on it. In Python you just write another line.
+:::
 
 ## What you can ask
 
@@ -46,7 +50,7 @@ It reads nearly like English. That's why it's so easy to get it wrong. Look here
 
 ## The one that sounds right
 
-```python
+```python skill
         kind = "carrot"
         if kind == "chocolate" or "vanilla":
             self.speak("My favourite.")
@@ -62,7 +66,7 @@ Python reads it like this: *is kind equal to "chocolate"?* No. ***Or:*** *is "va
 
 There's no error message. It's perfectly good Python, it just doesn't mean what you meant. This is how you say it:
 
-```python
+```python skill
         if kind in ["chocolate", "vanilla"]:
 ```
 
@@ -72,11 +76,21 @@ I read that one aloud to myself: *if the kind is **in** this list*. Then it's ri
 `True` and `False`, with capital letters. They're the only two answers there are in an `if`. But Python also has an opinion on everything else: `0`, `""`, `[]` and `None` count as no. **Everything else counts as yes.** Including `"no"`.
 :::
 
+:::try
+Here's the one that says *My favourite* to everything:
+
+```text terminal
+bash ~/scripts/08-if.sh
+```
+
+Open it, and mend the `if` line. Then try `kind = "vanilla"` as well. Was it right both times?
+:::
+
 ## Empty is no
 
 That last bit's rather handy, though:
 
-```python
+```python skill
         cakes = ["carrot", "chocolate"]
         if cakes:
             self.speak("There is cake.")
@@ -88,16 +102,16 @@ That last bit's rather handy, though:
 
 ## Three isn't more than two
 
-```python
+```python skill
         cakes = "3"
         if cakes > 2:
 ```
 
-```
+```text says
 '>' not supported between instances of 'str' and 'int'
 ```
 
-You can translate that one by yourself now, can't you? `str` is text and `int` is a number. *I can't tell you if a word is bigger than a number.* What's in the box? (Chapter 5.)
+You can translate that one by yourself now, can't you? `str` is text and `int` is a number. *I can't tell you if a word is bigger than a number.* What's in the box? (Chapter 6.)
 
 And text is fussy about capital letters. `"Cake" == "cake"` is `False`. When it comes from somebody who's *speaking*, that isn't usually a problem, since what's been heard is mostly in small letters. When it comes from a file or a web page, use `.lower()` on both sides.
 

@@ -1,8 +1,8 @@
-# 4. Somebody else's work
+# 5. Somebody else's work
 
 The top of the program is a shopping list.
 
-```python
+```python read
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 ```
@@ -15,25 +15,25 @@ And you **can** ask for it. That's what's so good about it. There are people who
 
 Let's have the skill answer a bit differently from time to time. Python has a drawer for things to do with chance. It's called `random`.
 
-```python
+```python skill
 import random
 ```
 
 Now you've got **the whole drawer**. When you want something from it, you say which drawer it's in:
 
-```python
+```python skill
         self.speak(random.choice(["There is cake.", "There was cake."]))
 ```
 
 The other way is to take out **one thing**, and put it on the table:
 
-```python
+```python skill
 from random import choice
 ```
 
 Then it's lying there, and you don't have to say where it came from:
 
-```python
+```python skill
         self.speak(choice(["There is cake.", "There was cake."]))
 ```
 
@@ -41,11 +41,21 @@ Both are right. The first one's longer, and you can always see where a thing cam
 
 **What you can't do is mix them.** `from random import choice` at the top, and `random.choice(…)` further down:
 
-```
+```text says
 name 'random' is not defined
 ```
 
 *You put a* choice *on the table. I don't know about any* random*.*
+
+:::try
+The skill with `random` in it:
+
+```text terminal
+bash ~/scripts/05-shop.sh
+```
+
+Ask a few more times, with `xray "is there any cake left"`. Then open it, and give it three more answers to choose from.
+:::
 
 ## Three kinds of shop
 
@@ -57,13 +67,13 @@ name 'random' is not defined
 
 If you get it wrong, you're told at once, and it doesn't start:
 
-```
+```text says
 Failed to load skill: ovos-skill-cake.guide (No module named 'cakes')
 ```
 
 *There's no shop called that.* It's either spelt wrong, or it isn't installed.
 
-```
+```text says
 cannot import name 'choise' from 'random'
 ```
 
@@ -72,7 +82,7 @@ cannot import name 'choise' from 'random'
 :::hood The shopping list for others
 There's a file beside the skill with a line like this:
 
-```toml
+```toml read
 dependencies = ["ovos-workshop>=0.0.15,<10.0.0"]
 ```
 
@@ -85,7 +95,7 @@ How are you supposed to know that `random` has a `choice`?
 
 You ask. In the terminal, write `python`, and you get another prompt, `>>>`. This one speaks Python. It answers straight away, and nothing you do in there gets into the skill:
 
-```
+```text prompt
 $ python
 >>> import random
 >>> help(random.choice)

@@ -5,6 +5,7 @@ and a place on the shelf (site/index.html). `hidden = true` in book.toml keeps i
 is being written; `[planned]` names the chapters that aren't there yet. What is in extra/ goes along as it is.   pip install markdown playwright; the PDFs need Chrome.
 
 A chapter is Markdown. Two things are special:
+  ```python skill      says above the code where it belongs: skill, file <name>, terminal, prompt, says or read (just to look at)
   ## Look it up        at the end, followed by links: becomes a shelf that shows where each link goes
   :::try … :::         a box. try, break, hood, mission, warn, teacher, and word: `:::word skill`
 """
@@ -26,7 +27,11 @@ def git(*args):
 # -- what a chapter can have in it ------------------------------------------------------
 
 BOX = {"try": ("▶", "Try it"), "word": ("🤓", "Nerd word"), "break": ("🔨", "Break it on purpose"), "hood": ("🔧", "Under the hood"),
-       "mission": ("🚀", "Missions"), "warn": ("✋", "Good to know"), "teacher": ("🎓", "A teacher to talk to")}
+       "mission": ("🚀", "Missions"), "warn": ("✋", "Good to know"), "teacher": ("🎓", "A teacher to talk to"),
+       "blocks": ("🧩", "In Blocks")}
+# ```python skill : where a piece of code belongs, said above it
+WHERE = {"skill": "📄 In the skill", "file": "📄 In", "terminal": "⌨️ In the terminal", "prompt": "🐍 At Python's prompt", "says": "💬 What you get back",
+         "read": "👀 Just to look at"}
 ICONS = {   # where a "Look it up" link goes
     "manual": ("the manual", '<path d="M12 6.5C9.5 4.8 6.4 4.4 3 4.6v13.6c3.4-.2 6.5.2 9 1.9 2.5-1.7 5.6-2.1 9-1.9V4.6c-3.4-.2-6.5.2-9 1.9zm0 0v13.6"/>'),
     "spec": ("specification", '<path d="M6 3h8.5L19 7.500V21H6zM14 3v5h5M9 12h7M9 16h7"/>'),
@@ -106,6 +111,8 @@ class Book:
 
     def render(self, text):
         text = re.sub(r"<!--.*?-->\n?", "", text, flags=re.S)
+        text = re.sub(r"^```(\w+) (skill|file|terminal|prompt|says|read)( .+)?$", lambda m:
+                      f'<p class="where {m[2]}">{WHERE[m[2]]}{html.escape(m[3] or "")}</p>\n\n```{m[1]}', text, flags=re.M)
         text = re.sub(r"^:::(\w+)(.*?)\n(.*?)\n:::$", box, text, flags=re.S | re.M)
         text = text.replace("../images/", "images/")
         out = re.sub(r'href="(\d\d-[\w-]+)\.md(#[^"]*)?"', r'href="\1.html\2"', md(text))

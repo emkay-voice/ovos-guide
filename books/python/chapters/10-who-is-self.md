@@ -1,4 +1,4 @@
-# 9. Who is self?
+# 10. Who is self?
 
 It's everywhere. `self.speak`. `self.log`. `self.lang`. And inside the brackets, all alone: `def handle_cake(self, message)`.
 
@@ -8,13 +8,13 @@ It's the skill itself. When the skill says `self`, it's pointing at its own ches
 
 It's no odder than that. But you have to *say* it. Python doesn't guess whose mouth you're thinking of:
 
-```
+```text says
 name 'speak' is not defined. Did you mean: 'self.speak'?
 ```
 
 ## Where it all comes from
 
-```python
+```python read
 class CakeSkill(OVOSSkill):
 ```
 
@@ -30,7 +30,7 @@ A drawing of a thing. `CakeSkill` is the drawing. When Emkay starts up, it build
 
 Now for the important thing. Here's a skill that counts the cakes. You can take one every time you ask:
 
-```python
+```python skill
     def handle_cake(self, message):
         cakes = 3
         cakes = cakes - 1
@@ -51,7 +51,7 @@ The magic tin! What's gone wrong?
 
 If it's going to be there next time, it has to belong to **the skill**, and not to the room:
 
-```python
+```python skill
     def initialize(self):
         self.cakes = 3
 
@@ -73,18 +73,18 @@ And `initialize` is a name that OVOS knows. It's called once, when the skill's j
 
 If you forget that, you'll hear about it:
 
-```
+```text says
 'CakeSkill' object has no attribute 'cakes'
 ```
 
 *I'm looking in my pocket. There's nothing called that.*
 
 :::hood And after it's been turned off?
-Ask a fourth time, and it says *Now there are -1*. (Chapter 7!) And if you start Emkay again, there are three again. A pocket isn't a safe.
+Ask a fourth time, and it says *Now there are -1*. (Chapter 8!) And if you start Emkay again, there are three again. A pocket isn't a safe.
 
 If it's to survive a restart, it has to go in the settings, which are a dictionary that OVOS saves for you:
 
-```python
+```python skill
         cakes = self.settings.get("cakes", 3) - 1
         self.settings["cakes"] = cakes
 ```
@@ -92,9 +92,19 @@ If it's to survive a restart, it has to go in the settings, which are a dictiona
 I asked twice, and it said 2 and 1. Then I loaded the skill again from scratch. It said **0**. It had remembered.
 :::
 
+:::try
+It asks three times:
+
+```text terminal
+bash ~/scripts/10-self.sh
+```
+
+Then open it, and take `self.` away from all three places. What does it say now, and why?
+:::
+
 ## That lonely one in the brackets
 
-```python
+```python read
     def handle_cake(self, message):
         self.speak("There is cake.")
 ```
@@ -105,12 +115,12 @@ Because Python puts it there for you. What's in front of the dot is handed in as
 
 I tried leaving it out:
 
-```python
+```python skill
     def handle_cake(message):
         self.speak("There is cake.")
 ```
 
-```
+```text says
 name 'self' is not defined
 ```
 
@@ -122,7 +132,7 @@ The rule's easy, at any rate: **every `def` in a skill starts with `self`.**
 
 You can make things that have no note on the door as well. Nobody can *say* them. You call them yourself:
 
-```python
+```python skill
     def how_many(self):
         if self.cakes == 1:
             return "one cake"
@@ -138,7 +148,7 @@ You can make things that have no note on the door as well. Nobody can *say* them
 It's worth doing when you've written the same thing twice. Or when a room's got so big that you can't see from one end of it to the other.
 
 :::break The guest book
-Make the skill remember **who** has eaten: *Holger has eaten a cake*. You'll need a hole in the sentence (chapter 5), and a list in your pocket.
+Make the skill remember **who** has eaten: *Holger has eaten a cake*. You'll need a hole in the sentence (chapter 6), and a list in your pocket.
 
 And then a question: *who has eaten the cake?*
 

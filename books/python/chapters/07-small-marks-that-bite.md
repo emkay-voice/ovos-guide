@@ -1,4 +1,4 @@
-# 6. Small marks that bite
+# 7. Small marks that bite
 
 Nearly all the errors you make in the first year are one mark long.
 
@@ -10,18 +10,18 @@ So I've done something nice for you. I took the cake skill, and I broke it in se
 
 In Python, text has to have marks round it, so that it can be told from everything else. You can choose between two kinds:
 
-```python
+```python skill
 self.speak("There is cake.")
 self.speak('There is cake.')
 ```
 
 It's quite the same. There's no difference at all. **But you've got to end with the one you began with.** This doesn't work:
 
-```python
+```python skill
 self.speak("There is cake.')
 ```
 
-```
+```text says
 __init__.py, line 9: unterminated string literal
     self.speak("There is cake.')
                ^
@@ -31,11 +31,11 @@ __init__.py, line 9: unterminated string literal
 
 So why are there two? Because of this:
 
-```python
+```python skill
 self.speak('There's cake.')
 ```
 
-```
+```text says
 __init__.py, line 9: unterminated string literal
     self.speak('There's cake.')
                              ^
@@ -45,7 +45,7 @@ There's an apostrophe in *There's*. Python thinks that the text ends there, afte
 
 Then it's good to have the other one:
 
-```python
+```python skill
 self.speak("There's cake.")
 ```
 
@@ -59,14 +59,14 @@ What Python calls a bit of text. It has nothing to do with string. (Well, it doe
 
 Look closely at these two:
 
-```python
+```python skill
 self.speak("There is cake.")
 self.speak(“There is cake.”)
 ```
 
 The second one doesn't work. The marks **lean**.
 
-```
+```text says
 __init__.py, line 9: invalid character '“' (U+201C)
 ```
 
@@ -89,12 +89,12 @@ One of them does have a trick, though. When it's a **bracket** that's missing, P
 
 ## One `=` or two
 
-```python
+```python skill
 cakes = 3
 if cakes = 3:
 ```
 
-```
+```text says
 invalid syntax. Maybe you meant '==' or ':=' instead of '='?
 ```
 
@@ -125,7 +125,7 @@ The first three guess what you meant, and all three of them are **right**.
 
 The last one needs a translation. *Concatenate* is a grand word for *put end to end*. `str` is text, and `int` is a number. So it says: *I can only put text together with text, and you've handed me a number.* The way round it is a small `f` in front, and a pair of curly brackets:
 
-```python
+```python skill
 cakes = 3
 self.speak(f"There are {cakes} cakes.")
 ```
@@ -140,11 +140,11 @@ Then there are the last two. They frighten me the most, because there's **no mes
 
 > *You might have to say that a different way.*
 
-There was a clue, but you had to know what to look for. When it's as it should be, it says `1 intents` when you start it. Now it said `0 intents`. *When someone says* had gone. The rest was still there and ready, and nobody would ever call it. (Chapter 3.)
+There was a clue, but you had to know what to look for. When it's as it should be, it says `1 intents` when you start it. Now it said `0 intents`. *When someone says* had gone. The rest was still there and ready, and nobody would ever call it. (Chapter 4.)
 
 **The second** is the best of the seventeen. Can you see what's wrong?
 
-```python
+```python skill
         self.speak
 ```
 
@@ -165,13 +165,13 @@ Here's what I do, in this order:
 5. Read it out loud. I mean it. *Self dot speak, bracket, quote, there is cake, quote, bracket.* Your ear's better at it than your eye.
 
 :::break Your turn
-Run `bash ~/scripts/01-cake.sh`, so you've got a fresh cake. Then go through my collection and make them all yourself. One at a time!
+In the book's Emkay, `bash ~/scripts/02-cake.sh` gives you a fresh cake. Then go through my collection and make them all yourself. One at a time!
 
 You'll have seen every one of them before the day when it's **not** on purpose. And then you'll say: *oh, it's you.*
 :::
 
 :::hood Seventeen?
-That's the ones I tried. There are more, but it's surprising how seldom you need them. And in Emkay Code, there's somebody who whispers to you *while* you write: hold the mouse over a word, and it tells you what it is and what it wants in its brackets. That's chapter 11.
+That's the ones I tried. There are more, but it's surprising how seldom you need them. And in Emkay Code, there's somebody who whispers to you *while* you write: hold the mouse over a word, and it tells you what it is and what it wants in its brackets. That's chapter 13.
 :::
 
 ## Look it up

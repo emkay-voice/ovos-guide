@@ -1,8 +1,8 @@
-# 1. The smallest thing that talks
+# 2. The smallest thing that talks
 
-Here's a whole program:
+Here it is again, the file you had open a moment ago. It's a whole program:
 
-```python
+```python read
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 
@@ -16,7 +16,7 @@ class CakeSkill(OVOSSkill):
 
 It's a skill. If you ask *is there any cake left?*, it says **There is cake.** It's always right, except when it isn't.
 
-If that looks like cat-on-a-keyboard to you, this is the right book. In a minute you'll have changed it. In about ten chapters, you'll be able to open a skill that somebody else has made, find the place where it says something silly, and mend it.
+If that looks like cat-on-a-keyboard to you, this is the right book. You've just changed it. In about ten chapters, you'll be able to open a skill that somebody else has made, find the place where it says something silly, and mend it.
 
 That's all we're going to do. **This isn't a Python course.** There are plenty of those, and good ones too. They begin with sums, and after a hundred pages you've got a program that can add up. This book begins with something that *talks*, and only takes the Python we happen to trip over.
 
@@ -32,7 +32,7 @@ Two blocks. One with *when*, and one inside it with *say*.
 
 Now look at the bottom three lines of the program again, and don't look at the rest:
 
-```python
+```python read
     @intent_handler("cake.intent")
     def handle_cake(self, message):
         self.speak("There is cake.")
@@ -48,18 +48,18 @@ And do you see that the last line is pushed in a bit? In Blocks, *say* sits **in
 
 The top half is the packing.
 
-```python
+```python read
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 ```
 
-*Fetch two things from the shelf.* Somebody has made something called `intent_handler`, and something called `OVOSSkill`, and we'd like to use them. (Chapter 4.)
+*Fetch two things from the shelf.* Somebody has made something called `intent_handler`, and something called `OVOSSkill`, and we'd like to use them. (Chapter 5.)
 
-```python
+```python read
 class CakeSkill(OVOSSkill):
 ```
 
-*Here's a skill. It's called CakeSkill, and it can do everything that an ordinary skill can do.* All that we haven't written, such as how you actually make a sound, it has from there. (Chapter 9.)
+*Here's a skill. It's called CakeSkill, and it can do everything that an ordinary skill can do.* All that we haven't written, such as how you actually make a sound, it has from there. (Chapter 10.)
 
 You don't have to understand it yet. You really don't. Plenty of people make skills for years, and still copy those three lines from the last one they made.
 
@@ -70,38 +70,30 @@ A list of what's going to happen, written so precisely that somebody can do it w
 ## Try it
 
 :::try
-Start [the book's Emkay](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/books/python/profile/just-enough-python.json). It has a terminal, which is a window where you write instead of clicking. Type this, and press Enter:
+Have you still got the cake from chapter 1? Otherwise, get a fresh one in [the book's Emkay](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/books/python/profile/just-enough-python.json):
 
-```
-bash ~/scripts/01-cake.sh
-```
-
-It writes the skill in your home folder, starts it, and asks if there's any cake left. Turn up the sound.
-:::
-
-Then **open** it:
-
-```
-nano ~/cake/ovos_skill_cake/__init__.py
+```text terminal
+bash ~/scripts/02-cake.sh
 ```
 
-There are the nine lines. (Yes, the file really is called that, with two underscores on each side. It's Python for *begin here*.) Go down to the last one with the arrow keys, and change what's between the quotation marks. Only that. Leave the marks alone.
+Open it, and put this in the last line instead:
 
-```python
+```python skill
         self.speak("Your brother has eaten it.")
 ```
 
-Save with **Ctrl+S**, and get out with **Ctrl+X**. Then start it again:
+Save, load, and ask:
 
-```
+```text terminal
 emkay skills load ~/cake
 xray "is there any cake left"
 ```
+:::
 
 And there it was. You've changed a Python program, and it answered you out loud.
 
 :::break Break it
-It isn't dangerous. It's your own copy, and if it all goes wrong, you just run `01-cake.sh` once more, and you've got a fresh one.
+It isn't dangerous. It's your own copy, and if it all goes wrong, you just run `02-cake.sh` once more, and you've got a fresh one.
 
 So do it on purpose. Open it again, and **take away the last quotation mark**. Save, and load it.
 
