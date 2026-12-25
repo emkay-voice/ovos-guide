@@ -72,7 +72,7 @@ You can try them in [Emkay](https://app.emkay.ai): say *repeat after me*, and th
 
 *"There are no messages."*
 
-Is that good news, or bad? If you're waiting to hear from somebody, those are four very sad words. If you've been hiding from your teacher, they aren't. A friend would hear it in your question, and say it accordingly.
+Is that good news, or bad? If you're waiting to hear from somebody, those are four very sad words. If you've been hiding from your dentist, they aren't. A friend would hear it in your question, and say it accordingly.
 
 The voice says it just the same to everybody. It's not unkind. It has only been given four words.
 

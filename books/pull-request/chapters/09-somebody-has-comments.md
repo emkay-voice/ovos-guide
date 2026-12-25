@@ -12,7 +12,7 @@ I'll tell you what I heard. I heard: *you've done it in the wrong place.*
 
 And what did it **say**? It said *maybe*. And it had a question mark at the end.
 
-## It isn't a mark in school
+## It isn't a verdict
 
 This is the most important thing in the whole chapter, so I'll put it on a line of its own:
 
@@ -69,7 +69,7 @@ It happens. And then there's one thing to remember. It's **their** garden. They'
 
 So say what you mean, once, with a good reason. If they still say no, then it's no. You've still got your own copy, and there you can have it just as you like. That's what's so good about it. Nobody can take it from you.
 
-And if somebody's really rude? It happens too, though seldom. You don't have to stay in a conversation like that. Close the tablet, and tell a grown-up, or one of the others in the project. *You* haven't done anything wrong by offering something.
+And if somebody's really rude? It happens too, though seldom. You don't have to stay in a conversation like that. Close the lid, go for a walk, and tell one of the others in the project. They'd want to know. *You* haven't done anything wrong by offering something.
 
 :::try
 Go back to one of your own things from last year. Read it as if it was somebody else's, and write three comments about it.

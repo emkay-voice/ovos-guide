@@ -68,7 +68,7 @@ git commit -m 'fix(da-DK): say "om" and not "i" about the time left'
 `git add` is *what's coming along*, and `commit` is *write it down*. There are two steps because you don't always want everything with you.
 
 :::warn
-**Never put a password or a key in a commit.** Not even if you take it out again in the next one. It's in the diary now, and *everybody can turn back the pages*. If it happens anyway, and it happens to grown-up people with ties, then don't start by tidying up. Start by changing the password.
+**Never put a password or a key in a commit.** Not even if you take it out again in the next one. It's in the diary now, and *everybody can turn back the pages*. If it happens anyway, and it happens to people who've done this for thirty years, then don't start by tidying up. Start by changing the password.
 :::
 
 ## If you've written something silly

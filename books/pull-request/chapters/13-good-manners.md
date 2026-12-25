@@ -50,7 +50,7 @@ And don't send ten things in one evening just because you can. There's still onl
 - **Don't write to people in private** to make them hurry. Write where everybody can see it, and then somebody else can answer as well.
 - **If you were wrong, say so**, and carry on. You've seen me do it more than once in this book.
 
-And look after yourself in there as well. You don't have to tell anybody how old you are, or where you live. If somebody asks, there's one good answer: *no*.
+And look after yourself in there as well. You don't have to tell anybody where you live, or who you are when you aren't here. If somebody asks, there's one good answer: *no*.
 
 ## The way home
 

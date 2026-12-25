@@ -4,6 +4,7 @@
 
 - All thirteen chapters are here.
 - The mistake in the book has been mended for real, and there are links to how it went.
+- It's for everybody, whether you're fifteen or fifty.
 
 ## 0.1 · 25 December 2026
 

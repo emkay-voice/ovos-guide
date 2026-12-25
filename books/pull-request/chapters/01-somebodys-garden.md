@@ -81,7 +81,7 @@ There's more than one way to do each of these things, and none of them is the *r
 Choose one, and skip the others. You can change your mind in the next chapter.
 
 :::warn
-You can **look** at everything without an account. To *say* or *send* something you need one. It's free, and you must be at least 13. What you write there can be read by everybody, also in ten years, so choose a name you can live with, and don't put your address in it.
+You can **look** at everything without an account. To *say* or *send* something you need one. It's free. (GitHub has one rule about age: you must be 13.) What you write there can be read by everybody, also in ten years, so choose a name you can live with, and don't put your address in it.
 :::
 
 :::try

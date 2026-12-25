@@ -22,7 +22,7 @@ Many of the lines have been written by a machine to begin with. They aren't bad.
 
 ## Trying things
 
-Somebody has to be the first. New things in OVOS and Emkay need people who try them on *their* telephone, in *their* kitchen, with *their* small brother screaming in the background.
+Somebody has to be the first. New things in OVOS and Emkay need people who try them on *their* telephone, in *their* kitchen, with *their* family talking all at once in the background.
 
 If it works, say so! It's a real contribution. Hardly anybody does it, because we only write when something's wrong. *"I tried it on an old tablet, and it works fine"* is a very good thing to wake up to.
 
@@ -45,7 +45,7 @@ You may hear somebody say *"I haven't really contributed anything, I just…"*, 
 There's no *just*. Do you remember the 31st in chapter 2? All that anybody did there was to *look*, and write it down. Without that, I'd have mended half of it, and never known.
 
 :::try
-Choose **one**, and do it before you go to bed:
+Choose **one**, and do it today:
 
 1. Read ten lines of a skill in your own language, aloud, and see if one of them hurts.
 2. Tell somebody that a thing they made works.

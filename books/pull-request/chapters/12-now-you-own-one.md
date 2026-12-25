@@ -30,7 +30,7 @@ First of all: **you don't owe anybody anything.** You made something, and gave i
 But you remember what it was like to stand on the outside. So answer, even if it's only short.
 
 - **Yes:** *"What a good idea! Would you like to have a go yourself? The frogs are in `frogs.json`, so it's nearly only a matter of making a `toads.json`."* Now you've perhaps got somebody to garden with.
-- **Not now:** *"I like it, but I've got exams until June. I'll leave it open."* That's an honest answer, and people are happy with it.
+- **Not now:** *"I like it, but I've got my hands full until June. I'll leave it open."* That's an honest answer, and people are happy with it.
 - **No:** *"Thank you! But I'd like it to be only about frogs."*
 
 The last one is the difficult one.
