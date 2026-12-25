@@ -1,7 +1,8 @@
 """Make the shelf and every book on it: python tools/build.py [--no-pdf] [book …]   ->  site/
 
 A folder in books/ with a book.toml in it is a book. It gets a front page, a page for each chapter, a PDF and an edition,
-and a place on the shelf (site/index.html).   pip install markdown playwright; the PDFs need Chrome.
+and a place on the shelf (site/index.html). `hidden = true` in book.toml keeps it off the shelf and out of the search engines, while it
+is being written; `[planned]` names the chapters that aren't there yet. What is in extra/ goes along as it is.   pip install markdown playwright; the PDFs need Chrome.
 
 A chapter is Markdown. Two things are special:
   ## Look it up        at the end, followed by links: becomes a shelf that shows where each link goes
@@ -81,7 +82,7 @@ def social(title, text, url, image):
 
 class Book:
     note = "It has mistakes in it that nobody has found yet. If you find one, please"
-    promise, grown, parts, moved = "", [], {}, None
+    promise, grown, parts, moved, planned, hidden = "", [], {}, None, {}, False
 
     def __init__(self, folder):
         self.dir, self.slug = folder, folder.name
@@ -118,17 +119,19 @@ class Book:
 
     def toc(self, link):
         out = ""
-        for page, (number, title) in self.names.items():
+        rows = [(p, n, t, True) for p, (n, t) in self.names.items()] + [(k, str(int(k)), t, False) for k, t in self.planned.items()]
+        for page, number, title, there in sorted(rows):
             part = self.parts.get(page[:2])
             if part or not out:
                 out += ("</ol>" if out else "") + (f'<p class="part">{part}</p>' if part else "") + '<ol class="toc">'
-            out += f'<li><a href="{link(page)}"><b>{number or "·"}</b><span>{html.escape(title)}</span></a></li>'
+            out += (f'<li><a href="{link(page)}"><b>{number or "·"}</b><span>{html.escape(title)}</span></a></li>' if there else
+                    f'<li class="soon"><b>{number}</b><span>{html.escape(title)} <i>not written yet</i></span></li>')
         return out + "</ol>"
 
     def colours_css(self):
         return f":root{{--a:{self.colours[0]};--b:{self.colours[1]};--on:{self.colours[2]};--sky:{self.sky};--thick:{1.2 + len(self.files) * .08:.1f}rem}}"
 
-    def cover(self, base=""):
+    def standing(self, base=""):
         return (f'<div class="book"><div class="back"></div><div class="pages"></div><div class="face"><img src="{base}images/cover.jpg" '
                 f'alt="The cover of {html.escape(self.title)}">{self.stamp}</div></div>')
 
@@ -139,8 +142,10 @@ class Book:
         used = set(re.findall(r"\]\(\.\./images/([\w.-]+)", "".join(f.read_text() for f in self.files)))
         for pic in used | {"cover.jpg"}:
             shutil.copy(self.dir / "images" / pic, self.out / "images")
+        if (self.dir / "extra").exists():
+            shutil.copytree(self.dir / "extra", self.out, dirs_exist_ok=True)
         check, css = CHECK % (json.dumps(self.edition), self.pdf), look(self.look)
-        icon = '<link rel="icon" href="../icon.svg">'
+        icon = '<link rel="icon" href="../icon.svg">' + ('<meta name="robots" content="noindex">' if self.hidden else "")
         top = (f'<nav class="top"><span><a href="../index.html" title="All the guides">☰</a> &nbsp;<a href="index.html">{self.title}</a></span>'
                f'<span><a class="ed" href="whats-new.html" title="What is new in it">Edition {self.edition} · {self.date}</a>'
                + ('<a class="draft" href="index.html">DRAFT</a>' if self.draft else "") + "</span></nav>")
@@ -157,7 +162,7 @@ class Book:
         note = f'<div class="note"><p><b>This is a draft.</b> {self.note} <a href="{REPO}/issues">tell me</a>.</p></div>' if self.draft else ""
         promise = f'<p class="promise">{self.promise}</p>' if self.promise else ""
         (self.out / "index.html").write_text(document(self.title, look("front") + self.colours_css(), f"""<main><nav class="top"><a href="../index.html">← All the guides</a></nav>
-<div class="hero"><div class="stage">{self.cover()}</div><div><p class="who">{self.who}</p><h1>{self.title}</h1><p class="lead">{self.lead}</p>{promise}
+<div class="hero"><div class="stage">{self.standing()}</div><div><p class="who">{self.who}</p><h1>{self.title}</h1><p class="lead">{self.lead}</p>{promise}
 <div class="go"><a class="first" href="{pages[0]}.html">Read it online</a><a href="{self.pdf}">Download the PDF</a></div>
 <p class="small"><b>Edition {self.edition}</b>, {self.date} · <a href="whats-new.html">What is new</a></p>
 <p class="small">Free, and open source. The book on the picture isn't printed. Yet.</p>{note}</div></div>
@@ -171,6 +176,7 @@ class Book:
         for f in self.files:
             text = re.sub(r'href="(\d\d-[\w-]+)\.html(?:#[^"]*)?"', r'href="#\1"', self.render(f.read_text()))
             text = re.sub(r'<a class="(\w+)" href="images/[^"]+"><img (.*?)></a>', r'<img class="\1" \2>', text)
+            text = re.sub(r'<audio[^>]* src="([^"]+)"></audio>', rf'<p class="sound">🔊 <a href="{self.url}\1">Listen to it here</a></p>', text)   # paper can't talk
             text = re.sub(r"<pre>(.*?)</pre>", lambda m: ('<pre class="long">' if m[1].count("\n") > 24 else "<pre>") + m[1] + "</pre>", text, flags=re.S)
             body += f'<section id="{f.stem}"{" class=grown" if f.stem in self.grown else ""}>{text}</section>'
         draft = "<p><b>This is a draft.</b> It has mistakes in it that nobody has found yet.</p>" if self.draft else ""
@@ -203,7 +209,7 @@ class Book:
 
 def shelf(books):
     """The front of it all: every book, side by side."""
-    cards = "".join(f"""<article style="--a:{b.colours[0]};--b:{b.colours[1]};--on:{b.colours[2]};--thick:{1.2 + len(b.files) * .06:.1f}rem"><a class="stage" href="{b.slug}/index.html">{b.cover(b.slug + "/")}</a>
+    cards = "".join(f"""<article style="--a:{b.colours[0]};--b:{b.colours[1]};--on:{b.colours[2]};--thick:{1.2 + len(b.files) * .06:.1f}rem"><a class="stage" href="{b.slug}/index.html">{b.standing(b.slug + "/")}</a>
 <p class="who">{b.who}</p><h2><a href="{b.slug}/index.html">{b.title}</a></h2><p class="lead">{b.short}</p>
 <div class="go"><a class="first" href="{b.slug}/index.html">Open it</a><a href="{b.slug}/{b.pdf}">PDF</a></div><p class="small">Edition {b.edition} · {b.date}{" · a draft" if b.draft else ""}</p></article>""" for b in books)
     text = "Free books about OpenVoiceOS, the open voice assistant, with examples you can try in your browser while you read."
@@ -235,7 +241,7 @@ def main():
             for b in mine:
                 b.print(chrome)
             chrome.close()
-    shelf(books)
+    shelf([b for b in books if not b.hidden])
 
 
 if __name__ == "__main__":

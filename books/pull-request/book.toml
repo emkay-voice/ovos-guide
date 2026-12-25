@@ -1,0 +1,32 @@
+title = "Your First Pull Request"
+who = "For those who have made something"
+lead = "How to ask, fix and share in the OVOS universe. One small mistake, from the moment you find it until your correction is part of the real thing."
+short = "One small mistake, from the moment you find it until your correction is part of the real thing. In the browser, in Code or in the terminal, whichever you like."
+order = 4
+hidden = true                # not on the shelf yet; take this line out when it is ready
+edition = "0.1"
+draft = true
+look = "paper"
+sky = "#1d6b4a"
+colours = ["#1f8f5a", "#4fd897", "#ffffff"]
+pdf = "pull-request-guide.pdf"
+
+[cover]
+title = [["Your First", 128], ["Pull Request", 128]]
+says = ["How to ask, fix and share", "in the OVOS universe"]
+who = "for those who have made something"
+sky = "#1c6b50"
+deep = "#0c2a33"
+light = "#7df0b5"
+
+[planned]                    # chapters that aren't written yet
+02 = "Look before you ask"
+04 = "Your own copy"
+05 = "One small change"
+06 = "Say what you did"
+08 = "The robot says no"
+09 = "Somebody has comments"
+10 = "Meanwhile, the garden grew"
+11 = "Without a line of code"
+12 = "Now you own one"
+13 = "Good manners"

@@ -1,0 +1,30 @@
+title = "A Voice of Its Own"
+who = "For half-nerds with ears"
+lead = "How a computer hears its name, writes down what you say and talks back. A book you can listen to."
+short = "How a computer hears its name, writes down what you say, and talks back. A book you can listen to."
+order = 6
+hidden = true                # not on the shelf yet; take this line out when it is ready
+edition = "0.1"
+draft = true
+look = "paper"
+sky = "#7a2468"
+colours = ["#b03a93", "#f07fd2", "#ffffff"]
+pdf = "voice-guide.pdf"
+
+[cover]
+title = [["A Voice", 150], ["of Its Own", 150]]
+says = ["How a computer hears its name, writes down", "what you say, and talks back"]
+who = "for half-nerds with ears"
+sky = "#7a2468"
+deep = "#26113a"
+light = "#ffa6e6"
+
+[planned]                    # chapters that aren't written yet
+01 = "Sound is a wobbly line"
+02 = "Hey, that is my name"
+03 = "When have you finished?"
+04 = "From wobble to words"
+06 = "Whose voice is it?"
+07 = "Choosing a voice"
+08 = "Teach it a name of its own"
+09 = "When two of them hear you"

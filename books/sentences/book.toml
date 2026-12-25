@@ -1,0 +1,21 @@
+title = "Set a Timer for Tuesday at Two"
+who = "For the curious"
+lead = "How a computer takes a sentence apart, and builds a new one. One small sentence, followed all the way in and all the way out again."
+short = "What happens to a sentence when a computer has to understand it, and how does it build one to answer with? One small sentence, followed all the way in and out again. Hardly any code."
+order = 3
+hidden = true                # not on the shelf yet; take this line out when it is ready
+edition = "0.1"
+draft = true
+look = "paper"
+sky = "#8a4513"
+colours = ["#d9641f", "#ff9d5c", "#ffffff"]
+pdf = "sentences-guide.pdf"
+parts = {01 = "In", 09 = "In the middle", 10 = "Out", 13 = "And you"}
+
+[cover]
+title =  [["Set a Timer", 128], ["for Tuesday", 128], ["at Two", 128]]
+says =  ["How a computer takes a sentence apart,", "and builds a new one"]
+who = "for the curious"
+sky = "#8a4513"
+deep = "#2d1430"
+light = "#ffb27d"

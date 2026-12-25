@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>The sentence machine – Set a Timer for Tuesday at Two</title><link rel="icon" href="../icon.svg">
+<style>
+:root{--wish:#5a57e0;--when:#1c8f50;--long:#b37a00;--left:#77818f;--bg:#fbfaf7;--ink:#1c2430;--dim:#5b6675;--line:#dcdad2;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1319;--ink:#dfe4ea;--dim:#98a3b0;--line:#2a323d;--card:#161c25;--wish:#8583ff;--when:#43c47e;--long:#e6ad2e;--left:#8792a0}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,'Segoe UI',sans-serif}main{max-width:50rem;margin:0 auto;padding:1rem 1.1rem 4rem}
+nav{display:flex;justify-content:space-between;font-size:.92rem;padding:.3rem 0 1rem}a{color:#d9641f}h1{font-size:2.1rem;line-height:1.1;margin:.4rem 0 .5rem}h2{font-size:1.05rem;margin:2rem 0 .6rem;color:var(--dim)}.lead{color:var(--dim);margin:0 0 1.4rem}
+form{display:flex;gap:.6rem;flex-wrap:wrap}input,select,button{font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:.7rem .9rem}input{flex:1 1 17rem;min-width:0}input:focus,select:focus,button:focus-visible{outline:3px solid #ff9d5c;outline-offset:1px}
+.go{background:#d9641f;border-color:#d9641f;color:#fff;font-weight:700;cursor:pointer}.go[disabled]{opacity:.55}.tries{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 0}.tries button{border-width:1px;border-radius:99px;padding:.3rem .8rem;font-size:.9rem;cursor:pointer}
+#state{color:var(--dim);font-size:.92rem;margin:.9rem 0 0}.said{font-size:clamp(1.35rem,4.6vw,2rem);font-weight:700;line-height:1.75;margin:0}.said mark{color:#fff;border-radius:.45em;padding:.12em .4em;margin:0 .03em;box-decoration-break:clone;-webkit-box-decoration-break:clone}.said span{color:var(--left);font-weight:500}
+.wish{background:var(--wish)}.when{background:var(--when)}.how_long{background:var(--long)}@media(prefers-color-scheme:dark){.said mark{color:#0f1319}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.8rem}.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;padding:.7rem 1rem}.card b{display:block;font-size:.82rem;color:var(--dim)}.card p{margin:.15rem 0 0;font-weight:700}.card small{color:var(--dim)}
+.answer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem}.answer p{margin:.3rem 0}.line{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:.92rem;color:var(--dim);overflow-wrap:anywhere}.out{font-size:1.25rem;font-weight:700}.out i{font-style:normal;text-decoration:underline 3px;text-underline-offset:5px;text-decoration-color:#ff9d5c}
+.langs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .8rem}.langs button{border-width:1px;border-radius:99px;padding:.25rem .75rem;font-size:.9rem;cursor:pointer}.langs [aria-pressed=true]{background:#d9641f;border-color:#d9641f;color:#fff}.fine{font-size:.88rem;color:var(--dim)}[hidden]{display:none!important}
+</style></head><body><main>
+<nav><a href="index.html">← Set a Timer for Tuesday at Two</a></nav>
+<h1>The sentence machine</h1><p class="lead">Write a sentence, and see OVOS take it apart. Then watch the pieces become an answer, in any language you like.</p>
+<form id="f"><input id="t" value="Set a timer for Tuesday at two" aria-label="Your sentence" autocomplete="off" maxlength="160"><select id="l" aria-label="Its language"></select><button class="go" id="go" disabled>Take it apart</button></form>
+<div class="tries" id="tries"></div><p id="state" role="status">Fetching the machine. The first time it is about 12 MB, and it takes some seconds …</p>
+<div id="r" hidden><h2>In pieces</h2><p class="said" id="said"></p><h2>What it found</h2><div class="cards" id="cards"></div>
+<h2>And out again</h2><div class="answer"><div class="langs" id="langs"></div><p class="line" id="line"></p><p class="out" id="out"></p></div></div>
+<h2>What you are looking at</h2><p class="fine">The parsers are the real ones, <a href="https://github.com/OpenVoiceOS/ovos-date-parser">ovos-date-parser</a>, <a href="https://github.com/OpenVoiceOS/ovos-number-parser">ovos-number-parser</a> and <a href="https://github.com/TigreGotico/numtag">numtag</a>, and they run
+here, in this page, held together by <a href="https://github.com/emkay-voice/ovos-sentence">ovos-sentence</a>, which you can have on your own computer too. What you write isn't sent anywhere. The words for timer, alarm and reminder, and the answers, come from <a href="https://github.com/OpenVoiceOS/ovos-skill-alerts">ovos-skill-alerts</a> (BSD-3-Clause, NeonGecko and OpenVoiceOS). Only one thing is simpler than in a real assistant: here, the wish is found by
+looking for a word. How it's really done is in <a href="03-what-do-you-want.html">chapter 3</a>. If it gets something wrong, then OVOS probably does as well. That's the interesting part.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.28.3/full/pyodide.js"></script>
+<script>
+const $=(i)=>document.getElementById(i),NAMES={"en-US":"English","da-DK":"Dansk","de-DE":"Deutsch","sv-SE":"Svenska","nb-NO":"Norsk","nl-NL":"Nederlands","fr-FR":"Français","es-ES":"Español","it-IT":"Italiano","pt-PT":"Português"};
+const TRY=[["en-US","Set a timer for Tuesday at two"],["en-US","Wake me up tomorrow at half past seven"],["da-DK","Sæt en timer på femogtyve minutter"],["da-DK","Sæt en alarm til tirsdag klokken halv otte"],["de-DE","Stelle einen Wecker auf viertel acht"],["fr-FR","Mets un réveil mardi à deux heures"],["es-ES","Pon una alarma el martes a las siete y media"],["en-US","Don't set a timer"]];
+let py,found,out="en-US";
+for(const [k,n] of Object.entries(NAMES)){$("l").add(new Option(n,k));const b=document.createElement("button");b.type="button";b.textContent=n;b.dataset.l=k;b.onclick=()=>{out=k;answer()};$("langs").append(b)}
+for(const [l,t] of TRY){const b=document.createElement("button");b.type="button";b.textContent=t;b.lang=l;b.onclick=()=>{$("l").value=l;$("t").value=t;go()};$("tries").append(b)}
+const WHEELS=["linguatag==7.7.0a1","unicode-rbnf==2.5.2","numtag==4.34.0a1","ovos-spec-tools==1.20.1a1","chronologia==0.69.1a1","quebra_frases==0.3.8a11","ovos-number-parser==1.0.0a1","ovos-date-parser==22.0.3a1","ovos-sentence==0.1.0a1"];
+async function start(){
+  py=await loadPyodide();await py.loadPackage(["micropip","python-dateutil","regex"]);
+  $("state").textContent="Putting the parsers in …";
+  py.globals.set("WHEELS",WHEELS);
+  await py.runPythonAsync(`
+import micropip, sys, types, json, logging
+for w in WHEELS:
+    await micropip.install(w, deps=False)
+# what the parsers ask for that a web page doesn't have: the settings of an assistant, its log and its clock,
+# and the parser for the languages OVOS doesn't read itself
+from datetime import datetime, timezone
+def have(name, **what):
+    m = types.ModuleType(name); m.__dict__.update(what); sys.modules[name] = m
+have("dateparser", parse=lambda *a, **k: None); have("dateparser.search", search_dates=lambda *a, **k: None)
+have("ovos_config", Configuration=lambda *a, **k: {})
+have("ovos_utils"); have("ovos_utils.log", LOG=logging.getLogger("ovos"))
+have("ovos_utils.time", DAYS_IN_1_MONTH=30.436875, DAYS_IN_1_YEAR=365.2425, now_local=lambda tz=None: datetime.now())
+import ovos_sentence
+def apart(text, lang):
+    global FOUND
+    FOUND = ovos_sentence.take_apart(text, lang)
+    return json.dumps(FOUND)
+def answer(lang):
+    return json.dumps(ovos_sentence.build(FOUND, lang))
+apart("set a timer for ten minutes", "en-US")`);
+  $("go").disabled=false;$("state").textContent="";go()}
+const card=(c,title,value,small="")=>{const d=document.createElement("div");d.className="card";d.style.setProperty("--c",`var(--${c})`);d.innerHTML="<b></b><p></p><small></small>";d.children[0].textContent=title;d.children[1].textContent=value;d.children[2].textContent=small;return d};
+function go(){
+  const text=$("t").value.trim();if(!py||!text||$("go").disabled)return;const lang=$("l").value;
+  try{found=JSON.parse(py.globals.get("apart")(text,lang))}catch(e){$("state").textContent="The machine choked on that one: "+String(e).trim().split("\n").pop();return}
+  $("state").textContent="";$("r").hidden=false;const p=$("said");p.lang=lang;p.textContent="";
+  const kind=Array(text.length).fill("");for(const p of found.pieces)for(let i=p.start;i<p.end;i++)kind[i]=kind[i]||p.kind;
+  for(let i=1;i<text.length-1;i++)if(text[i]===" "&&kind[i-1]&&kind[i-1]===kind[i+1])kind[i]=kind[i-1];
+  for(let i=0;i<text.length;){let j=i;while(j<text.length&&kind[j]===kind[i])j++;const e=document.createElement(kind[i]?"mark":"span");if(kind[i])e.className=kind[i];e.textContent=text.slice(i,j);p.append(e);i=j}
+  const c=$("cards");c.textContent="";
+  c.append(card("wish","The wish",found.wish?"to set "+({alarm:"an alarm",timer:"a timer",reminder:"a reminder"})[found.wish]:"none it knows",found.wish?"":"No word for a timer, an alarm or a reminder"));
+  if(found.how_long!==null){const m=Math.floor(found.how_long/60),s=found.how_long%60;c.append(card("long","How long",(m?m+" min ":"")+(s?s+" s":""),found.how_long+" seconds, for the machine"))}
+  if(found.when){const d=new Date(found.when);c.append(card("when","When",d.toLocaleString("en-GB",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}),found.when+", for the machine"))}
+  if(!found.when&&found.how_long===null)c.append(card("when","When","it didn't find a time"));
+  if(found.numbers.length)c.append(card("long","Numbers in it",found.numbers.map(n=>`${n.text} = ${n.value}`).join(", ")));
+  c.append(card("left","Left over",found.left.length?found.left.join(" "):"nothing"));out=lang;answer()}
+function answer(){
+  for(const b of $("langs").children)b.setAttribute("aria-pressed",b.dataset.l===out);
+  const a=JSON.parse(py.globals.get("answer")(out)),o=$("out");o.lang=out;o.textContent="";
+  if(!a){$("line").textContent="";o.textContent=found.when||found.how_long?"It found a time, but not what to do with it. So there is nothing to answer.":"There is no time to put in an answer.";return}
+  $("line").textContent=a.line;for(const part of a.line.split(/(\{\w+\})/)){const k=part.match(/^\{(\w+)\}$/);if(k){const i=document.createElement("i");i.textContent=a.slots[k[1]];o.append(i)}else o.append(part)}}
+$("f").onsubmit=(e)=>{e.preventDefault();go()};start().catch(e=>{$("state").textContent="The machine wouldn't start: "+String(e).trim().split("\n").pop()});
+</script></body></html>

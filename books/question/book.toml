@@ -1,0 +1,30 @@
+title = "Who Gets the Question?"
+who = "For those who make skills"
+lead = "There are fifty skills in the room and one question. How OVOS decides who answers, and what to do when it chooses the wrong one."
+short = "Fifty skills in the room, and one question. How OVOS decides who answers, and what to do when it chooses wrong. Detective work, with a little Python."
+order = 7
+hidden = true                # not on the shelf yet; take this line out when it is ready
+edition = "0.1"
+draft = true
+look = "paper"
+sky = "#3b3a9e"
+colours = ["#5a57e0", "#a3a1ff", "#ffffff"]
+pdf = "question-guide.pdf"
+
+[cover]
+title = [["Who Gets", 142], ["the Question?", 128]]
+says = ["Fifty skills in the room,", "and one of them must answer"]
+who = "for those who make skills"
+sky = "#3b3a9e"
+deep = "#15153f"
+light = "#b9b7ff"
+
+[planned]                    # chapters that aren't written yet
+02 = "Stop comes first"
+03 = "In the middle of something"
+04 = "The exact ones"
+05 = "The ones who learn"
+06 = "Everybody, what do you know?"
+07 = "When nobody understood"
+08 = "Two skills, one sentence"
+09 = "Building your own queue"

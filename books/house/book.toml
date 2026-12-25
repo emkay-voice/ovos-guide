@@ -1,0 +1,30 @@
+title = "What Leaves the House?"
+who = "For everybody with something that listens"
+lead = "Privacy you can check for yourself. What a talking gadget hears, what it keeps, and what it sends away. No code, and no need to believe anybody, not even me."
+short = "What does a talking gadget hear, what does it keep, and what does it send away? Privacy you can check for yourself. No code, and no need to believe anybody."
+order = 5
+hidden = true                # not on the shelf yet; take this line out when it is ready
+edition = "0.1"
+draft = true
+look = "paper"
+sky = "#136a78"
+colours = ["#128094", "#48d0e0", "#ffffff"]
+pdf = "house-guide.pdf"
+
+[cover]
+title = [["What Leaves", 128], ["the House?", 128]]
+says = ["Privacy you can check", "for yourself"]
+who = "for everybody"
+sky = "#136a78"
+deep = "#0b2336"
+light = "#8be9f5"
+
+[planned]                    # chapters that aren't written yet
+01 = "Somebody is listening"
+03 = "The ears"
+04 = "Asking the neighbours"
+05 = "What it remembers"
+06 = "Pull the plug"
+07 = "Other people live here too"
+08 = "Questions for any gadget"
+09 = "For schools and libraries"

@@ -21,6 +21,7 @@ h1{font-size:clamp(2.3rem,5vw,3.4rem);line-height:1.05;margin:0 0 1rem}.who{colo
 .newer{background:#0d7fc0;color:#fff;padding:.6rem 1rem;border-radius:10px;font:500 .95rem system-ui,sans-serif;margin:0 0 1rem}.newer a{color:#fff}
 .toc-all{columns:2;column-gap:3.5rem;margin-top:3rem;border-top:1px solid #2b3d58;padding-top:1.2rem}.toc-all .part{font-weight:600;font-size:1.05rem;margin:1.4rem 0 .3rem;break-after:avoid}.toc-all .part:first-child{margin-top:0}
 ol.toc{list-style:none;padding:0;margin:0}ol.toc li{padding:.28rem 0;break-inside:avoid}ol.toc a{text-decoration:none;color:#dfe8f3;display:flex;gap:.8rem}ol.toc a:hover{text-decoration:underline}ol.toc b{flex:none;min-width:1.5rem;color:var(--b);text-align:right}
+ol.toc .soon{display:flex;gap:.8rem;color:#7f90a6}ol.toc .soon b{color:inherit}ol.toc i{font:italic .82em Georgia,serif;opacity:.8;margin-left:.3rem}
 /* the shelf */
 .hello{max-width:44rem;margin:1.4rem 0 1rem}
 .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem 4.5rem;align-items:start}
