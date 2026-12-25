@@ -3,7 +3,7 @@
 Free books about [OpenVoiceOS](https://openvoiceos.org/), the open voice assistant. The examples run in your browser, in
 [Emkay](https://emkay.ai), so you can try everything while you read. The two guides keep themselves up to date.
 
-**[See them all on the shelf: emkay.ai/ovos-guide](https://emkay.ai/ovos-guide/)**
+**[See them all on the shelf: books.emkay.ai](https://books.emkay.ai/)**
 
 | | |
 |---|---|
@@ -25,7 +25,7 @@ The books are written by [Andreas Lorensen](https://github.com/andlo). A few rul
 
 - **What it says has been tried.** The examples are real skills, the pictures are from a real Emkay, and the answers are what it answered.
 - **One book, one folder.** A book is Markdown and pictures. Everything else is made from that: the web pages, the PDF, the edition number.
-- **Your own Emkay.** Three of the books come with a profile: one link starts an Emkay with the terminal open and the book's experiments in it.
+- **Your own Emkay.** Several of the books come with a profile: one link starts an Emkay with the terminal open and the book's experiments in it.
 - **The code isn't copied.** Where a book shows OVOS' own code, it is fetched from the repo it lives in.
 
 ```

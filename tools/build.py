@@ -220,7 +220,7 @@ def shelf(books):
 <div class="shelf">{cards}</div>
 <div class="how"><h2>Books that keep up</h2><p>Everything in them has been tried in a real assistant. The two big guides are even tried again every night, and when something changes, so does the book.
 <a href="{REPO}">See how it's done</a>, or <a href="{REPO}/issues">tell me</a> what is missing.</p></div>
-<nav class="foot"><a href="{REPO}">The guides on GitHub</a><a href="https://openvoiceos.org/">OpenVoiceOS</a><a href="https://emkay.ai/">Emkay</a></nav></main>""",
+<nav class="foot"><a href="https://books.emkay.ai/">books.emkay.ai</a><a href="{REPO}">The guides on GitHub</a><a href="https://openvoiceos.org/">OpenVoiceOS</a><a href="https://emkay.ai/">Emkay</a></nav></main>""",
         '<link rel="icon" href="icon.svg">' + ask + social(SHELF, text, URL, f"{URL}{books[0].slug}/images/cover.jpg")))
     shutil.copy(ROOT / "icon.svg", OUT)
     for b in old:

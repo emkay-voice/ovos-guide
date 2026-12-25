@@ -91,7 +91,7 @@ There are the nine lines. (Yes, the file really is called that, with two undersc
         self.speak("Your brother has eaten it.")
 ```
 
-Save with **Ctrl+O** and Enter, and get out with **Ctrl+X**. Then start it again:
+Save with **Ctrl+S**, and get out with **Ctrl+X**. Then start it again:
 
 ```
 emkay skills load ~/cake
