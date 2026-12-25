@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-knowall"
+version = "0.1.0"
+description = "Has an answer to everything - an example from Who Gets the Question?"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["ovos-workshop>=0.0.15,<10.0.0"]
+
+[project.entry-points."opm.skill"]
+"ovos-skill-knowall.guide" = "ovos_skill_knowall:KnowallSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_knowall"]
+
+[tool.setuptools.package-data]
+ovos_skill_knowall = ["locale/**/*"]

@@ -18,7 +18,7 @@ This is a real one, from the [Emkay](https://app.emkay.ai) I have running beside
 
 | | Stage | The question it asks |
 |---|---|---|
-| 1 | good manners | is it only *please* or *thank you*? |
+| 1 | good manners | none at all: it only listens for *please*, and never takes anything |
 | 2 | stop, high | is it *stop*? |
 | 3 | reading, high | are we in the middle of a book? |
 | 4 | converse | is somebody **waiting for an answer** right now? |
@@ -79,13 +79,15 @@ It went all the way down through the queue. Everybody shook their heads. At the 
 (Look at the time. It took eight times as long to find out that nobody knew, as it did to find somebody who did. It's always like that.)
 
 :::try
-Start [the book's Emkay, with a terminal](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/books/universe/profile/ovos-guide.json), and see what the queue looks like in yours:
+Start [the book's Emkay, with a terminal](https://app.emkay.ai/?setup=https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/books/question/profile/who-gets-the-question.json), and see what the queue looks like in yours:
 
 ```
 ovos-config get intents.pipeline
 ```
 
 Then find one sentence for each of these: one that's taken by **padatious**, one by **m2v**, one by **common query**, and one that nobody wants. *Who was Ada Lovelace* is a good place to begin.
+
+The cases are in there too. Type `ls scripts`, and you'll see one for each chapter that has a skill in it. They write the skill in your home folder and start it, so you can take it apart.
 :::
 
 ## The case

@@ -4,7 +4,7 @@ lead = "There are fifty skills in the room and one question. How OVOS decides wh
 short = "Fifty skills in the room, and one question. How OVOS decides who answers, and what to do when it chooses wrong. Detective work, with a little Python."
 order = 7
 hidden = true                # not on the shelf yet; take this line out when it is ready
-edition = "0.1"
+edition = "0.2"
 draft = true
 look = "paper"
 sky = "#3b3a9e"
@@ -19,12 +19,6 @@ sky = "#3b3a9e"
 deep = "#15153f"
 light = "#b9b7ff"
 
-[planned]                    # chapters that aren't written yet
-02 = "Stop comes first"
-03 = "In the middle of something"
-04 = "The exact ones"
-05 = "The ones who learn"
-06 = "Everybody, what do you know?"
-07 = "When nobody understood"
-08 = "Two skills, one sentence"
-09 = "Building your own queue"
+[profile]                    # the Emkay that comes with the book: python tools/profile.py
+file = "who-gets-the-question"
+description = "Read along and try it: the terminal is open beside Emkay, and the book's cases are in ~/scripts."
