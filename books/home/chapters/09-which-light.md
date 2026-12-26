@@ -4,10 +4,10 @@ Now there's a tablet in the kitchen and one in the bedroom. Both of them think i
 
 ![The Emkay in the kitchen says: Turned on Kitchen. The Emkay in the bedroom says: Bedroom is on.](../images/two-rooms.png "full")
 
-> **In the kitchen:** Turn on the light.
+> **In the kitchen:** Turn on the light.  
 > **Emkay:** Turned on Kitchen.
 >
-> **In the bedroom:** Turn on the light.
+> **In the bedroom:** Turn on the light.  
 > **Emkay:** Bedroom is on.
 
 The same four words, to the same head. Two different lights.
@@ -18,13 +18,13 @@ The head heard them through *two different ears*, and it knows where the ears ar
 
 If you say which room you mean, it's that one, of course. These are said in the kitchen:
 
-> **You:** How warm is it in the living room?
+> **You:** How warm is it in the living room?  
 > **Emkay:** It is 20.9 degrees in Living room.
 >
-> **You:** Dim the living room to 30 percent.
+> **You:** Dim the living room to 30 percent.  
 > **Emkay:** Living room is at 30 percent.
 >
-> **You:** Turn on the floor lamp.
+> **You:** Turn on the floor lamp.  
 > **Emkay:** Floor lamp is on.
 
 The last one's worth looking at. There's no floor lamp in the kitchen. So the house looked in the kitchen first, didn't find one, and then looked in the rest of the home. There was only one, so it knew what you meant.
@@ -33,14 +33,14 @@ What if there'd been two? Then it asks. **It would rather ask than guess**, and 
 
 And when you go to bed:
 
-> **You:** Turn off everything.
+> **You:** Turn off everything.  
 > **Emkay:** All the lights are off.
 
 ## Where does it ring?
 
 You're standing in the kitchen with the pasta.
 
-> **You:** Set a timer for one minute.
+> **You:** Set a timer for one minute.  
 > **Emkay:** Timer for one minute, starting now.
 
 We had three Emkays in the house at the time. When the minute had gone, **only the kitchen** said anything. The bedroom slept on.

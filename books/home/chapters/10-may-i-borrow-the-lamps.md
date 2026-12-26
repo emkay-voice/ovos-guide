@@ -6,7 +6,7 @@ But the lamps are the house's.
 
 So when you let it in, you chose **Here on this device**. And now you say it:
 
-> **You:** Turn on the light in the kitchen.
+> **You:** Turn on the light in the kitchen.  
 > **Emkay:** Turned on Kitchen.
 
 It looks like the same thing as in the last chapter. It isn't, not at all.
@@ -48,10 +48,10 @@ It's the one who lends the drill that decides who gets it. On the tablet's page 
 
 **May control the home.** We took it away, and tried again:
 
-> **You:** Turn off the light in the kitchen.
+> **You:** Turn off the light in the kitchen.  
 > **Emkay:** I'm not allowed to do that from here …
 >
-> **You:** Is the front door open?
+> **You:** Is the front door open?  
 > **Emkay:** Front door is closed.
 
 It may *ask*, but it may not *touch*. That's just right for a guest, or for a child who's found out that you can turn off the light for somebody who's sitting on the loo.
@@ -60,7 +60,7 @@ It may *ask*, but it may not *touch*. That's just right for a guest, or for a ch
 
 Then we pulled the plug on the house.
 
-> **You:** Turn off the light in the kitchen.
+> **You:** Turn off the light in the kitchen.  
 > **Emkay:** The home isn't answering …
 >
 > **You:** What time is it?

@@ -8,7 +8,7 @@ A house like this isn't just yours. There's somebody you live with, and somebody
 
 The house can see which telephones are on the network. So it can answer:
 
-> **You:** Who is home?
+> **You:** Who is home?  
 > **Emkay:** I'm not following anyone yet. Choose the devices to follow in the control panel, and give them a name.
 
 That's the right answer from a new house. It doesn't start by keeping an eye on people. If you'd like it to, go to **Home → On the network**, find a phone, press **Follow**, and write a name.
@@ -33,7 +33,7 @@ There are three rings, and each of them is a bit further in:
 
 The first one's worth a thought. **A voice isn't a key.** The house doesn't know if it's you or your guest who said it. So nothing that really matters can be done by voice alone.
 
-> **You:** Install the chess skill.
+> **You:** Install the chess skill.  
 > **Emkay:** Shall I install Chess?
 
 It asks, but your *yes* isn't enough. The question turns up on the house's page too, and it waits there until somebody with the password agrees.

@@ -34,6 +34,26 @@ And when you've got one, it turns out that it can do quite a lot more than lamps
 
 And all of it stays inside your own walls.
 
+## A home isn't always a home
+
+In this book, there's a kitchen, a bedroom, and somebody who's forgotten the pasta. That's because most people have got a kitchen.
+
+But *home* only means **the place where some Emkays live**. It doesn't have to be a place where people sleep. It could be
+
+- a **school**, with an Emkay in each classroom that knows what 3B's got on Monday
+- a **library**, where you can ask when it closes without disturbing anybody
+- an **office**, with lights and heating in the meeting rooms, and one shared calendar
+- a **workshop** or a **factory floor**, where people's hands are full, or covered in oil
+- a scout hut, a clinic, a village hall, a boat
+
+It's the same house in the cupboard, and the same way of doing it. *The kitchen* is just called *Meeting room 2*. So when it says *home* in here, think of yours, whatever it is. And when it says *family*, think of those who are there.
+
+:::warn Where other people come and go
+A place with colleagues, pupils or guests isn't yours alone. People should know that there's something listening, what it does with what it hears, and who they can ask. There may be rules about it as well, so find out before you put one up. Chapter 14 is about that, and it counts double here.
+
+And a voice should never be the only way to stop a machine.
+:::
+
 ## This book
 
 We begin with one Emkay and end with a whole house. A new word only comes when we need it, so you can read it from one end to the other, and stop when your home's big enough.

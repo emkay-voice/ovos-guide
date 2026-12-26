@@ -2,7 +2,7 @@
 
 It's got late. Somebody's asleep in the room next door. You're the last one up, and you're standing in the hall.
 
-> **You:** Turn off everything.
+> **You:** Turn off everything.  
 > **Emkay:** All the lights are off.
 
 Let's see what happened, one last time, now that we know the whole house.
