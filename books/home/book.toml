@@ -1,0 +1,20 @@
+title = "One House, Many Ears"
+who = "For everybody with more than one room"
+lead = "Emkay Home, from a single Emkay on a tablet to a whole house that listens, shares and turns on the right light. Every way of getting one, with or without a terminal."
+short = "Emkay Home, from a single Emkay on a tablet to a whole house that listens, shares and turns on the right light. Every way of getting one, with or without a terminal."
+order = 11
+edition = "0.1"
+draft = true
+hidden = true
+look = "paper"
+sky = "#6b4a8a"
+colours = ["#8a62b0", "#ffd27a", "#1a1024"]
+pdf = "home-guide.pdf"
+
+[cover]
+title = [["One House,", 136], ["Many Ears", 136], ["", 22], ["A guide to Emkay Home", 38]]
+says = ["From one Emkay on a tablet", "to a whole house that turns on the right light"]
+who = "for more than one room"
+sky = "#5d3f7e"
+deep = "#1a1030"
+light = "#ffd27a"
