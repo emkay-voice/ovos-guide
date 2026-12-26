@@ -28,3 +28,4 @@ goes up by itself every time the book changes, also when it only fetches newer c
 The nightly run writes here which chapters got newer code, tables or versions.
 
 <!-- refreshed -->
+- 26 December 2026: the back page
