@@ -1,0 +1,20 @@
+title = "A New Face for the Mark II"
+who = "For everybody with a box on the shelf"
+lead = "Your Mycroft Mark II can wake up again, with Emkay's face on it. On its own terms, with an Emkay Home, or as a voice assistant for Home Assistant. It works on a Raspberry Pi too."
+short = "Your Mycroft Mark II can wake up again, with Emkay's face on it: with an Emkay Home, or as a voice assistant for Home Assistant. It works on a Raspberry Pi too."
+order = 10
+edition = "0.1"
+draft = true
+hidden = true
+look = "paper"
+sky = "#1f6b4f"
+colours = ["#2b8a67", "#8ff0c4", "#ffffff"]
+pdf = "mark2-guide.pdf"
+
+[cover]
+title = [["A New Face", 136], ["for the Mark II", 116], ["", 22], ["Emkay on your Mycroft Mark II, also for Home Assistant", 32]]
+says = ["Write a stick, start it, choose who thinks.", "On a Raspberry Pi too, and soon on a PC"]
+who = "for a box on the shelf"
+sky = "#1f6b4f"
+deep = "#0b2a24"
+light = "#a8f5d2"
