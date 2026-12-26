@@ -26,7 +26,7 @@ If you want to meet it before you give it a room, it's in your browser at [app.e
 
 **Nothing you do here is for ever.** You write to a *new* stick, and leave the old one alone. If you change your mind, you put the old stick back.
 
-**It's young.** When this was written, the image for the Mark II was still about to have its first beta. It works on the Mark II that it was made on. Yours may think of something new.
+**It's young.** When this was written, the image for the Mark II was still about to have its first beta. It works on the Mark II that it was made on. Yours may think of something new. The steps in this book come from the code and the manual, and they haven't all been walked through with a finished image yet. If one of them doesn't fit, [tell me](https://github.com/emkay-voice/ovos-guide/issues).
 
 :::word image
 A copy of a whole computer's disk, in one file. When you write it to a stick, the stick isn't *holding a file*. It *is* the computer's disk now, with everything on it.

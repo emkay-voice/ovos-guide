@@ -13,7 +13,7 @@ A decent stick is worth the money. This one isn't going to carry holiday photos 
 
 ## Fetch the image
 
-Go to [emkay-bootable's releases](https://github.com/emkay-voice/emkay-bootable/releases). There's a file for each kind of device. For a Mark II, it's the one with **mark2** in its name, and it ends in `.img.xz`.
+Go to [emkay-bootable's releases](https://github.com/emkay-voice/emkay-bootable/releases). There's a file for each kind of device. For a Mark II, it's the one with **mark2** in its name, and it ends in `.img.xz`. If there isn't a finished version yet, you'll find it under *Development images*.
 
 It's big. Put the kettle on. You don't have to unpack it.
 

@@ -1,9 +1,13 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-guide/main/icon.svg' width='50' height='50' style='vertical-align:bottom'/> Guides to the OVOS Universe
 
 Free books about [OpenVoiceOS](https://openvoiceos.org/), the open voice assistant. The examples run in your browser, in
-[Emkay](https://emkay.ai), so you can try everything while you read. The two guides keep themselves up to date.
+[Emkay](https://emkay.ai), so you can try everything while you read.
 
 **[See them all on the shelf: books.emkay.ai](https://books.emkay.ai/)**
+
+**You're not meant to read them all.** If you're new, start with [Emkay](https://app.emkay.ai) and talk to it. Come here when you'd like to know
+why it does what it does. *A Guide to the OVOS Universe* is the whole story, and *My First Guide* tells it from about 12 years. The others take one
+subject each, so take the one you need.
 
 | | |
 |---|---|
@@ -16,6 +20,7 @@ Free books about [OpenVoiceOS](https://openvoiceos.org/), the open voice assista
 | <a href="https://emkay.ai/ovos-guide/question/"><img src="books/question/images/cover.jpg" alt="The cover of Who Gets the Question?" width="230"></a> | **[Who Gets the Question?](https://emkay.ai/ovos-guide/question/)**<br>*For those who make skills*<br><br>Fifty skills in the room, and one question. How OVOS decides who answers, and what to do when it chooses wrong. Detective work, with a little Python. 9 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/question/) · [PDF](https://emkay.ai/ovos-guide/question/question-guide.pdf) · [What is new](books/question/CHANGES.md) · [in this repo](books/question) |
 | <a href="https://emkay.ai/ovos-guide/inside/"><img src="books/inside/images/cover.jpg" alt="The cover of What's Inside Emkay?" width="230"></a> | **[What's Inside Emkay?](https://emkay.ai/ovos-guide/inside/)**<br>*For those who opened the lid*<br><br>A whole voice assistant in a browser tab, taken apart one layer at a time. What is ordinary OpenVoiceOS, what is only Emkay, and what can you take home with you? 13 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/inside/) · [PDF](https://emkay.ai/ovos-guide/inside/inside-guide.pdf) · [What is new](books/inside/CHANGES.md) · [in this repo](books/inside) |
 | <a href="https://emkay.ai/ovos-guide/python/"><img src="books/python/images/cover.jpg" alt="The cover of Just Enough Python" width="230"></a> | **[Just Enough Python](https://emkay.ai/ovos-guide/python/)**<br>*For those who can say it in blocks*<br><br>Enough Python to read a skill, dare to change it, and mend it when it breaks. Every line can be heard. Not a course, but a bridge. 15 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/python/) · [PDF](https://emkay.ai/ovos-guide/python/python-guide.pdf) · [What is new](books/python/CHANGES.md) · [in this repo](books/python) |
+| <a href="https://emkay.ai/ovos-guide/mark2/"><img src="books/mark2/images/cover.jpg" alt="The cover of A New Face for the Mark II" width="230"></a> | **[A New Face for the Mark II](https://emkay.ai/ovos-guide/mark2/)**<br>*For everybody with a box on the shelf*<br><br>Your Mycroft Mark II can wake up again, with Emkay's face on it: with an Emkay Home, or as a voice assistant for Home Assistant. It works on a Raspberry Pi too. No code. 10 chapters.<br><br>[Read it online](https://emkay.ai/ovos-guide/mark2/) · [PDF](https://emkay.ai/ovos-guide/mark2/mark2-guide.pdf) · [What is new](books/mark2/CHANGES.md) · [in this repo](books/mark2) |
 
 **They are all drafts.** You can read them from end to end, but they have mistakes in them that nobody has found yet. If you find one, or
 something is hard to understand, please [tell me](https://github.com/emkay-voice/ovos-guide/issues). For looking things up there is
@@ -23,7 +28,13 @@ something is hard to understand, please [tell me](https://github.com/emkay-voice
 
 ## How they are made
 
-The books are written by [Andreas Lorensen](https://github.com/andlo). A few rules hold for all of them:
+The ideas, who each book is for and the tone are mine ([Andreas Lorensen](https://github.com/andlo)). I've written the text together with Claude, an
+AI, which has written most of the words. I've read every page, and we've corrected what I stumbled over.
+
+**When does the DRAFT stamp come off?** When I've been through the whole book properly once more, and preferably somebody else has too. If you'd like to
+be that somebody, [say so](https://github.com/emkay-voice/ovos-guide/issues).
+
+A few rules hold for all of them:
 
 - **What it says has been tried.** The examples are real skills, the pictures are from a real Emkay, and the answers are what it answered.
 - **One book, one folder.** A book is Markdown and pictures. Everything else is made from that: the web pages, the PDF, the edition number.
@@ -41,6 +52,7 @@ books/
   question/          Who Gets the Question?
   inside/            What's Inside Emkay?
   python/            Just Enough Python
+  mark2/             A New Face for the Mark II
     book.toml          title, who it is for, colours, edition, draft or not
     chapters/          the text
     images/            the cover, the pictures, and what the terminal answered
@@ -57,7 +69,8 @@ each passage was last read against.
 
 ## How they stay true
 
-Every night a [workflow](.github/workflows/nightly.yml) asks if `universe` and `mini` still tell the truth (the five others aren't in it yet):
+Every night a [workflow](.github/workflows/nightly.yml) asks if `universe` and `mini` still tell the truth (the others aren't in it yet).
+**No AI rewrites the text.** Code and version numbers are fetched again. Everything else ends on a list, and a person reads the passage again:
 
 | When this changes | What happens |
 |---|---|
@@ -93,7 +106,7 @@ others. The next time the site is made, the book is on the shelf, with a front p
 `look = "paper"` is the look for grown-ups, and `look = "play"` the one for children, with a box for each kind of thing (`:::try`, `:::word`,
 `:::break` …). [tools/build.py](tools/build.py) lists them.
 
-The edition is `edition` in `book.toml`, raised by a person, and a last number that counts by itself. The red stamp comes off with `draft = false`.
+The edition is `edition` in `book.toml`, raised by a person, and a last number that counts by itself. The red stamp comes off with `draft = false`, and only by the rule under [How they are made](#how-they-are-made).
 
 ## License
 

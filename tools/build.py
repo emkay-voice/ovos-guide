@@ -214,19 +214,34 @@ class Book:
             shutil.copy(self.out / self.pdf, old / self.pdf)
 
 
+START = [("The whole story, from one end to the other", "universe"), ("The same story, from about 12 years", "mini"),
+         ("How a sentence is understood", "sentences"), ("How it hears and speaks", "voice"), ("What it sends away", "house"),
+         ("What Emkay is made of", "inside"), ("You make things in Blocks, and want to understand the code", "python"),
+         ("The wrong skill answers", "question"), ("You've found a mistake, and want to correct it", "pull-request"),
+         ("You've got a Mycroft Mark II, or a Raspberry Pi", "mark2")]
+
+
 def shelf(books):
     """The front of it all: every book, side by side."""
     cards = "".join(f"""<article style="--a:{b.colours[0]};--b:{b.colours[1]};--on:{b.colours[2]};--thick:{1.2 + len(b.files) * .06:.1f}rem"><a class="stage" href="{b.slug}/index.html">{b.standing(b.slug + "/")}</a>
 <p class="who">{b.who}</p><h2><a href="{b.slug}/index.html">{b.title}</a></h2><p class="lead">{b.short}</p>
 <div class="go"><a class="first" href="{b.slug}/index.html">Open it</a><a href="{b.slug}/{b.pdf}">PDF</a></div><p class="small">Edition {b.edition} · {b.date}{" · a draft" if b.draft else ""}</p></article>""" for b in books)
     text = "Free books about OpenVoiceOS, the open voice assistant, with examples you can try in your browser while you read."
+    title = {b.slug: b.title for b in books}
+    start = "".join(f'<li>{why}: <a href="{slug}/index.html">{title[slug]}</a></li>' for why, slug in START if slug in title)
     old = [b for b in books if b.moved and b.moved["from"] == ""]
     # a PDF from before the move asks here if there is a newer one
     ask = "".join(f'<script>if(new URLSearchParams(location.search).has("have"))location.replace("{b.slug}/"+location.search)</script>' for b in old)
     (OUT / "index.html").write_text(document(SHELF, look("front"), f"""<main><div class="hello"><h1>{SHELF}</h1><p class="lead">{text}</p></div>
+<div class="how start"><h2>Where do I start?</h2><p><b>Not here, if you're new.</b> Start with <a href="https://app.emkay.ai/">Emkay</a>, and talk to it. Come back when you'd like to know why it does what it does.</p>
+<p>And you're not meant to read them all. Take the one that fits:</p>
+<ul>{start}</ul></div>
 <div class="shelf">{cards}</div>
-<div class="how"><h2>Books that keep up</h2><p>Everything in them has been tried in a real assistant. The two big guides are even tried again every night, and when something changes, so does the book.
-<a href="{REPO}">See how it's done</a>, or <a href="{REPO}/issues">tell me</a> what is missing.</p></div>
+<div class="how" id="made"><h2>How these books are made</h2>
+<p>The ideas, who each book is for and the tone are mine. I've written the text together with Claude, an AI, which has written most of the words. The experiments have been run in a real Emkay. I've read every page, and we've corrected what I stumbled over.</p>
+<p><b>That's why they say DRAFT.</b> The stamp doesn't come off until I've been through the whole book properly once more, and preferably somebody else has too. If you'd like to be that somebody, or you find a mistake, <a href="{REPO}/issues">tell me</a>.</p>
+<p><b>No AI rewrites them while you sleep.</b> Pieces of code and version numbers are fetched from where they live. When code that the big guide leans on changes, the passage goes on a list, and a person reads it again. <a href="{REPO}#how-they-stay-true">See how it works</a>.</p>
+<p>Andreas Lorensen</p></div>
 <nav class="foot"><a href="https://books.emkay.ai/">books.emkay.ai</a><a href="{REPO}">The guides on GitHub</a><a href="https://openvoiceos.org/">OpenVoiceOS</a><a href="https://emkay.ai/">Emkay</a></nav></main>""",
         '<link rel="icon" href="icon.svg">' + ask + social(SHELF, text, URL, f"{URL}{books[0].slug}/images/cover.jpg")))
     shutil.copy(ROOT / "icon.svg", OUT)
