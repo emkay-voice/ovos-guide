@@ -96,21 +96,21 @@ Give the agent a second password that does something else. After the first `self
 :::break
 Remove the first `"` from the line with the password, save it, and load the skill again.
 
-*The skill did not load.* That isn't much help! But everything that goes wrong is written down, in a diary called the **log**. Ask what it says about the agent:
+```
+  ✗ __init__.py, line 5: unterminated string literal (detected at line 5)
+      PASSWORD = banana"
+                       ^
+```
+
+There's the line. There's a little arrow. And there's the reason: somebody started a text, and never finished it. (*String* is what programmers call a piece of text.)
+
+Everything that goes wrong is written down too, in a diary called the **log**. Ask what it says about the agent:
 
 ```
 ologs -l error agent
 ```
 
-You get a whole page of it. Don't panic. Most of it is only the way down to the mistake. Look for this bit, near the end:
-
-```
-    PASSWORD = banana"
-                     ^
-SyntaxError: unterminated string literal (detected at line 5)
-```
-
-There's the line. There's a little arrow. And there's the reason: somebody started a text, and never finished it. (*String* is what programmers call a piece of text.)
+You get a whole page of it. Don't panic. You don't have to read it now. But one day something goes wrong, and nobody tells you why. Then you know where to look.
 
 Now put it back. You've just done what a programmer does most of the day.
 :::

@@ -33,7 +33,7 @@ RUN = [  # name, line, seconds, what the book says it shows, picture
     ("t_play", """printf '%s\\n' 'bus emit ovos.face.expression' 'sleep 1' 'echo the end' > play.sh; sh play.sh""", 12, "the end", False),
     ("t_evil", """bus emit ovos.face.expression '{"name": "evil", "seconds": 5}'""", 4, "", False),
     ("t_word", "sed -i s/banana/pickle/ ~/agent/ovos_skill_agent/__init__.py; grep -rn pickle ~/agent; emkay skills load ~/agent", 40, "loaded", False),
-    ("t_broken", """sed -i 's/PASSWORD = "/PASSWORD = /' ~/agent/ovos_skill_agent/__init__.py; emkay skills load ~/agent""", 40, "did not load", False),
+    ("t_broken", """sed -i 's/PASSWORD = "/PASSWORD = /' ~/agent/ovos_skill_agent/__init__.py; emkay skills load ~/agent""", 40, "line 5: unterminated", False),
     ("t_log", "ologs -l error | tail -n 8", 10, "SyntaxError", True),
 ]
 
