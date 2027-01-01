@@ -5,14 +5,14 @@
 <!-- versions -->
 | Package | Version | Last change |
 |---|---|---|
-| ovos-core | 3.8.1a2 | 2026-12-26 |
-| ovos-workshop | 9.10.23a2 | 2026-12-26 |
+| ovos-core | 3.8.1a3 | 2026-12-31 |
+| ovos-workshop | 9.10.23a2 | 2026-12-31 |
 | ovos-audio | 2.3.6a2 | 2026-12-26 |
 | ovos-dinkum-listener | 0.11.4a3 | 2026-12-26 |
-| ovos-bus-client | 2.12.7a4 | 2026-12-26 |
+| ovos-bus-client | 2.12.7a5 | 2026-12-31 |
 | ovos-spec-tools | 1.20.1a2 | 2026-12-26 |
-| ovos-config | 3.9.3a2 | 2026-12-25 |
-| ovos-plugin-manager | 3.3.5a2 | 2026-12-26 |
+| ovos-config | 3.9.3a2 | 2026-12-31 |
+| ovos-plugin-manager | 3.3.5a2 | 2026-12-31 |
 <!-- /versions -->
 
 These are the newest versions in each repo, which is roughly the alpha channel.
